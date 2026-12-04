@@ -10,6 +10,8 @@ fuentes:
   - "Lorente Acosta, M. (2001). *Mi marido me pega lo normal: agresión a la mujer, realidades y mitos*. Ares y Mares."
   - "Sheinberg, M. y True, F. (2008). Treating family relational trauma: A recursive process using a decision dialogue. *Family Process*, 47(2), 173-195."
   - "Barudy, J. (1998). *El dolor invisible de la infancia: una lectura ecosistémica del maltrato infantil*. Paidós."
+  - "Vaccaro, S. (coord.) (2021). *Violencia vicaria: un golpe irreversible contra las madres*. Asociación de Mujeres de Psicología Feminista (Granada)."
+  - "Vilalta, R. y Winberg Nodal, M. (2017). Sobre el mito del síndrome de alienación parental (SAP) y el DSM-5. *Papeles del Psicólogo*, 38(3)."
   - "Fernández-Montalvo, J. y Echeburúa, E. (1997). Variables psicopatológicas y distorsiones cognitivas de los maltratadores en el hogar. *Análisis y Modificación de Conducta*, 23(88)."
   - "Ley 26.061 de Protección Integral de los Derechos de Niñas, Niños y Adolescentes. Infoleg."
   - "Ley 26.485 de Protección Integral a las Mujeres, art. 26 (medidas preventivas urgentes). Infoleg."
@@ -38,6 +40,8 @@ Niñas y niños pueden ser víctimas de dos maneras:
 
 - **Directa:** cuando la violencia se dirige a ellos. Por ejemplo, cuando reciben golpes, insultos o amenazas, o cuando son usados para dañar a la madre.
 - **Indirecta:** cuando presencian la violencia entre los adultos que los crían, o cuando viven en un ambiente donde el abuso de poder se justifica. No hace falta que vean un golpe: escuchar gritos desde la habitación, ver a la madre llorando o con miedo, o notar la tensión cada vez que alguien llega a casa también los afecta.
+
+**Nota:** Cuando un hombre usa a sus hijas e hijos para dañar a la madre, se habla de **violencia vicaria**, término que propuso la psicóloga argentina Sonia Vaccaro. Es una forma de violencia de género: se apoya en la desigualdad de poder entre varones y mujeres, y su expresión más extrema es el femicidio vinculado. Esto no significa que solo los padres usen a los hijos: cualquier persona adulta puede ponerlos en el medio de un conflicto, y eso también los daña. Para esos casos a veces se habla de “síndrome de alienación parental”, pero no es un diagnóstico aceptado: Vilalta y Winberg (2017) lo describen como un problema de relación entre padres e hijos, no como un síndrome.
 
 > **Idea clave**
 >
