@@ -29,7 +29,7 @@ Autor: Limonacio, desarrollador trainee — explicá las decisiones como un seni
 
 - **Nada inventado.** Cada idea va con su autor, obra o ley en `fuentes`. Las citas a autores prevalecen.
 - **No presentar el sitio como resumen o material de un curso.** Es una guía propia, con fuentes.
-- **Nunca subir las carpetas `HABILIDADES PARA LA VIDA - MATERIAL/` ni `MATERIAL NUEVO - HABILIDADES PARA LA VIDA/`** (material de estudio privado) ni `bitacora/` (planillas de trabajo). Las tres están en `.gitignore`.
+- **Nunca subir las carpetas `HABILIDADES PARA LA VIDA - MATERIAL/` ni `MATERIAL NUEVO - HABILIDADES PARA LA VIDA/`** (material de estudio privado) ni `material-3era-entrega-final/` ni `bitacora/` (planillas y bitácora de trabajo). Todas están en `.gitignore`.
 - Del material no se toman nombres de personas, mails ni el recursero.
 - Licencia del contenido: CC BY-SA 4.0.
 - Temas de violencia: tono cuidadoso; el recuadro de ayuda (`Ayuda144`) aparece en el eje de género.
@@ -120,13 +120,16 @@ Para no pisarse, cada agente toca sus archivos. Si necesita cambiar algo de otro
 
 | Agente | Se ocupa de | Archivos |
 |---|---|---|
-| Contenido | Temas, fuentes, banco de preguntas, traducciones | `src/content/`, `src/data/quiz/`, `PLAN.md` |
+| Contenido | Temas, fuentes, material del curso, traducciones | `src/content/`, `PLAN.md`, `AGENTS.md` |
 | Diseño | Aspecto visual, portada, tarjetas, tipografía, imagen para redes | `src/styles/`, `src/layouts/`, `src/components/`, `src/pages/` (solo el marcado y los estilos), `public/` |
+| Examen | Banco de preguntas de la autoevaluación y su lógica | `src/data/quiz/`, `src/data/quiz.ts`, la lógica de `autoevaluacion.astro` |
 | Revisores (sociología, psicología, lingüística) | Revisan los textos y devuelven una lista de cambios; no editan | — |
 
 Cada agente trabaja solo en este repositorio y sobre la rama `main`, sin commits propios: el autor hace el commit con el ACP que le pasa el agente.
 
 ## Bitácora
+
+- `BITACORA-DE-AGENTES.md`: registro de lo que hizo cada agente, avisos entre agentes y pendientes. **Leerla al empezar y anotar al terminar cada tarea.**
 
 La carpeta `bitacora/` (no se sube al repo) guarda planillas de trabajo para el autor:
 
