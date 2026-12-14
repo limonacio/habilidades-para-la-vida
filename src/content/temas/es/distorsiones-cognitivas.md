@@ -52,18 +52,20 @@ Algunas distorsiones, además, se usan para **justificar la violencia**: la mini
 <div class="dist"><img src="/img/distorsiones/recompensa-divina.webp" alt="" loading="lazy" width="360" height="360"><p><b>Falacia de recompensa divina:</b> esperar que el sacrificio y la abnegación sean recompensados algún día, como si alguien llevara la cuenta. Cuando la recompensa no llega, aparecen la amargura y el resentimiento (McKay, Davis y Fanning).</p></div>
 </div>
 
-<p class="dist-credito">Ilustraciones: <a href="https://www.irasutoya.com/">いらすとや (Irasutoya)</a>.</p>
-
 ## Otras distorsiones frecuentes
 
 McKay, Davis y Fanning describen otras formas de leer mal una situación, muy comunes en los vínculos cotidianos:
 
-- **Interpretación del pensamiento:** creer que sabemos lo que la otra persona piensa o siente, sin preguntarle. Ej.: "No me miró al saludar: está enojado conmigo". Muchas veces es una proyección: le atribuimos a la otra persona lo que pensamos o sentimos nosotros.
-- **Falacia de control:** sentirse sin ningún poder, como si todo dependiera de los demás ("no puedo hacer nada, la vida me lleva"), o al revés, sentirse responsable de todo lo que pasa alrededor ("si mi familia está mal, es culpa mía"). La primera deja a la persona sin fuerzas para cambiar nada; la segunda la carga con una culpa que no le corresponde.
-- **Falacia de justicia:** medir los vínculos como si fueran un contrato. La persona cree saber qué es lo justo y se enoja cuando la otra no lo ve igual. Ej.: "Yo te escribí primero las últimas tres veces: ahora te toca a vos". Como lo que cada persona considera justo suele ser distinto, ese enojo se acumula.
-- **Los "debería":** reglas rígidas sobre cómo tendríamos que comportarnos y cómo tendrían que comportarse los demás. Ej.: "Debería resolver esto ya", "no debería enojarme nunca", "la gente debería darse cuenta de lo que necesito". Cuando alguien no cumple la regla, aparecen el enojo o la culpa (ver [Pensar correctamente](/temas/pensar-correctamente/)).
-- **Tener razón:** necesitar demostrar todo el tiempo que el propio punto de vista es el correcto, porque equivocarse se vive como algo inaceptable. La persona se pone a la defensiva y no escucha otras opiniones. Así, las discusiones se vuelven una pelea para ganar, no para entenderse.
-- **Falacia de cambio:** creer que la otra persona va a cambiar si la presionamos o le insistimos lo suficiente, y que nuestro bienestar depende de eso. Ej.: "Si le explico bien, va a dejar de gritarme".
+<div class="dist-grid">
+<div class="dist"><img src="/img/distorsiones/interpretacion-pensamiento.webp" alt="" loading="lazy" width="360" height="312"><p><b>Interpretación del pensamiento:</b> creer que sabemos lo que la otra persona piensa o siente, sin preguntarle. Ej.: "No me miró al saludar: está enojado conmigo". Muchas veces es una proyección: le atribuimos a la otra persona lo que pensamos o sentimos nosotros.</p></div>
+<div class="dist"><img src="/img/distorsiones/falacia-control.webp" alt="" loading="lazy" width="230" height="360"><p><b>Falacia de control:</b> sentirse sin ningún poder, como si todo dependiera de los demás ("no puedo hacer nada, la vida me lleva"), o al revés, sentirse responsable de todo lo que pasa alrededor ("si mi familia está mal, es culpa mía"). La primera deja a la persona sin fuerzas para cambiar nada; la segunda la carga con una culpa que no le corresponde.</p></div>
+<div class="dist"><img src="/img/distorsiones/falacia-justicia.webp" alt="" loading="lazy" width="360" height="174"><p><b>Falacia de justicia:</b> medir los vínculos como si fueran un contrato. La persona cree saber qué es lo justo y se enoja cuando la otra no lo ve igual. Ej.: "Yo te escribí primero las últimas tres veces: ahora te toca a vos". Como lo que cada persona considera justo suele ser distinto, ese enojo se acumula.</p></div>
+<div class="dist"><img src="/img/distorsiones/deberia.webp" alt="" loading="lazy" width="319" height="360"><p><b>Los "debería":</b> reglas rígidas sobre cómo tendríamos que comportarnos y cómo tendrían que comportarse los demás. Ej.: "Debería resolver esto ya", "no debería enojarme nunca", "la gente debería darse cuenta de lo que necesito". Cuando alguien no cumple la regla, aparecen el enojo o la culpa (ver <a href="/temas/pensar-correctamente/">Pensar correctamente</a>).</p></div>
+<div class="dist"><img src="/img/distorsiones/tener-razon.webp" alt="" loading="lazy" width="249" height="360"><p><b>Tener razón:</b> necesitar demostrar todo el tiempo que el propio punto de vista es el correcto, porque equivocarse se vive como algo inaceptable. La persona se pone a la defensiva y no escucha otras opiniones. Así, las discusiones se vuelven una pelea para ganar, no para entenderse.</p></div>
+<div class="dist"><img src="/img/distorsiones/falacia-cambio.webp" alt="" loading="lazy" width="323" height="360"><p><b>Falacia de cambio:</b> creer que la otra persona va a cambiar si la presionamos o le insistimos lo suficiente, y que nuestro bienestar depende de eso. Ej.: "Si le explico bien, va a dejar de gritarme".</p></div>
+</div>
+
+<p class="dist-credito">Ilustraciones: <a href="https://www.irasutoya.com/">いらすとや (Irasutoya)</a>.</p>
 
 Algunas de estas formas de pensar también aparecen en relaciones violentas, por ejemplo en los "debería" sobre cómo tiene que comportarse la pareja o en la necesidad de tener siempre la razón. Pero la violencia no es un error de pensamiento: es una forma de ejercer poder y control sobre la otra persona, y la responsabilidad es siempre de quien la ejerce. Estas distorsiones **no la explican ni la justifican** (ver [Violencia de género](/temas/violencia-de-genero/)).
 
