@@ -10,6 +10,7 @@ fuentes:
   - "Reilly, P. M., Shopshire, M. S., Durazzo, T. C. y Campbell, T. A. (2006). *Programa para el manejo del enojo en clientes con problemas de abuso de sustancias y trastornos de salud mental: cuaderno de ejercicios para el participante*. SAMHSA (versión original en inglés, 2002)."
   - "McKay, M., Rogers, P. D. y McKay, J. (1989). *When Anger Hurts: Quieting the Storm Within*. New Harbinger."
   - "Berkowitz (1970), Murray (1985) y Straus, Gelles y Steinmetz (1980), citados en Reilly y otros (2006)."
+  - "Ilustraciones: [いらすとや (Irasutoya)](https://www.irasutoya.com/), uso libre no comercial."
 ---
 
 <aside class="resumen">
@@ -24,6 +25,8 @@ fuentes:
 </aside>
 
 ## Qué es el enojo
+
+<figure class="ilustracion"><img src="/img/ilustraciones/enojo.webp" alt="" loading="lazy" width="306" height="360"></figure>
 
 El **enojo** (o la ira) es una emoción que todas las personas sentimos. Aparece cuando algo nos duele, nos frustra o lo vivimos como injusto o amenazante. En sí mismo no es malo: puede avisarnos que algo no está bien y darnos energía para cambiarlo.
 
@@ -67,6 +70,8 @@ El segundo paso es clave, porque es donde podemos intervenir: la misma situació
 
 ## La escala del enojo
 
+<figure class="ilustracion"><img src="/img/ilustraciones/termometros.webp" alt="" loading="lazy" width="480" height="329"></figure>
+
 La **escala del enojo** es una herramienta para darse cuenta de cuánto enojo hay en cada momento:
 
 - **1** es calma total, nada de enojo.
@@ -92,6 +97,8 @@ Un episodio de enojo tiene tres fases:
 La idea es aprender a reconocer las señales en la primera fase y **actuar antes** de llegar a la explosión.
 
 ## El tiempo fuera
+
+<figure class="ilustracion"><img src="/img/ilustraciones/respirar-hondo.webp" alt="" loading="lazy" width="237" height="360"></figure>
 
 El **tiempo fuera** es una de las herramientas más simples para cortar la subida del enojo:
 

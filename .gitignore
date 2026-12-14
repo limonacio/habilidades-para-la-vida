@@ -21,3 +21,6 @@ bitacora/
 
 # material de la 3.ª entrega (privado): nunca subir al repo público
 material-3era-entrega-final/
+
+# salidas de sesiones de Claude (no son parte del sitio)
+Claude outputs/

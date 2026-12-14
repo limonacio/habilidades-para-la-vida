@@ -15,6 +15,7 @@ fuentes:
   - "Perel, E. (2006). *Mating in Captivity*. HarperCollins."
   - "Mitchell, S. A. (2002). *Can Love Last?* W. W. Norton."
   - "Cabral, B. y García, C. (2001); Batres, G. (1989); Riviere, J. (2009); Maganto, C. (2016): citados de segunda mano, sin la referencia completa."
+  - "Ilustraciones: [いらすとや (Irasutoya)](https://www.irasutoya.com/), uso libre no comercial."
 ---
 
 <aside class="resumen">
@@ -29,6 +30,8 @@ fuentes:
 </aside>
 
 ## Cómo aprendemos a amar
+
+<figure class="ilustracion"><img src="/img/ilustraciones/principe-azul.webp" alt="" loading="lazy" width="324" height="360"></figure>
 
 Nadie nace sabiendo cómo amar: lo aprendemos. Desde la infancia, la familia, la escuela, los amigos y los medios nos enseñan qué es "normal" en una pareja, qué tiene que sentir y hacer cada uno, y qué significa querer a alguien.
 
@@ -47,6 +50,8 @@ Un **mito** es una creencia que se presenta como una verdad absoluta, aunque no 
 
 ## Los mitos más comunes
 
+<figure class="ilustracion"><img src="/img/ilustraciones/hilo-rojo.webp" alt="" loading="lazy" width="480" height="324"></figure>
+
 El psicólogo español Carlos Yela (2003) describió varios mitos del amor romántico. Algunos de ellos:
 
 - **La media naranja.** La idea de que existe una única persona destinada a completarnos, y que sin ella estamos incompletos. Puede llevar a aguantar mucho con tal de no perder a "la persona indicada". Cada persona puede ser una naranja entera, que no necesita de otra para ser feliz.
@@ -59,6 +64,8 @@ El psicólogo español Carlos Yela (2003) describió varios mitos del amor romá
 > Los mitos del amor romántico no son inofensivos: pueden llevar a aguantar una relación que hace daño.
 
 ## Los celos
+
+<figure class="ilustracion"><img src="/img/ilustraciones/celos.webp" alt="" loading="lazy" width="480" height="337"></figure>
 
 ¿Son los celos una emoción natural o algo que se aprende? Sentir miedo de perder a alguien que queremos es humano. Pero la forma en que vivimos y expresamos los celos está muy marcada por la cultura y por los mitos del amor romántico.
 

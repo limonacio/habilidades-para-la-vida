@@ -13,6 +13,7 @@ fuentes:
   - "Darwin, C. (1872). *The Expression of the Emotions in Man and Animals*. John Murray."
   - "Izard, C. E. (1971). *The Face of Emotion*. Appleton-Century-Crofts."
   - "Beck, A. T., Rush, A. J., Shaw, B. F. y Emery, G. (1979). *Cognitive Therapy of Depression*. Guilford Press."
+  - "Ilustraciones: [いらすとや (Irasutoya)](https://www.irasutoya.com/), uso libre no comercial."
 ---
 
 <aside class="resumen">
@@ -66,6 +67,8 @@ Hay muchas imágenes de este tipo, como el dibujo en el que se puede ver a una j
 
 ## Percibir con emociones
 
+<figure class="ilustracion"><img src="/img/ilustraciones/tres-emociones.webp" alt="" loading="lazy" width="480" height="265"></figure>
+
 Algo similar sucede con lo que sentimos. La palabra **emoción** viene del latín *emovere*, "mover hacia afuera": las emociones nos ponen en movimiento, nos preparan para actuar.
 
 - **Charles Darwin** (1872) observó que las **expresiones** de las emociones se parecen entre personas de distintas culturas y también en otros animales, y que muchas tuvieron una utilidad. El miedo, por ejemplo, nos prepara para huir de un peligro.
@@ -75,6 +78,8 @@ Algo similar sucede con lo que sentimos. La palabra **emoción** viene del latí
 Por eso, ante una misma situación, dos personas pueden sentir cosas muy distintas. No solo cuenta lo que pasó, sino **cómo lo percibió cada una**. Eso no vuelve todo relativo: hay hechos, como el maltrato, que no dependen de la interpretación.
 
 ## Cuando la lectura se equivoca
+
+<figure class="ilustracion"><img src="/img/ilustraciones/miedo-timbre.webp" alt="" loading="lazy" width="325" height="360"></figure>
 
 Así como el cerebro puede ver mal una línea, también puede **leer mal una situación**. A esas lecturas equivocadas que hacemos de forma automática se las llama **distorsiones cognitivas**. Son más frecuentes cuando hay estrés, ansiedad o tristeza, y pueden hacernos reaccionar de más.
 

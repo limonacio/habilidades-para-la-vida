@@ -155,3 +155,7 @@ a { color: inherit; }
 .eco-n > b { font-family: var(--display); font-weight: 800; font-size: 1.05rem; color: var(--c, #5B21B6); }
 .eco-n .eco-n .eco-n .eco-n { justify-content: center; padding-top: 0; }
 .eco figcaption { margin-top: 10px; font-size: .85rem; opacity: .8; }
+
+/* Ilustración suelta dentro de un tema (Irasutoya): centrada, tamaño moderado y el mismo fondo que las tarjetas */
+.ilustracion { margin: 8px auto 24px; text-align: center; }
+.ilustracion img { display: inline-block; width: auto; max-width: min(100%, 300px); max-height: 200px; height: auto; background: #fffdf8; border-radius: 14px; padding: 12px; box-sizing: border-box; }

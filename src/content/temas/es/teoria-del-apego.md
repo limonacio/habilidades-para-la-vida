@@ -13,6 +13,7 @@ fuentes:
   - "Fonagy, P. (2004). *Teoría del apego y psicoanálisis*. Espaxs."
   - "Bowlby, J. (1988). *A Secure Base*. Basic Books. (En español: *Una base segura*, Paidós.)"
   - "Winnicott, D. W. (1953). Transitional objects and transitional phenomena. *International Journal of Psycho-Analysis*, 34."
+  - "Ilustraciones: [いらすとや (Irasutoya)](https://www.irasutoya.com/), uso libre no comercial."
 ---
 
 <aside class="resumen">
@@ -28,6 +29,8 @@ fuentes:
 
 ## Qué es el apego
 
+<figure class="ilustracion"><img src="/img/ilustraciones/apego-brazos.webp" alt="" loading="lazy" width="249" height="360"></figure>
+
 Los seres humanos nacemos sin poder sobrevivir solos. Un bebé no puede alimentarse, abrigarse ni calmarse por sí mismo: necesita a alguien que lo haga. El vínculo emocional que se forma con esa persona (la madre, el padre, una abuela o quien cumpla ese papel) se llama **apego**.
 
 El psiquiatra y psicoanalista inglés **John Bowlby** (1907-1990) fue quien estudió por qué niñas y niños se apegan con tanta fuerza a quienes los cuidan, y qué les pasa cuando se separan de ellos. Para Bowlby, el apego es una **conducta instintiva**: buscar la cercanía de quien nos protege es una forma de sobrevivir, que después se va moldeando en la relación con los otros.
@@ -37,6 +40,8 @@ En ese vínculo aprendemos algo fundamental: a **regular nuestras emociones**. C
 Bowlby se apoyó en estudios con animales. El zoólogo **Konrad Lorenz** mostró que las crías de ganso forman un vínculo fuerte con la primera figura en movimiento que ven, y la siguen a todas partes. Y el psicólogo **Harry Harlow**, en experimentos con monos, mostró que las crías preferían una "madre" de tela suave antes que una de alambre que les daba leche: necesitaban **contacto y consuelo**, no solo alimento.
 
 ## La base segura
+
+<figure class="ilustracion"><img src="/img/ilustraciones/base-segura.webp" alt="" loading="lazy" width="317" height="360"></figure>
 
 Una de las ideas centrales de Bowlby y de Ainsworth es la de **base segura**. Un niño que confía en que quien lo cuida va a estar disponible cuando lo necesite se anima a **explorar el mundo**: se aleja, juega, prueba cosas nuevas, porque sabe que tiene a dónde volver si algo sale mal.
 
@@ -60,6 +65,8 @@ Más tarde, **Mary Main** y **Judith Solomon** (1990) describieron un cuarto est
 
 ## No hace falta ser perfecto
 
+<figure class="ilustracion"><img src="/img/ilustraciones/berrinche.webp" alt="" loading="lazy" width="286" height="360"></figure>
+
 Hablar de apego no es para culpar a madres ni a padres. Nadie puede responder bien todas las veces. El pediatra y psicoanalista inglés **Donald Winnicott** hablaba de una madre "suficientemente buena" (hoy se diría: quien cría, sea madre, padre u otra persona): alguien que responde lo bastante seguido, que se equivoca y repara.
 
 > **Idea clave**
@@ -69,6 +76,8 @@ Hablar de apego no es para culpar a madres ni a padres. Nadie puede responder bi
 Además, quien cría también necesita apoyo. Una madre o un padre que vive con violencia, con mucho estrés o sin ayuda tiene más dificultades para estar disponible, y eso no es su culpa ni se resuelve solo con voluntad: hacen falta redes, tiempo y políticas públicas. Cuando hay violencia, la responsabilidad es de quien la ejerce.
 
 ## No es un destino
+
+<figure class="ilustracion"><img src="/img/ilustraciones/consulta.webp" alt="" loading="lazy" width="344" height="360"></figure>
 
 Los estilos de apego describen **tendencias, no etiquetas fijas**. Nadie es "un evitativo" para siempre. El maltrato en la infancia repercute en la vida adulta, pero reconocerlo permite buscar ayuda, cambiar y aprender a cuidarse y a cuidar a las personas que queremos.
 
