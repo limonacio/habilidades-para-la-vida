@@ -10,6 +10,7 @@ fuentes:
   - "McKay, M., Davis, M. y Fanning, P. (1983). *Messages: The Communication Skills Book*. New Harbinger."
   - "McKay, M., Wood, J. C. y Brantley, J. (2007). *Manual práctico de terapia dialéctico conductual*. Desclée de Brouwer (ed. en español)."
   - "Ley 26.485, art. 9 y art. 28 (prohibición de la mediación en casos de violencia)."
+  - "Ilustraciones: [いらすとや (Irasutoya)](https://www.irasutoya.com/), uso libre no comercial."
 ---
 
 <aside class="resumen">
@@ -24,6 +25,8 @@ fuentes:
 </aside>
 
 ## Aprender a poner límites
+
+<figure class="ilustracion"><img src="/img/ilustraciones/decir-que-no.webp" alt="" loading="lazy" width="262" height="360"></figure>
 
 La capacidad de decir **"no"** es imprescindible. Permite que los demás conozcan nuestras necesidades y prioridades, y nos protege de cargar con más de lo que podemos.
 
@@ -75,12 +78,16 @@ Una crítica también puede ser **información útil**: nos muestra algo de la r
 
 ## La negociación
 
+<figure class="ilustracion"><img src="/img/ilustraciones/conversar.webp" alt="" loading="lazy" width="422" height="360"></figure>
+
 **Negociar** es una forma de reducir los conflictos cuando dos personas quieren cosas distintas. No se trata de ganarle al otro, sino de encontrar una solución en la que **las dos partes ganen algo**. Para eso hace falta:
 
 - escuchar al otro **sin intentar demostrarle que está equivocado**;
 - partir de la idea de que **sus necesidades son tan importantes como las propias**.
 
 ## Los seis pasos de la negociación
+
+<figure class="ilustracion"><img src="/img/ilustraciones/acuerdo.webp" alt="" loading="lazy" width="334" height="360"></figure>
 
 1. **Saber qué se quiere.** Ser lo más concreto posible. "Quiero ser feliz" o "quiero que me respetes" son demasiado vagos para negociar.
 2. **Decirlo en términos de conducta.** Decir claramente qué esperamos que el otro haga. *"Quiero que laves los platos antes de ponerte a mirar la tele."*

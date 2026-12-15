@@ -13,6 +13,7 @@ fuentes:
   - "Ley 26.618 (2010), de matrimonio igualitario. Infoleg."
   - "Código Civil y Comercial de la Nación (2015), arts. 638 a 676 (responsabilidad parental, cuidado personal y progenitor afín) y art. 707. Infoleg."
   - "American Academy of Pediatrics. *Cómo hablarles a los niños sobre el divorcio*. HealthyChildren.org."
+  - "Ilustraciones: [いらすとや (Irasutoya)](https://www.irasutoya.com/), uso libre no comercial."
 ---
 
 <aside class="resumen">
@@ -27,6 +28,8 @@ fuentes:
 </aside>
 
 ## La familia cambia
+
+<figure class="ilustracion"><img src="/img/ilustraciones/familias-diversas.webp" alt="" loading="lazy" width="480" height="288"></figure>
 
 Para el psiquiatra Jorge Barudy, la familia es un **sistema abierto**, en interacción continua con la sociedad: lo que pasa adentro refleja lo que pasa afuera.
 
@@ -47,6 +50,8 @@ Una misma persona puede pasar por varias de estas formas a lo largo de su vida: 
 > No hay una única forma correcta de ser familia: lo que importa es el buen trato y el cuidado.
 
 ## Lo que aprendemos en familia
+
+<figure class="ilustracion"><img src="/img/ilustraciones/familia-extensa.webp" alt="" loading="lazy" width="480" height="344"></figure>
 
 Nadie nace "hecho". Nos vamos formando a lo largo del tiempo, en los vínculos con la familia, los amigos, la escuela, el barrio, el club o el trabajo. Esas experiencias nos dejan marcas buenas y malas: algunas nos alegran y otras nos duelen, pero todas nos enseñan algo.
 
@@ -75,6 +80,8 @@ Las pautas que siguen son para separaciones sin violencia. Cuando hay violencia,
 
 ### Cómo contárselo
 
+<figure class="ilustracion"><img src="/img/ilustraciones/mama-consuela.webp" alt="" loading="lazy" width="219" height="360"></figure>
+
 Según la Academia Estadounidense de Pediatría, algunas pautas ayudan:
 
 1. **Contarlo juntos**, si es posible, y antes de que uno de los dos se vaya de la casa.
@@ -85,6 +92,8 @@ Según la Academia Estadounidense de Pediatría, algunas pautas ayudan:
 6. **Dejar lugar a sus emociones**: pueden enojarse, ponerse tristes o no decir nada. Todas las reacciones son válidas, y es probable que vuelvan a preguntar varias veces.
 
 ### Qué evitar
+
+<figure class="ilustracion"><img src="/img/ilustraciones/chico-en-el-medio.webp" alt="" loading="lazy" width="465" height="360"></figure>
 
 - **Desautorizar al otro progenitor:** frases como "no le hagas caso a tu madre" o "tu padre no sabe lo que dice" confunden a los hijos sobre a quién respetar.
 - **Obligarlos a elegir bando** o a hacer alianzas para "ganarle" al otro.

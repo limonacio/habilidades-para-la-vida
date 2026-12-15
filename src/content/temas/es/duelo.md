@@ -14,6 +14,7 @@ fuentes:
   - "Organización Mundial de la Salud (2014). *Prevención del suicidio: un imperativo global*."
   - "[Centro de Asistencia al Suicida](https://www.asistenciaalsuicida.org.ar/)."
   - "Trivers, R. L. (1971). The evolution of reciprocal altruism. *The Quarterly Review of Biology*, 46(1), 35-57."
+  - "Ilustraciones: [いらすとや (Irasutoya)](https://www.irasutoya.com/), uso libre no comercial."
 ---
 
 <aside class="resumen">
@@ -29,6 +30,8 @@ fuentes:
 
 
 ## Perder un vínculo
+
+<figure class="ilustracion"><img src="/img/ilustraciones/album-recuerdos.webp" alt="" loading="lazy" width="415" height="360"></figure>
 
 Según John Bowlby, el ser humano viene al mundo preparado para formar vínculos, amar y comprometerse, y por eso también para sufrir cuando los pierde. Nuestras relaciones son a la vez nuestra mayor fuerza y nuestra mayor fragilidad (ver [Teoría del apego](/temas/teoria-del-apego/)).
 
@@ -68,6 +71,8 @@ Desear reencontrarse con la persona que murió es frecuente en el duelo. Pero **
 Algunas cosas ayudan a prevenir que el duelo se complique: acompañar especialmente a quien cuidó a la persona durante una enfermedad, contar lo que pasó a toda la familia (también a niñas y niños, con palabras acordes a su edad) y evitar culpabilizar o culpabilizarse.
 
 ## Cómo acompañar a alguien en duelo
+
+<figure class="ilustracion"><img src="/img/ilustraciones/acompanar-duelo.webp" alt="" loading="lazy" width="402" height="360"></figure>
 
 Muchas veces no sabemos qué decir frente a alguien que perdió a un ser querido, y por miedo a equivocarnos nos alejamos. Algunas pautas que ayudan:
 
