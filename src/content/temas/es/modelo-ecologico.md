@@ -13,7 +13,7 @@ fuentes:
   - "Organización Mundial de la Salud (2002). *Informe mundial sobre la violencia y la salud*. Krug, E. G. y otros (eds.)."
   - "Convención de Belém do Pará (1994), aprobada en la Argentina por la Ley 24.632."
   - "Ley 26.485 de Protección Integral a las Mujeres y Decreto Reglamentario 1011/2010 (Argentina)."
-  - "Ley 26.150 de Educación Sexual Integral (2006) y Ley 27.499, Ley Micaela (2019)."
+  - "Ley 26.150 de Educación Sexual Integral (2006) y Ley 27.499, Ley Micaela (2018)."
 ---
 
 <aside class="resumen">
@@ -70,7 +70,7 @@ Esta guía agrega un quinto nivel, el **histórico** (el cronosistema de Bronfen
 
 ### Riesgo no es destino ni excusa
 
-Que algo sea un **factor de riesgo** quiere decir que, cuando está presente, la violencia es más probable. **No quiere decir que la cause ni que la excuse.** El alcohol, por ejemplo, puede hacer más graves los episodios, pero no explica por qué la violencia se dirige justo hacia la pareja y no hacia el jefe. Y la gran mayoría de quienes ejercen violencia de género no tienen un trastorno mental grave. Lo que pesa en todos los niveles es la **desigualdad de poder** entre los géneros (ver [Patriarcado y masculinidades](/temas/patriarcado-y-masculinidades/)).
+Que algo sea un **factor de riesgo** quiere decir que, cuando está presente, la violencia es más probable. **No quiere decir que la cause ni que la excuse.** El alcohol, por ejemplo, puede hacer más graves los episodios, pero no explica por qué la violencia se dirige justo hacia la pareja y no hacia el jefe. Y la gran mayoría de quienes ejercen violencia de género no tienen un trastorno mental grave. Lo que pesa en todos los niveles es la **desigualdad de poder** entre los géneros (ver [Patriarcado y masculinidades](/temas/patriarcado-y-masculinidades/#qué-es-el-patriarcado)).
 
 ## Un ejemplo, nivel por nivel
 
@@ -81,7 +81,7 @@ Marta vive con Diego, que la insulta y le revisa el celular. Si miramos solo a D
 - **Comunitario:** los vecinos escuchan los gritos, pero nadie dice nada; en el barrio no hay un lugar donde consultar.
 - **Social:** circulan chistes y canciones que muestran los celos como prueba de amor, y Marta conoce mujeres a las que no les tomaron la denuncia o no las protegieron a tiempo, así que piensa que denunciar "no sirve".
 
-Cada nivel abre también una **puerta para intervenir**: un espacio para que Diego se haga cargo de su violencia, una red de amigas para Marta, vecinos que sepan que pueden llamar al 144, una comisaría y una justicia que tomen la denuncia y den medidas de protección a tiempo, campañas que desarmen los mitos del amor romántico (ver [Mitos del amor romántico](/temas/mitos-del-amor-romantico/)).
+Cada nivel abre también una **puerta para intervenir**: un espacio para que Diego se haga cargo de su violencia, una red de amigas para Marta, vecinos que sepan que pueden llamar al 144, una comisaría y una justicia que tomen la denuncia y den medidas de protección a tiempo, campañas que desarmen los mitos del amor romántico (ver [Mitos del amor romántico](/temas/mitos-del-amor-romantico/#los-mitos-más-comunes)).
 
 ## Para qué sirve el enfoque
 
@@ -94,7 +94,7 @@ Cada nivel abre también una **puerta para intervenir**: un espacio para que Die
 
 ## El modelo en las leyes y en la escuela
 
-El modelo ecológico recoge lo que plantean los principales acuerdos internacionales: la **Declaración sobre la Eliminación de la Violencia contra la Mujer** (Naciones Unidas, 1993), la **Convención de Belém do Pará** (1994), que la Argentina aprobó con la Ley 24.632, y la **Declaración de Bogotá** sobre ciudades seguras para mujeres y niñas (2004). En el país, se refleja en la **Ley 26.485** y su decreto reglamentario 1011/2010, que piden intervenir de manera integral, con distintos organismos a la vez (ver [Legislación](/temas/legislacion/)).
+El modelo ecológico recoge lo que plantean los principales acuerdos internacionales: la **Declaración sobre la Eliminación de la Violencia contra la Mujer** (Naciones Unidas, 1993), la **Convención de Belém do Pará** (1994), que la Argentina aprobó con la Ley 24.632, y la **Declaración de Bogotá** sobre ciudades seguras para mujeres y niñas (2004). En el país, se refleja en la **Ley 26.485** y su decreto reglamentario 1011/2010, que piden intervenir de manera integral, con distintos organismos a la vez (ver [Legislación](/temas/legislacion/#la-ley-26485-la-ley-central-en-la-argentina)).
 
 En la escuela, el enfoque sirve para pensar el **acoso escolar**: en lugar de buscar solo "al chico problemático", permite preguntarse qué sentido le dan al acoso quienes participan, qué pasa en el grupo, en la familia, en la institución y en la cultura que lo rodea.
 

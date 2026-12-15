@@ -112,6 +112,8 @@ Cada tema en español sigue esta estructura:
 3. **Una "Idea clave"** (`> **Idea clave**`) que no repita el recuadro.
 4. En temas de violencia: dónde pedir ayuda (144, 911, 102; 135 para riesgo suicida) y el aviso de que las técnicas de pareja o negociación no aplican cuando hay violencia.
 
+Enlaces entre temas: cada concepto se desarrolla en **un solo tema** y los demás lo mencionan con un enlace **a la sección exacta** (`/temas/<tema>/#<id-de-la-sección>`), por ejemplo `(ver [Violencia de género](/temas/violencia-de-genero/#qué-es))`. Así no se repite contenido y quien lee no pierde el hilo: en el tema de destino aparece el botón "← Volver a <tema>", que lo devuelve a la misma altura donde estaba leyendo.
+
 Proceso: se guarda la versión anterior en `MATERIAL NUEVO…/_texto_extraido/<tema>.ANTES.md`, se reescribe, lo revisan tres agentes (sociología, psicología y lingüística), se corrige, se compila y se pasa el ACP.
 
 ## Agentes y división del trabajo

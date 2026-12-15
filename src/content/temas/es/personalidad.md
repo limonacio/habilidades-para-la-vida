@@ -23,7 +23,7 @@ fuentes:
 
 ## Qué es la personalidad
 
-La **personalidad** es el conjunto de formas habituales que tiene cada persona de pensar, de sentir, de actuar y de relacionarse con los demás. Se forma a lo largo de la vida, a partir del temperamento con el que nacemos y de las experiencias que vivimos, sobre todo en la infancia (ver [Teoría del apego](/temas/teoria-del-apego/)).
+La **personalidad** es el conjunto de formas habituales que tiene cada persona de pensar, de sentir, de actuar y de relacionarse con los demás. Se forma a lo largo de la vida, a partir del temperamento con el que nacemos y de las experiencias que vivimos, sobre todo en la infancia (ver [Teoría del apego](/temas/teoria-del-apego/#qué-es-el-apego)).
 
 Todas las personas tenemos un **estilo** de personalidad, y casi siempre con rasgos de varios tipos. Alguien puede ser ordenado y exigente, otra persona desconfiada, otra muy independiente. Eso no es un problema: es lo que nos hace distintos.
 
@@ -113,7 +113,7 @@ Se ve frágil y siente que necesita unirse a alguien más fuerte, que le dé lo 
 - **Estrategia:** cuidar la relación a cualquier costo, subordinándose y tratando de agradar.
 - **Afecto:** ansiedad ante una posible ruptura, tristeza profunda si pierde a esa persona, y alivio o euforia cuando siente que el vínculo está asegurado.
 
-*Por ejemplo:* alguien que no toma ninguna decisión sin consultar y que aguanta mucho con tal de no quedarse solo. Este estilo puede hacer más difícil salir de una relación que hace daño, pero la responsabilidad de la violencia es siempre de quien la ejerce (ver [Mitos del amor romántico y celos](/temas/mitos-del-amor-romantico/)). Y al revés: que una mujer siga en una relación violenta casi nunca se explica por su personalidad. Pesan el miedo, la dependencia económica, los hijos y el propio ciclo de la violencia (ver [El ciclo de la violencia](/temas/ciclo-de-la-violencia/)).
+*Por ejemplo:* alguien que no toma ninguna decisión sin consultar y que aguanta mucho con tal de no quedarse solo. Este estilo puede hacer más difícil salir de una relación que hace daño, pero la responsabilidad de la violencia es siempre de quien la ejerce (ver [Mitos del amor romántico y celos](/temas/mitos-del-amor-romantico/#los-mitos-más-comunes)). Y al revés: que una mujer siga en una relación violenta casi nunca se explica por su personalidad. Pesan el miedo, la dependencia económica, los hijos y el propio ciclo de la violencia (ver [El ciclo de la violencia](/temas/ciclo-de-la-violencia/#por-qué-cuesta-tanto-salir)).
 
 ### Estilo por evitación
 
@@ -139,7 +139,7 @@ Es **contestatario**, pero en el fondo busca el reconocimiento y el apoyo de la 
 - **Estrategia:** la **resistencia pasiva**: decir que sí y después no hacerlo, demorar, "olvidarse", cumplir a medias o esquivar las reglas sin enfrentarlas abiertamente (Beck y Freeman, 1990).
 - **Afecto:** un enojo que no se expresa de manera directa.
 
-*Por ejemplo:* alguien que acepta una tarea que no quería hacer y después la entrega tarde y mal, sin decir nunca que no estaba de acuerdo. Ver también los estilos de comunicación en [Habilidades interpersonales](/temas/habilidades-interpersonales/).
+*Por ejemplo:* alguien que acepta una tarea que no quería hacer y después la entrega tarde y mal, sin decir nunca que no estaba de acuerdo. Ver también los estilos de comunicación en [Habilidades interpersonales](/temas/habilidades-interpersonales/#los-estilos-de-comunicación).
 
 ## Para qué sirve conocer los estilos
 
@@ -147,4 +147,4 @@ Es **contestatario**, pero en el fondo busca el reconocimiento y el apoyo de la 
 - **Para entender a otros**, con más paciencia y menos juicio. Detrás de una conducta difícil suele haber un miedo.
 - **No para etiquetar.** Decirle a alguien "sos un narcisista" o "sos un paranoico" no ayuda y suele lastimar.
 
-Las creencias de cada estilo se pueden trabajar en terapia, por ejemplo con las herramientas de [Pensamientos automáticos](/temas/pensamientos-automaticos/) y [Pensar correctamente](/temas/pensar-correctamente/). Si alguno de estos patrones te genera mucho sufrimiento, buscar ayuda profesional puede hacer una gran diferencia.
+Las creencias de cada estilo se pueden trabajar en terapia, por ejemplo con las herramientas de [Pensamientos automáticos](/temas/pensamientos-automaticos/#cómo-cuestionarlos) y [Pensar correctamente](/temas/pensar-correctamente/#la-d-discutir-la-creencia). Si alguno de estos patrones te genera mucho sufrimiento, buscar ayuda profesional puede hacer una gran diferencia.

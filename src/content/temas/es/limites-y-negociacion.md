@@ -74,7 +74,7 @@ Aunque intentemos hacer las cosas lo mejor posible, siempre va a haber momentos 
 
 Una crítica también puede ser **información útil**: nos muestra algo de la relación que quizás no estábamos viendo.
 
-**Crítica no es maltrato.** Una crítica se refiere a una acción o a una decisión. Humillar, desvalorizar o despreciar a alguien de forma repetida no es una crítica: es **violencia psicológica** (ver [Violencia de género](/temas/violencia-de-genero/)).
+**Crítica no es maltrato.** Una crítica se refiere a una acción o a una decisión. Humillar, desvalorizar o despreciar a alguien de forma repetida no es una crítica: es **violencia psicológica** (ver [Violencia de género](/temas/violencia-de-genero/#los-tipos-de-violencia-art-5)).
 
 ## La negociación
 

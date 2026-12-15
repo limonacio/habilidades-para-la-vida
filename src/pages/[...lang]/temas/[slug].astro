@@ -93,6 +93,9 @@ const ruta = {
     <a id="volver-autoeval" class="volver-autoeval" hidden
       data-texto={QUIZ[lang]!.textos.volverA}></a>
   )}
+  <!-- Si se llegó desde un enlace de otro tema, botón para volver justo adonde se estaba leyendo -->
+  <a id="volver-tema" class="volver-autoeval" hidden href="#"
+    data-texto={({ es: 'Volver a', en: 'Back to', pt: 'Voltar para' } as Record<string, string>)[lang] ?? 'Volver a'}></a>
 </Base>
 
 <script>
@@ -116,6 +119,37 @@ const ruta = {
       a.textContent = st.terminado ? `← ${a.dataset.texto}` : `← ${a.dataset.texto} · ${st.i + 1}/${st.ids.length}`;
       a.hidden = false;
       document.body.style.paddingBottom = '80px'; // que el botón no tape el final de la página
+    }
+  }
+
+  // Botón "Volver a <tema anterior>": al tocar un enlace del texto hacia otro tema, se guarda
+  // de dónde se venía (sessionStorage: solo esta pestaña). En el tema de destino aparece el botón;
+  // con history.back() el navegador vuelve a la misma altura de la página que se estaba leyendo.
+  {
+    document.querySelector('.prosa')?.addEventListener('click', (e) => {
+      const a = (e.target as HTMLElement).closest('a');
+      if (!a) return;
+      const u = new URL(a.href, location.href);
+      if (u.origin !== location.origin || !u.pathname.includes('/temas/') || u.pathname === location.pathname) return;
+      try {
+        sessionStorage.setItem('volver-tema', JSON.stringify({ url: location.pathname, titulo: document.querySelector('h1')?.textContent?.trim() ?? '', destino: u.pathname }));
+      } catch {}
+    });
+    const b = document.getElementById('volver-tema') as HTMLAnchorElement | null;
+    let v: { url: string; titulo: string; destino: string } | null = null;
+    try { v = JSON.parse(sessionStorage.getItem('volver-tema') ?? 'null'); } catch {}
+    const desde = (() => { try { return new URL(document.referrer).pathname; } catch { return ''; } })();
+    if (b && v && v.destino === location.pathname && desde === v.url) {
+      b.textContent = `← ${b.dataset.texto} ${v.titulo}`;
+      b.href = v.url;
+      b.hidden = false;
+      document.getElementById('volver-autoeval')?.setAttribute('hidden', ''); // un solo botón a la vez
+      document.body.style.paddingBottom = '80px';
+      b.addEventListener('click', (e) => {
+        e.preventDefault();
+        try { sessionStorage.removeItem('volver-tema'); } catch {}
+        if (history.length > 1) history.back(); else location.href = v!.url;
+      });
     }
   }
 

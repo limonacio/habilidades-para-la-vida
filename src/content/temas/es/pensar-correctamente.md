@@ -94,8 +94,8 @@ Ellis concluyó que casi todos los mitos se pueden resumir en tres grandes exige
 2. Sobre los demás: "Deben tratarme con amabilidad y justicia, o son despreciables".
 3. Sobre la vida: "Las condiciones deben ser favorables, o la vida es terrible e insoportable".
 
-Si reconocés alguna de estas exigencias en tu forma de pensar, podés usar la D: ponerla en duda y transformarla en una preferencia. Las herramientas de [Pensamientos automáticos](/temas/pensamientos-automaticos/) y [Distorsiones cognitivas](/temas/distorsiones-cognitivas/) ayudan a detectarlas a tiempo.
+Si reconocés alguna de estas exigencias en tu forma de pensar, podés usar la D: ponerla en duda y transformarla en una preferencia. Las herramientas de [Pensamientos automáticos](/temas/pensamientos-automaticos/#cómo-cuestionarlos) y [Distorsiones cognitivas](/temas/distorsiones-cognitivas/#los-tipos-más-comunes) ayudan a detectarlas a tiempo.
 
 ## Un límite importante
 
-Estas ideas sirven para las situaciones de todos los días: un desacuerdo, una crítica, un plan que no salió. **No sirven para aceptar la violencia.** Que "no podamos controlar lo que hacen los demás", que "pocas personas son absolutamente malas" o que "la infelicidad viene de lo que nos decimos" no significa que haya que tolerar el maltrato ni dejar de pedir ayuda. Frente a la violencia, el problema no está en lo que pensamos: hay derecho a protegerse y a exigir que quien la ejerce se haga responsable (ver [Violencia de género](/temas/violencia-de-genero/)).
+Estas ideas sirven para las situaciones de todos los días: un desacuerdo, una crítica, un plan que no salió. **No sirven para aceptar la violencia.** Que "no podamos controlar lo que hacen los demás", que "pocas personas son absolutamente malas" o que "la infelicidad viene de lo que nos decimos" no significa que haya que tolerar el maltrato ni dejar de pedir ayuda. Frente a la violencia, el problema no está en lo que pensamos: hay derecho a protegerse y a exigir que quien la ejerce se haga responsable (ver [Violencia de género](/temas/violencia-de-genero/#qué-es)).

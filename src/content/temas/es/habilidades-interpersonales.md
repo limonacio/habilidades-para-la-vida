@@ -39,7 +39,7 @@ Lo importante es que **son habilidades**: no se nace con ellas ni se tienen o no
 
 ## Por qué importan los vínculos
 
-Las relaciones con los demás (la pareja, la familia, las amistades, el trabajo) nos dan compañía, apoyo y la posibilidad de querer y ser queridos. Pero sostenerlas no es automático: requiere habilidades. Las más importantes son la **asertividad**, saber **pedir**, saber **decir que no** (ver [Límites y negociación](/temas/limites-y-negociacion/)) y **negociar** los conflictos sin dañar la relación.
+Las relaciones con los demás (la pareja, la familia, las amistades, el trabajo) nos dan compañía, apoyo y la posibilidad de querer y ser queridos. Pero sostenerlas no es automático: requiere habilidades. Las más importantes son la **asertividad**, saber **pedir**, saber **decir que no** (ver [Límites y negociación](/temas/limites-y-negociacion/#aprender-a-poner-límites)) y **negociar** los conflictos sin dañar la relación.
 
 ## Prestar atención
 
@@ -83,7 +83,7 @@ Todo junto: *"La cocina está llena de platos sucios de anoche. Cuando llego y l
 - **Consistentes:** si se dicen, se cumplen, cada vez.
 - **Posibles de sostener:** que quien las pone pueda cumplirlas sin perjudicarse.
 
-Las amenazas de separación o de suicidio no son consecuencias: suelen perjudicar a quien las dice. Si alguien amenaza con quitarse la vida, tomalo en serio y pedí ayuda: **Línea 135** (desde CABA y GBA), **(011) 5275-1135** o **0800 345 1435** desde todo el país. Y **si hay violencia, la herramienta no es negociar consecuencias, sino pedir ayuda** (ver [El ciclo de la violencia](/temas/ciclo-de-la-violencia/) y la Línea 144).
+Las amenazas de separación o de suicidio no son consecuencias: suelen perjudicar a quien las dice. Si alguien amenaza con quitarse la vida, tomalo en serio y pedí ayuda: **Línea 135** (desde CABA y GBA), **(011) 5275-1135** o **0800 345 1435** desde todo el país. Y **si hay violencia, la herramienta no es negociar consecuencias, sino pedir ayuda** (ver [El ciclo de la violencia](/temas/ciclo-de-la-violencia/#qué-es) y la Línea 144).
 
 ## Los dos equilibrios de una relación
 

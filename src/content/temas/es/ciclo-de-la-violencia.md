@@ -45,7 +45,7 @@ En el modelo original de Walker hay tres fases: acumulación de tensión, estall
 
 1. **Luna de miel:** un período de romance en el que todo parece estar bien. Ella siente que así es él "de verdad".
 2. **Acumulación de tensión:** crecen los roces, las críticas, los silencios y los reproches. Ella siente que tiene que "caminar sobre cáscaras de huevo" para no provocar un estallido. Por ejemplo, cuida lo que dice, cocina lo que a él le gusta o deja de ver a sus amigas para evitar problemas.
-3. **Período violento:** estalla la violencia, en cualquiera de sus formas: física, psicológica, sexual, económica o simbólica (ver [Violencia de género](/temas/violencia-de-genero/)). Él suele echarle la culpa a ella o a algo externo: "me provocaste", "estaba borracho", "tuve un mal día".
+3. **Período violento:** estalla la violencia, en cualquiera de sus formas: física, psicológica, sexual, económica o simbólica (ver [Violencia de género](/temas/violencia-de-genero/#los-tipos-de-violencia-art-5)). Él suele echarle la culpa a ella o a algo externo: "me provocaste", "estaba borracho", "tuve un mal día".
 4. **Temor a perder la relación:** aparecen el arrepentimiento, los pedidos de perdón y las promesas de cambio: regalos, flores, "nunca más va a pasar", "voy a ir a terapia". Así se vuelve a la luna de miel, y el ciclo empieza de nuevo.
 
 > **Idea clave**
@@ -76,7 +76,7 @@ Desde afuera, muchas veces se pregunta "¿por qué no se va?". Esa pregunta pone
 - **Los hijos:** el deseo de que tengan a su padre, o el miedo a perderlos.
 - **La esperanza:** las fases de luna de miel la hacen creer que él va a cambiar.
 - **La culpa y la vergüenza:** después de tanto escuchar "es culpa tuya", muchas mujeres terminan creyéndolo.
-- **Los mitos del amor romántico:** "el amor todo lo puede", "los celos son una prueba de amor" (ver [Mitos del amor romántico y celos](/temas/mitos-del-amor-romantico/)).
+- **Los mitos del amor romántico:** "el amor todo lo puede", "los celos son una prueba de amor" (ver [Mitos del amor romántico y celos](/temas/mitos-del-amor-romantico/#los-mitos-más-comunes)).
 
 Salir de la violencia suele ser **un proceso, no un momento**. Es común que una mujer se vaya y vuelva varias veces antes de poder salir del todo. Eso no es un fracaso ni una falta de voluntad.
 
@@ -103,7 +103,7 @@ Si alguien de tu entorno vive violencia:
 - **Contale de la Línea 144**: no hace falta hacer una denuncia para llamar, y también podés llamar vos para pedir orientación sobre cómo ayudarla.
 - Si hay un **riesgo inmediato**, llamá al **911**.
 
-Si sos vos quien ejerce violencia, reconocerlo es el primer paso. No es un problema de "perder el control": es una forma de ejercer poder, y la responsabilidad es tuya. Hay espacios, muchas veces públicos y gratuitos, que trabajan con varones que ejercen violencia (ver [Patriarcado y masculinidades](/temas/patriarcado-y-masculinidades/)). Trabajar el enojo puede ayudar, pero no reemplaza esa responsabilidad (ver [Entendimiento de la ira](/temas/entendimiento-de-la-ira/)).
+Si sos vos quien ejerce violencia, reconocerlo es el primer paso. No es un problema de "perder el control": es una forma de ejercer poder, y la responsabilidad es tuya. Hay espacios, muchas veces públicos y gratuitos, que trabajan con varones que ejercen violencia (ver [Patriarcado y masculinidades](/temas/patriarcado-y-masculinidades/#hacia-otras-masculinidades)). Trabajar el enojo puede ayudar, pero no reemplaza esa responsabilidad (ver [Entendimiento de la ira](/temas/entendimiento-de-la-ira/#enojo-y-violencia-no-son-lo-mismo)).
 
 ## Para qué sirve conocerlo
 

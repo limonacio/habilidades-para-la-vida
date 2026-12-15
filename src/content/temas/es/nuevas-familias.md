@@ -63,7 +63,7 @@ Formar una familia propia también implica negociar con las **familias de origen
 
 Solemos pensar la familia como un lugar de amor, incompatible con la agresión. Pero, como señalan Cecilia Grosman y Silvia Mesterman, a veces es una **escuela de violencia**, donde niñas y niños aprenden que agredir sirve para controlar a los demás y conseguir lo que uno quiere.
 
-**La familia como espacio de conflicto.** Cada integrante vive presiones afuera (en el trabajo, por el dinero, con problemas que no puede resolver) y muchas veces trae esas tensiones a casa. Por ejemplo, alguien que tuvo un mal día en el trabajo llega y grita por cualquier cosa. Esas presiones pueden tensar la vida familiar, pero **no explican ni justifican la violencia**: cuando la tensión se descarga sobre las mujeres o los hijos, es porque hay una relación desigual de poder (ver [Violencia de género](/temas/violencia-de-genero/)).
+**La familia como espacio de conflicto.** Cada integrante vive presiones afuera (en el trabajo, por el dinero, con problemas que no puede resolver) y muchas veces trae esas tensiones a casa. Por ejemplo, alguien que tuvo un mal día en el trabajo llega y grita por cualquier cosa. Esas presiones pueden tensar la vida familiar, pero **no explican ni justifican la violencia**: cuando la tensión se descarga sobre las mujeres o los hijos, es porque hay una relación desigual de poder (ver [Violencia de género](/temas/violencia-de-genero/#qué-es)).
 
 El maltrato no es solo físico. También son formas de maltrato infantil la manipulación, el desprecio o el **descuido**: no ejercer el rol de madre o de padre, no estar presente, no cuidar. No es lo mismo que la falta de recursos: cuando una familia no puede cubrir lo básico, le corresponde al Estado acompañarla.
 
@@ -76,7 +76,7 @@ Antes de la ley de divorcio vincular (Ley 23.515, de 1987), se creía que la sep
 - Niñas y niños pequeños suelen preguntarse "si me quieren, ¿por qué se separan?", y a veces creen que la culpa es suya, por haberse "portado mal". Conviene decirles con claridad que no lo es.
 - Lo que más daña no es la separación en sí, sino el **conflicto sostenido entre los adultos**: las peleas delante de los hijos, los mensajes contradictorios, las acusaciones.
 
-Las pautas que siguen son para separaciones sin violencia. Cuando hay violencia, proteger a los hijos no es "desautorizar" ni "poner en contra" (ver [Efectos de la violencia de género en las infancias](/temas/efectos-en-las-infancias/)), y conviene pedir orientación antes de comunicar la separación (Línea 144).
+Las pautas que siguen son para separaciones sin violencia. Cuando hay violencia, proteger a los hijos no es "desautorizar" ni "poner en contra" (ver [Efectos de la violencia de género en las infancias](/temas/efectos-en-las-infancias/#el-régimen-de-comunicación)), y conviene pedir orientación antes de comunicar la separación (Línea 144).
 
 ### Cómo contárselo
 

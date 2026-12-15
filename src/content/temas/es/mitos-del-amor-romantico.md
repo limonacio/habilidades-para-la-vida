@@ -55,7 +55,7 @@ Un **mito** es una creencia que se presenta como una verdad absoluta, aunque no 
 El psicólogo español Carlos Yela (2003) describió varios mitos del amor romántico. Algunos de ellos:
 
 - **La media naranja.** La idea de que existe una única persona destinada a completarnos, y que sin ella estamos incompletos. Puede llevar a aguantar mucho con tal de no perder a "la persona indicada". Cada persona puede ser una naranja entera, que no necesita de otra para ser feliz.
-- **El amor todo lo puede.** La creencia de que el amor alcanza para superar cualquier problema y para cambiar a la pareja. Sostiene la esperanza de que "va a cambiar", y así hace más difícil salir de una relación violenta o pedir ayuda (Herrezuelo Sáez, 2013; ver [El ciclo de la violencia](/temas/ciclo-de-la-violencia/)).
+- **El amor todo lo puede.** La creencia de que el amor alcanza para superar cualquier problema y para cambiar a la pareja. Sostiene la esperanza de que "va a cambiar", y así hace más difícil salir de una relación violenta o pedir ayuda (Herrezuelo Sáez, 2013; ver [El ciclo de la violencia](/temas/ciclo-de-la-violencia/#por-qué-cuesta-tanto-salir)).
 - **Los celos son una prueba de amor.** "Si me cela, es porque me quiere." Es uno de los mitos más dañinos, y por eso tiene su propia sección más abajo.
 - **La pasión eterna.** La idea de que la pasión de los primeros meses tiene que durar toda la vida, y que si se apaga es porque "ya no hay amor". El amor cambia con el tiempo, y eso no es un fracaso.
 
@@ -77,7 +77,7 @@ Según Maganto (2016), detrás del comportamiento celoso está el deseo de tener
 
 **La cosificación.** Batres (1989) explica que cuando un varón ve a una mujer como un objeto que le pertenece, deja de verla como una persona completa, con voluntad y derechos. Cualquier cosa que parezca amenazar esa "propiedad" (una amistad, un mensaje, una salida) despierta celos.
 
-**Cuando los celos se vuelven control.** Revisar el celular, pedir la ubicación todo el tiempo, decidir con quién se habla o cómo vestirse, aislar de las amistades o de la familia: todo eso es **violencia psicológica**, aunque se presente como "cuidado" o "interés". Cuando ese control se ejerce a través del celular o de las redes, también es **violencia digital** (ver [Violencia de género](/temas/violencia-de-genero/)). Muchas veces, sobre todo en los primeros noviazgos, estas conductas se confunden con amor.
+**Cuando los celos se vuelven control.** Revisar el celular, pedir la ubicación todo el tiempo, decidir con quién se habla o cómo vestirse, aislar de las amistades o de la familia: todo eso es **violencia psicológica**, aunque se presente como "cuidado" o "interés". Cuando ese control se ejerce a través del celular o de las redes, también es **violencia digital** (ver [Violencia de género](/temas/violencia-de-genero/#la-violencia-digital-y-la-ley-olimpia)). Muchas veces, sobre todo en los primeros noviazgos, estas conductas se confunden con amor.
 
 ## Cómo manejar los celos
 

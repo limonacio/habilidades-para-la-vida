@@ -29,7 +29,7 @@ Todas las personas nos describimos el mundo a nosotras mismas todo el tiempo. In
 
 Ese diálogo es tan poderoso que puede generar emociones muy intensas, y llevarnos a hacernos daño o a dañar a las personas que queremos.
 
-A esas frases que aparecen solas se las llama **pensamientos automáticos**. El concepto viene de la terapia cognitiva del psiquiatra estadounidense **Aaron Beck**; el psicólogo **Albert Ellis** trabajó ideas muy cercanas desde su terapia racional emotiva (ver [Pensar correctamente](/temas/pensar-correctamente/)). Se llaman "automáticos" porque se viven como un reflejo: aparecen sin que los pensemos y los tomamos como verdaderos. Por eso, aprender a reconocerlos también ayuda a prevenir la violencia.
+A esas frases que aparecen solas se las llama **pensamientos automáticos**. El concepto viene de la terapia cognitiva del psiquiatra estadounidense **Aaron Beck**; el psicólogo **Albert Ellis** trabajó ideas muy cercanas desde su terapia racional emotiva (ver [Pensar correctamente](/temas/pensar-correctamente/#el-abc-de-los-problemas-emocionales)). Se llaman "automáticos" porque se viven como un reflejo: aparecen sin que los pensemos y los tomamos como verdaderos. Por eso, aprender a reconocerlos también ayuda a prevenir la violencia.
 
 **Un ejemplo.** Con los demás solemos hablar de manera razonable. Pero con nosotros mismos podemos ser muy duros, hasta despreciativos. Alguien que perdió el trabajo puede decirse por dentro: "Nunca voy a poder volver a mantener a mi familia", "Nadie me va a contratar con esta crisis", "Soy un fracasado". Por más exagerados que sean, en ese momento uno se los cree por completo.
 
@@ -55,7 +55,7 @@ Según McKay, Davis y Fanning, los pensamientos automáticos tienen estas caract
 
 El enojo, la ansiedad o la tristeza intensa suelen aparecer cuando ponemos toda la atención en **un solo grupo de pensamientos** y dejamos afuera todos los demás. Es como mirar a través de un túnel: solo vemos una parte de lo que pasa. Por ejemplo, alguien ansioso solo ve los peligros que podrían venir; alguien triste solo ve sus pérdidas.
 
-El resultado es una emoción que domina todo y que suele ser muy dolorosa. Se parece a la [abstracción selectiva](/temas/distorsiones-cognitivas/): tomamos algunas señales y descartamos el resto.
+El resultado es una emoción que domina todo y que suele ser muy dolorosa. Se parece a la [abstracción selectiva](/temas/distorsiones-cognitivas/#los-tipos-más-comunes): tomamos algunas señales y descartamos el resto.
 
 Dicho con ironía, la "receta" para construir una visión de túnel sería:
 
@@ -85,7 +85,7 @@ Reconocer un pensamiento automático ya ayuda a tomar distancia. Después, se lo
 
 El objetivo no es reemplazar un pensamiento negativo por uno "positivo" que no nos creemos, sino encontrar uno **más ajustado a los hechos**. Por ejemplo, en lugar de "soy un fracasado", algo como "perdí este trabajo y me duele, pero ya conseguí trabajo otras veces".
 
-Ojo: no todo pensamiento que asusta es un error. Si señala un peligro real (por ejemplo, "si vuelvo a casa me va a pegar"), no se trata de cuestionarlo, sino de cuidarse y pedir ayuda (ver [Violencia de género](/temas/violencia-de-genero/)).
+Ojo: no todo pensamiento que asusta es un error. Si señala un peligro real (por ejemplo, "si vuelvo a casa me va a pegar"), no se trata de cuestionarlo, sino de cuidarse y pedir ayuda (ver [Violencia de género](/temas/violencia-de-genero/#dónde-pedir-ayuda)).
 
 ## El diario de pensamientos
 
@@ -103,4 +103,4 @@ Cómo usarlo:
 - Usarlo durante algunas semanas, cada vez que aparezcan emociones que generan malestar.
 - Con el tiempo, los pensamientos que parecían muy creíbles resultan menos verdaderos. Así se nota cómo deforman la realidad y disparan emociones.
 
-El diario se complementa con el registro de [Distorsiones cognitivas](/temas/distorsiones-cognitivas/), que ayuda a ponerle nombre al tipo de error que tiene cada pensamiento.
+El diario se complementa con el registro de [Distorsiones cognitivas](/temas/distorsiones-cognitivas/#cómo-trabajarlas), que ayuda a ponerle nombre al tipo de error que tiene cada pensamiento.

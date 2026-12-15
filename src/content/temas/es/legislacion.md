@@ -59,7 +59,7 @@ La **Convención sobre la eliminación de todas las formas de discriminación co
 - Sostiene que los derechos humanos son **interdependientes e indivisibles**. Por ejemplo, no alcanza con que una mujer pueda votar si no puede acceder a la educación o a un trabajo digno.
 - Su preámbulo (la introducción del tratado) advierte que, en situaciones de pobreza, las mujeres son las que menos acceso tienen a la alimentación, la salud, la educación, la capacitación y el empleo.
 
-La definición de discriminación de la CEDAW se explica en el tema [Igualdad, no discriminación y femicidio](/temas/igualdad-y-no-discriminacion/).
+La definición de discriminación de la CEDAW se explica en el tema [Igualdad, no discriminación y femicidio](/temas/igualdad-y-no-discriminacion/#qué-es-discriminar).
 
 > **Idea clave**
 >
@@ -88,7 +88,7 @@ La **Ley 26.485 de protección integral a las mujeres** se aprobó en 2009. Se l
 
 **Cómo define la violencia (art. 4).** Como toda conducta, por acción u omisión (lo que se hace o lo que se deja de hacer), basada en razones de género y en una relación desigual de poder, que afecte la vida, la libertad, la dignidad, la integridad, la participación política o la seguridad de una mujer, tanto en persona como en el espacio digital. También reconoce la **violencia indirecta**: normas, criterios o prácticas discriminatorias (aun las que parecen neutrales) que ponen a la mujer en desventaja.
 
-**Tipos y modalidades (arts. 5 y 6).** La ley distingue qué forma toma la violencia (física, psicológica, sexual, económica, simbólica, política) y en qué ámbito ocurre (doméstica, laboral, institucional, mediática, digital, entre otras). Se explican con ejemplos en [Violencia de género](/temas/violencia-de-genero/).
+**Tipos y modalidades (arts. 5 y 6).** La ley distingue qué forma toma la violencia (física, psicológica, sexual, económica, simbólica, política) y en qué ámbito ocurre (doméstica, laboral, institucional, mediática, digital, entre otras). Se explican con ejemplos en [Violencia de género](/temas/violencia-de-genero/#los-tipos-de-violencia-art-5).
 
 **Qué le exige al Estado (arts. 7 y 9).** Los tres poderes del Estado, en la Nación y en las provincias, tienen que garantizar la igualdad; sensibilizar a la sociedad; dar asistencia **gratuita, rápida, transparente y eficaz**; promover la sanción y la reeducación de quienes ejercen violencia; respetar la confidencialidad de las víctimas; y destinar recursos para cumplir la ley. Además, la ley no admite modelos de abordaje con **mediación o negociación** (art. 9) y prohíbe las audiencias de mediación o conciliación en el proceso judicial (art. 28): no se puede sentar a la víctima a "arreglar" con su agresor. La violencia se basa en una relación desigual de poder; en esa situación no hay una negociación entre iguales, y forzarla puede exponer a la mujer a más presión o más riesgo.
 
@@ -102,10 +102,10 @@ La **Ley 26.485 de protección integral a las mujeres** se aprobó en 2009. Se l
 
 ## Otras leyes que completan la protección
 
-- **Código Penal, art. 80 (Ley 26.791, 2012).** Incorpora el **femicidio** y otras agravantes del homicidio, con pena de reclusión o prisión perpetua. Se explica en [Igualdad, no discriminación y femicidio](/temas/igualdad-y-no-discriminacion/).
-- **Ley 26.743 de Identidad de Género.** Reconoce el derecho de cada persona a ser tratada según el género que siente, sin necesidad de diagnósticos ni intervenciones médicas. Ver [Diversidad sexual](/temas/diversidad-sexual/).
-- **Ley 26.061.** Protege los derechos de niñas, niños y adolescentes, con el principio del **interés superior del niño**. Ver [Efectos de la violencia de género en las infancias](/temas/efectos-en-las-infancias/).
-- **Ley Micaela (27.499).** Obliga a capacitar en género y violencia contra las mujeres a todas las personas que trabajan en los tres poderes del Estado nacional (las provincias pueden adherir). Ver [Patriarcado y masculinidades](/temas/patriarcado-y-masculinidades/).
+- **Código Penal, art. 80 (Ley 26.791, 2012).** Incorpora el **femicidio** y otras agravantes del homicidio, con pena de reclusión o prisión perpetua. Se explica en [Igualdad, no discriminación y femicidio](/temas/igualdad-y-no-discriminacion/#el-femicidio-el-extremo-de-la-violencia).
+- **Ley 26.743 de Identidad de Género.** Reconoce el derecho de cada persona a ser tratada según el género que siente, sin necesidad de diagnósticos ni intervenciones médicas. Ver [Diversidad sexual](/temas/diversidad-sexual/#identidad-de-género).
+- **Ley 26.061.** Protege los derechos de niñas, niños y adolescentes, con el principio del **interés superior del niño**. Ver [Efectos de la violencia de género en las infancias](/temas/efectos-en-las-infancias/#el-régimen-de-comunicación).
+- **Ley Micaela (27.499).** Obliga a capacitar en género y violencia contra las mujeres a todas las personas que trabajan en los tres poderes del Estado nacional (las provincias pueden adherir). Ver [Patriarcado y masculinidades](/temas/patriarcado-y-masculinidades/#hacia-otras-masculinidades).
 - **Ley Brisa (27.452).** Da una reparación económica mensual y cobertura de salud a hijas e hijos de víctimas de femicidio o de homicidio en contexto de violencia intrafamiliar o de género.
 - **Ley Olimpia (27.736).** Incorpora la violencia digital a la Ley 26.485.
 

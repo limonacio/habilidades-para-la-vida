@@ -26,7 +26,7 @@ fuentes:
 
 ## Para qué sirve relajarse
 
-Cuando algo nos estresa, nos enoja o nos asusta, el cuerpo reacciona como si hubiera un peligro: el corazón se acelera, la respiración se vuelve corta y rápida, y los músculos se tensan. Es una reacción útil para escapar de un peligro real, pero si se repite todo el tiempo nos agota y nos hace reaccionar de más (ver [El cerebro y las emociones](/temas/cerebro-y-emociones/)).
+Cuando algo nos estresa, nos enoja o nos asusta, el cuerpo reacciona como si hubiera un peligro: el corazón se acelera, la respiración se vuelve corta y rápida, y los músculos se tensan. Es una reacción útil para escapar de un peligro real, pero si se repite todo el tiempo nos agota y nos hace reaccionar de más (ver [El cerebro y las emociones](/temas/cerebro-y-emociones/#el-modelo-de-los-tres-cerebros)).
 
 La relajación hace el camino contrario: le manda al cuerpo la señal de que **puede bajar la guardia**. No es algo que se logre "por fuerza de voluntad", sino una **habilidad que se entrena**, como un músculo. Por eso las técnicas de este tema conviene practicarlas todos los días durante algunas semanas, primero en momentos tranquilos, para después poder usarlas cuando hacen falta.
 
@@ -91,7 +91,7 @@ Cuando ya aprendiste todos los pasos, llega el momento de usarlos en la vida cot
 3. **Durante la relajación, concentrate en esos músculos** en particular.
 4. Cuando llegue la situación real, usá la respiración o la palabra clave **antes y durante**, aunque sea por unos segundos.
 
-Estas técnicas también sirven para el **tiempo fuera** cuando el enojo empieza a subir (ver [Entendimiento de la ira](/temas/entendimiento-de-la-ira/)). Si la ansiedad o el estrés son muy intensos o no ceden, conviene consultar con un profesional.
+Estas técnicas también sirven para el **tiempo fuera** cuando el enojo empieza a subir (ver [Entendimiento de la ira](/temas/entendimiento-de-la-ira/#el-tiempo-fuera)). Si la ansiedad o el estrés son muy intensos o no ceden, conviene consultar con un profesional.
 
 ## Chi Kung: práctica guiada
 

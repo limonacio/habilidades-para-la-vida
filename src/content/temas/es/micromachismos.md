@@ -90,11 +90,11 @@ Aparecen cuando la relación desigual empieza a cambiar: porque ella gana más a
 - **Hipercontrol:** controlar más lo que ella hace, con quién está o cuánto gasta.
 - **Seudoapoyo:** decir que la apoya ("dale, estudiá"), pero no hacer nada para que sea posible.
 - **Victimismo y dar lástima:** presentarse como el que sufre ("me abandonás", "ya no te importo") para que ella se sienta culpable y retroceda.
-- **Prometer cambios:** hacer gestos o promesas que después no cumple, para ganar tiempo (ver también [El ciclo de la violencia](/temas/ciclo-de-la-violencia/)).
+- **Prometer cambios:** hacer gestos o promesas que después no cumple, para ganar tiempo (ver también [El ciclo de la violencia](/temas/ciclo-de-la-violencia/#las-cuatro-fases)).
 
 ### 4. Coercitivos
 
-Usan la fuerza moral, psicológica o económica para imponer la propia voluntad. Son los más directos. Varios, como el control del dinero o la intimidación, ya entran en lo que la Ley 26.485 define como violencia económica o psicológica (ver [Violencia de género](/temas/violencia-de-genero/)). Que sean cotidianos no los vuelve leves. Bonino menciona, entre otros:
+Usan la fuerza moral, psicológica o económica para imponer la propia voluntad. Son los más directos. Varios, como el control del dinero o la intimidación, ya entran en lo que la Ley 26.485 define como violencia económica o psicológica (ver [Violencia de género](/temas/violencia-de-genero/#los-tipos-de-violencia-art-5)). Que sean cotidianos no los vuelve leves. Bonino menciona, entre otros:
 
 - **El control del dinero:** decidir solo en qué se gasta, o hacerle rendir cuentas de cada peso.
 - **La intimidación:** gestos, tonos o miradas que dan miedo.

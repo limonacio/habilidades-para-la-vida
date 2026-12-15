@@ -61,7 +61,7 @@ Otras condiciones que se cruzan con el género son la edad, la clase social, la 
 
 La CIDH reconoce a las mujeres como un sector **tradicionalmente discriminado** en el ejercicio de sus derechos humanos, y advierte que esa discriminación afecta de manera profunda y generalizada su vida: el trabajo, la educación, la salud, la participación política y la seguridad.
 
-Para analizar estos casos, la CIDH se apoya en la Declaración Americana (1948), la Convención Americana sobre Derechos Humanos (1969), la Convención de Belém do Pará (1994), específica sobre violencia contra las mujeres, y la CEDAW. Se explican en el tema [Legislación](/temas/legislacion/).
+Para analizar estos casos, la CIDH se apoya en la Declaración Americana (1948), la Convención Americana sobre Derechos Humanos (1969), la Convención de Belém do Pará (1994), específica sobre violencia contra las mujeres, y la CEDAW. Se explican en el tema [Legislación](/temas/legislacion/#la-cedaw-la-base-contra-la-discriminación).
 
 ## Qué deben hacer los Estados
 
@@ -76,7 +76,7 @@ Según el Comité de la CEDAW, los Estados deben llevar adelante una política *
 
 ## La Ley 26.485 en la Argentina
 
-En la Argentina, estas obligaciones se plasman en la **Ley 26.485** de protección integral a las mujeres (reglamentada por el Decreto 1011/2010). La ley define la violencia contra las mujeres como toda conducta, por acción u omisión (lo que se hace o lo que se deja de hacer), basada en razones de género y en una **relación desigual de poder**, en el espacio analógico o digital, que afecte su vida, libertad, dignidad, integridad física, psicológica, sexual, económica o patrimonial, su participación política o su seguridad. Incluye la que ejerce el propio Estado o su personal.
+En la Argentina, estas obligaciones se plasman en la **Ley 26.485** de protección integral a las mujeres (reglamentada por el Decreto 1011/2010). La ley define la violencia contra las mujeres a partir de una **relación desigual de poder**; esa definición se explica frase por frase en [Violencia de género](/temas/violencia-de-genero/#qué-es).
 
 Algunos puntos centrales:
 
@@ -84,7 +84,7 @@ Algunos puntos centrales:
 - **Sus principios (art. 7):** los tres poderes del Estado, en la Nación y en las provincias, deben garantizar la igualdad; trabajar para eliminar las desigualdades de poder; sensibilizar a la sociedad; y asegurar a las mujeres que sufren violencia una asistencia **integral, gratuita, rápida y eficaz**.
 - **El organismo nacional encargado de aplicar la ley** debe coordinar con las provincias y con organizaciones especializadas tareas de prevención, de asistencia a las mujeres y de trabajo con los varones que ejercen violencia.
 
-Los tipos y las modalidades de violencia que reconoce la ley se explican en [Violencia de género](/temas/violencia-de-genero/).
+Los tipos y las modalidades de violencia que reconoce la ley se explican en [Violencia de género](/temas/violencia-de-genero/#los-tipos-de-violencia-art-5).
 
 ## El femicidio: el extremo de la violencia
 
@@ -99,6 +99,6 @@ En 2012, la **Ley 26.791** incorporó al Código Penal (art. 80) agravantes que 
 
 **Algunos datos.** Según el Registro Nacional de Femicidios de la Justicia Argentina, que elabora la Oficina de la Mujer de la Corte Suprema, en 2025 hubo **200 víctimas directas de femicidio** (incluidas mujeres trans y travestis): una cada 44 horas, la cifra más baja desde 2017. En el 59 % de los casos el agresor era la pareja o expareja, y solo en el 7 % era un desconocido. Además, hubo 19 víctimas de femicidio vinculado.
 
-Estos datos muestran que el riesgo más grande no suele venir de un extraño, sino de alguien cercano. Por eso la prevención tiene que empezar por las formas tempranas de violencia, y la familia, el entorno y el Estado tienen que responder a tiempo cuando una mujer pide ayuda. Para lo que pasa con los hijos e hijas de las víctimas, ver [Efectos de la violencia de género en las infancias](/temas/efectos-en-las-infancias/).
+Estos datos muestran que el riesgo más grande no suele venir de un extraño, sino de alguien cercano. Por eso la prevención tiene que empezar por las formas tempranas de violencia, y la familia, el entorno y el Estado tienen que responder a tiempo cuando una mujer pide ayuda. Para lo que pasa con los hijos e hijas de las víctimas, ver [Efectos de la violencia de género en las infancias](/temas/efectos-en-las-infancias/#niñas-y-niños-también-son-víctimas).
 
 **Si vos o alguien que conocés vive alguna de estas situaciones**, aunque no estés segura de que "sea para tanto", en la Argentina podés llamar a la **Línea 144**: es gratuita, funciona las 24 horas, no hace falta hacer una denuncia para consultar y también orienta a familiares y amigos. Lo que pasa no es tu culpa. En una emergencia, llamá al **911**.

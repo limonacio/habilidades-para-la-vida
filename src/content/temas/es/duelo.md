@@ -33,7 +33,7 @@ fuentes:
 
 <figure class="ilustracion"><img src="/img/ilustraciones/album-recuerdos.webp" alt="" loading="lazy" width="415" height="360"></figure>
 
-Según John Bowlby, el ser humano viene al mundo preparado para formar vínculos, amar y comprometerse, y por eso también para sufrir cuando los pierde. Nuestras relaciones son a la vez nuestra mayor fuerza y nuestra mayor fragilidad (ver [Teoría del apego](/temas/teoria-del-apego/)).
+Según John Bowlby, el ser humano viene al mundo preparado para formar vínculos, amar y comprometerse, y por eso también para sufrir cuando los pierde. Nuestras relaciones son a la vez nuestra mayor fuerza y nuestra mayor fragilidad (ver [Teoría del apego](/temas/teoria-del-apego/#qué-es-el-apego)).
 
 Bowlby estudió sobre todo el duelo por la muerte de un ser querido, que es del que habla este tema. Pero también se hace duelo por otras pérdidas importantes: una separación, un trabajo, la salud, una mascota o dejar el propio país.
 

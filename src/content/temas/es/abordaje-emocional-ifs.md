@@ -91,7 +91,7 @@ Se empieza por una parte que tenga un papel extremo: la que reacciona de manera 
 
 - **Los sentimientos:** tristeza, enojo, miedo; o sentirse crítico, rígido, mezquino, desconfiado.
 - **Las sensaciones del cuerpo:** dolor de estómago, tensión en los músculos, un nudo en la garganta, en una zona o en todo el cuerpo. En cambio, cuando estamos en el Yo, el cuerpo suele sentirse en paz, abierto o con energía.
-- **Los pensamientos:** lo que se nos cruza por la cabeza sobre lo que hizo otra persona o sobre nosotros mismos (ver [Pensamientos automáticos](/temas/pensamientos-automaticos/)).
+- **Los pensamientos:** lo que se nos cruza por la cabeza sobre lo que hizo otra persona o sobre nosotros mismos (ver [Pensamientos automáticos](/temas/pensamientos-automaticos/#qué-son)).
 
 ## Separarse de un protector
 

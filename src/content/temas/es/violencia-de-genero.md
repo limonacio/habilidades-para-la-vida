@@ -47,11 +47,11 @@ Dicho más simple:
 
 ## Violencias por motivos de género
 
-Hoy se habla de **violencias por motivos de género** para incluir no solo a las mujeres, sino también a las personas **LGBTI+** (lesbianas, gays, bisexuales, trans, travestis, intersex y otras identidades), que también sufren violencia por no ajustarse a lo que se espera de su género (ver [Diversidad sexual](/temas/diversidad-sexual/)).
+Hoy se habla de **violencias por motivos de género** para incluir no solo a las mujeres, sino también a las personas **LGBTI+** (lesbianas, gays, bisexuales, trans, travestis, intersex y otras identidades), que también sufren violencia por no ajustarse a lo que se espera de su género (ver [Diversidad sexual](/temas/diversidad-sexual/#qué-es-la-diversidad-sexual)).
 
-Son una manifestación de relaciones de poder **históricamente desiguales** entre los géneros (ver [Patriarcado y masculinidades](/temas/patriarcado-y-masculinidades/)). Por eso no se explican por el carácter de una persona ni se resuelven solo dentro de una casa: tienen raíces sociales (ver [El modelo ecológico](/temas/modelo-ecologico/)).
+Son una manifestación de relaciones de poder **históricamente desiguales** entre los géneros (ver [Patriarcado y masculinidades](/temas/patriarcado-y-masculinidades/#qué-es-el-patriarcado)). Por eso no se explican por el carácter de una persona ni se resuelven solo dentro de una casa: tienen raíces sociales (ver [El modelo ecológico](/temas/modelo-ecologico/#el-enfoque-ecológico-de-la-violencia)).
 
-**Interseccionalidad.** El género se cruza con otras condiciones (la edad, la clase social, la orientación sexual, la identidad de género, una discapacidad, ser migrante, pertenecer a un pueblo indígena, vivir en zonas rurales o estar privada de la libertad), y ese cruce puede hacer más difícil salir de la violencia. Por ejemplo, una mujer con discapacidad que depende de su agresor para moverse, o una mujer migrante que teme que, si denuncia, la echen del país. Las políticas públicas tienen que tener en cuenta esas diferencias (ver [Igualdad y no discriminación](/temas/igualdad-y-no-discriminacion/)).
+**Interseccionalidad.** El género se cruza con otras condiciones, como la clase social, la edad, una discapacidad o ser migrante, y ese cruce puede hacer más difícil salir de la violencia. Por ejemplo, una mujer con discapacidad que depende de su agresor para moverse, o una mujer migrante que teme que, si denuncia, la echen del país. Las políticas públicas tienen que tener en cuenta esas diferencias (ver [Igualdad y no discriminación](/temas/igualdad-y-no-discriminacion/#cuando-las-desigualdades-se-cruzan-la-interseccionalidad)).
 
 La Ley 26.485 protege a las mujeres (incluidas las mujeres trans y travestis); el enfoque de violencias por motivos de género amplía la mirada a todas las personas LGBTI+.
 
@@ -113,7 +113,7 @@ Algunas formas de violencia son explícitas y otras son menos evidentes o no se 
 <figcaption>Gráfico basado en el iceberg de la violencia de género de Amnistía Internacional España.</figcaption>
 </figure>
 
-Lo que está bajo el agua **sostiene** a lo que se ve. Un chiste machista no es lo mismo que un golpe, pero ayuda a que el control y el desprecio parezcan normales. Por eso prevenir implica trabajar también sobre las formas sutiles (ver [Micromachismos](/temas/micromachismos/)).
+Lo que está bajo el agua **sostiene** a lo que se ve. Un chiste machista no es lo mismo que un golpe, pero ayuda a que el control y el desprecio parezcan normales. Por eso prevenir implica trabajar también sobre las formas sutiles (ver [Micromachismos](/temas/micromachismos/#qué-son)).
 
 ## Violencias extremas: femicidios, travesticidios y transfemicidios
 
@@ -122,7 +122,7 @@ Son los intentos de asesinato y las muertes violentas de mujeres cis, trans y tr
 - **Femicidio:** el asesinato de una mujer cometido por un varón **por el hecho de ser mujer**. No es un hecho aislado: es el final de un **continuo de violencias** que muchas veces empezó con formas más sutiles. Puede cometerlo una pareja o expareja, pero también un familiar, un conocido o un desconocido.
 - **Travesticidio y transfemicidio:** el asesinato de travestis y mujeres trans por su identidad de género.
 
-Desde 2012, el Código Penal castiga el femicidio con **prisión perpetua** (Ley 26.791, que lo incorporó al art. 80). Los datos más recientes sobre femicidios en la Argentina están en [Igualdad, no discriminación y femicidio](/temas/igualdad-y-no-discriminacion/).
+Desde 2012, el Código Penal castiga el femicidio con **prisión perpetua** (Ley 26.791, que lo incorporó al art. 80). Los datos más recientes sobre femicidios en la Argentina están en [Igualdad, no discriminación y femicidio](/temas/igualdad-y-no-discriminacion/#el-femicidio-el-extremo-de-la-violencia).
 
 ## Dónde pedir ayuda
 
@@ -130,4 +130,4 @@ Desde 2012, el Código Penal castiga el femicidio con **prisión perpetua** (Ley
 - **911:** si hay una emergencia o un riesgo inmediato.
 - **Línea 102:** si la persona en riesgo es una niña, un niño o un adolescente.
 
-Más información sobre qué hacer y qué derechos tenés en [Legislación](/temas/legislacion/).
+Más información sobre qué hacer y qué derechos tenés en [Legislación](/temas/legislacion/#qué-podés-hacer-si-vivís-violencia).

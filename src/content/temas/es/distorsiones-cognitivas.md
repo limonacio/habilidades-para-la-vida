@@ -25,7 +25,7 @@ fuentes:
 
 ## Qué son
 
-Las distorsiones cognitivas son **interpretaciones equivocadas o sesgadas de la realidad** que hacemos de forma automática y que influyen de manera negativa en lo que sentimos y hacemos. Afectan cómo vemos los hechos y cómo nos relacionamos. El psiquiatra Aaron Beck las describió como parte de su terapia cognitiva; aparecen dentro de los [pensamientos automáticos](/temas/pensamientos-automaticos/).
+Las distorsiones cognitivas son **interpretaciones equivocadas o sesgadas de la realidad** que hacemos de forma automática y que influyen de manera negativa en lo que sentimos y hacemos. Afectan cómo vemos los hechos y cómo nos relacionamos. El psiquiatra Aaron Beck las describió como parte de su terapia cognitiva; aparecen dentro de los [pensamientos automáticos](/temas/pensamientos-automaticos/#qué-son).
 
 > **Idea clave**
 >
@@ -67,7 +67,7 @@ McKay, Davis y Fanning describen otras formas de leer mal una situación, muy co
 
 <p class="dist-credito">Ilustraciones: <a href="https://www.irasutoya.com/">いらすとや (Irasutoya)</a>.</p>
 
-Algunas de estas formas de pensar también aparecen en relaciones violentas, por ejemplo en los "debería" sobre cómo tiene que comportarse la pareja o en la necesidad de tener siempre la razón. Pero la violencia no es un error de pensamiento: es una forma de ejercer poder y control sobre la otra persona, y la responsabilidad es siempre de quien la ejerce. Estas distorsiones **no la explican ni la justifican** (ver [Violencia de género](/temas/violencia-de-genero/)).
+Algunas de estas formas de pensar también aparecen en relaciones violentas, por ejemplo en los "debería" sobre cómo tiene que comportarse la pareja o en la necesidad de tener siempre la razón. Pero la violencia no es un error de pensamiento: es una forma de ejercer poder y control sobre la otra persona, y la responsabilidad es siempre de quien la ejerce. Estas distorsiones **no la explican ni la justifican** (ver [Violencia de género](/temas/violencia-de-genero/#qué-es)).
 
 Y si vivís una situación de violencia, estar pendiente del humor de la otra persona, sentirte culpable o esperar que cambie no es una distorsión tuya: es una consecuencia de esa violencia. No tenés que resolverlo sola o solo: podés llamar gratis a la **Línea 144**, las 24 horas.
 
@@ -87,4 +87,4 @@ El primer paso es identificarlas. Cuando aparece una emoción intensa, se puede 
 
 Después de anotarlo, conviene preguntarse: ¿hay otra explicación posible? (quizás se olvidó, o tuvo un problema). ¿Es verdad que "a nadie" le importo? ¿Quiénes sí me saludaron?
 
-Con el tiempo, este registro ayuda a ver los patrones que se repiten y a buscar interpretaciones más ajustadas a los hechos. Se complementa con el [diario de pensamientos](/temas/pensamientos-automaticos/) y con el ABC de [Pensar correctamente](/temas/pensar-correctamente/).
+Con el tiempo, este registro ayuda a ver los patrones que se repiten y a buscar interpretaciones más ajustadas a los hechos. Se complementa con el [diario de pensamientos](/temas/pensamientos-automaticos/#el-diario-de-pensamientos) y con el ABC de [Pensar correctamente](/temas/pensar-correctamente/#el-abc-de-los-problemas-emocionales).

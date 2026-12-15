@@ -55,7 +55,7 @@ Para niñas y niños, la casa debería ser el lugar más seguro, y los adultos q
 
 Sheinberg y True (2008), en un trabajo publicado en la revista de terapia familiar *Family Process*, llaman a esto **trauma relacional**: la ruptura de la seguridad emocional o física que debería dar el vínculo con madres, padres o personas cuidadoras, **causada por esas mismas personas adultas**.
 
-A medida que crecen y entienden lo que pasa, niñas y niños suelen perder esa base de seguridad. Aparecen el miedo, la sensación de que nada es seguro, la preocupación constante de que vuelva a ocurrir y, con todo eso, la ansiedad. Ver también [Teoría del apego](/temas/teoria-del-apego/), que explica por qué esa seguridad en los primeros vínculos es tan importante.
+A medida que crecen y entienden lo que pasa, niñas y niños suelen perder esa base de seguridad. Aparecen el miedo, la sensación de que nada es seguro, la preocupación constante de que vuelva a ocurrir y, con todo eso, la ansiedad. Ver también [Teoría del apego](/temas/teoria-del-apego/#los-estilos-de-apego), que explica por qué esa seguridad en los primeros vínculos es tan importante.
 
 ## Señales que pueden aparecer
 

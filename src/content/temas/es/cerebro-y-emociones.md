@@ -75,7 +75,7 @@ Cuando una emoción nos desbordó, mirar la situación con calma, después, ayud
 5. **¿Qué hiciste y dijiste?** Identificar lo que realmente hicimos como resultado de la emoción. *Le gritó "borracho inútil" y se encerró en el baño.*
 6. **¿Cómo te afectó después?** Mirar las consecuencias a más largo plazo. *Se quedó dormida, llegó tarde y recibió una sanción en el trabajo.*
 
-Responder estas preguntas no es para culparse, sino para entender la cadena: qué pasó, qué pensamos, qué sentimos, qué hicimos y qué consecuencias tuvo. Cada eslabón es un lugar donde, la próxima vez, se puede hacer algo distinto. El consumo de su marido no es responsabilidad de Sofía, y ella también puede buscar acompañamiento para sí misma. (Si en tu casa hay violencia, con o sin alcohol de por medio, ver también [Violencia de género](/temas/violencia-de-genero/): el alcohol puede agravarla, pero no la causa ni la justifica.)
+Responder estas preguntas no es para culparse, sino para entender la cadena: qué pasó, qué pensamos, qué sentimos, qué hicimos y qué consecuencias tuvo. Cada eslabón es un lugar donde, la próxima vez, se puede hacer algo distinto. El consumo de su marido no es responsabilidad de Sofía, y ella también puede buscar acompañamiento para sí misma. (Si en tu casa hay violencia, con o sin alcohol de por medio, ver también [Violencia de género](/temas/violencia-de-genero/#dónde-pedir-ayuda): el alcohol puede agravarla, pero no la causa ni la justifica.)
 
 ## Ejercicio 1: descripción de la emoción
 

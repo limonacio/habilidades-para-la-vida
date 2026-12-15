@@ -56,7 +56,7 @@ En su versión violenta (que Garriga Zucal llama **"aguante-violento"**):
 - **El aguante ordena el grupo.** Los que pelean ganan respeto y lugar en la jerarquía; los que no, lo pierden (Moreira, 2005).
 - **Siempre hay que volver a demostrarlo.** Las canciones, los recuerdos de viejas peleas y las cicatrices cuentan, pero no alcanzan: el aguante solo se prueba peleando. Por eso es una identidad inestable, que empuja a buscar nuevos enfrentamientos.
 
-Esto se conecta con un modelo de masculinidad que asocia ser varón con la fuerza, el dominio y la resistencia al dolor (ver [Patriarcado y masculinidades](/temas/patriarcado-y-masculinidades/)). Los cantos de cancha lo muestran: muchas veces humillan al rival tratándolo de "mujer" o de homosexual, o lo insultan por su origen. También eso es violencia y discriminación, aunque sea con palabras (ver la violencia simbólica en [Violencia de género](/temas/violencia-de-genero/)).
+Esto se conecta con un modelo de masculinidad que asocia ser varón con la fuerza, el dominio y la resistencia al dolor (ver [Patriarcado y masculinidades](/temas/patriarcado-y-masculinidades/#sé-un-hombre-el-mandato-y-sus-costos)). Los cantos de cancha lo muestran: muchas veces humillan al rival tratándolo de "mujer" o de homosexual, o lo insultan por su origen. También eso es violencia y discriminación, aunque sea con palabras (ver la violencia simbólica en [Violencia de género](/temas/violencia-de-genero/#la-violencia-simbólica-en-la-música)).
 
 ## Una violencia legitimada más allá de la barra
 
