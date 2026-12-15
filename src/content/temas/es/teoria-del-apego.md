@@ -14,6 +14,7 @@ fuentes:
   - "Bowlby, J. (1988). *A Secure Base*. Basic Books. (En español: *Una base segura*, Paidós.)"
   - "Winnicott, D. W. (1953). Transitional objects and transitional phenomena. *International Journal of Psycho-Analysis*, 34."
   - "Ilustraciones: [いらすとや (Irasutoya)](https://www.irasutoya.com/), uso libre no comercial."
+  - "Center on the Developing Child, Harvard University (2016). *Tres conceptos clave del desarrollo infantil temprano* (serie de videos). developingchild.harvard.edu."
 ---
 
 <aside class="resumen">
@@ -52,6 +53,10 @@ Esa seguridad se apoya en tres claves:
 - **Accesibilidad:** cuánto se espera que quien cuida esté disponible y responda. Esa expectativa va formando el carácter.
 
 Con el tiempo, estas experiencias dejan en nosotros una especie de **mapa interno** (Bowlby lo llamó "modelo interno de trabajo"): ideas sobre si merecemos ser queridos, si los demás son confiables y qué podemos esperar de un vínculo. Esos mapas influyen en cómo nos relacionamos de adultos, también en la pareja.
+
+¿Cómo se construye esa seguridad en el día a día? El Centro para el Niño en Desarrollo de la Universidad de Harvard lo muestra en un video corto, con subtítulos en español: los intercambios cotidianos, en los que el bebé mira, balbucea o señala y el adulto le responde, construyen el cerebro. Los llaman interacciones de **"servir y devolver"**.
+
+<a class="video" id="video-apego" href="https://www.youtube.com/watch?v=NQqnRi0y5OA" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/NQqnRi0y5OA/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span><b>Las interacciones “servir y devolver”</b>▶ Universidad de Harvard · Ver el video en YouTube</span></a>
 
 ## Los estilos de apego
 
