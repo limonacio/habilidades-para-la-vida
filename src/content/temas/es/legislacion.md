@@ -105,9 +105,9 @@ La **Ley 26.485 de protección integral a las mujeres** se aprobó en 2009. Se l
 - **Código Penal, art. 80 (Ley 26.791, 2012).** Incorpora el **femicidio** y otras agravantes del homicidio, con pena de reclusión o prisión perpetua. Se explica en [Igualdad, no discriminación y femicidio](/temas/igualdad-y-no-discriminacion/#el-femicidio-el-extremo-de-la-violencia).
 - **Ley 26.743 de Identidad de Género.** Reconoce el derecho de cada persona a ser tratada según el género que siente, sin necesidad de diagnósticos ni intervenciones médicas. Ver [Diversidad sexual](/temas/diversidad-sexual/#identidad-de-género).
 - **Ley 26.061.** Protege los derechos de niñas, niños y adolescentes, con el principio del **interés superior del niño**. Ver [Efectos de la violencia de género en las infancias](/temas/efectos-en-las-infancias/#el-régimen-de-comunicación).
-- **Ley Micaela (27.499).** Obliga a capacitar en género y violencia contra las mujeres a todas las personas que trabajan en los tres poderes del Estado nacional (las provincias pueden adherir). Ver [Patriarcado y masculinidades](/temas/patriarcado-y-masculinidades/#hacia-otras-masculinidades).
-- **Ley Brisa (27.452).** Da una reparación económica mensual y cobertura de salud a hijas e hijos de víctimas de femicidio o de homicidio en contexto de violencia intrafamiliar o de género.
-- **Ley Olimpia (27.736).** Incorpora la violencia digital a la Ley 26.485.
+- **Ley Micaela (27.499).** Obliga a capacitar en género y violencia contra las mujeres a todas las personas que trabajan en los tres poderes del Estado nacional (las provincias pueden adherir). Lleva el nombre de [Micaela García](/temas/personas-detras-de-las-leyes/#micaela-garcía). Ver [Patriarcado y masculinidades](/temas/patriarcado-y-masculinidades/#hacia-otras-masculinidades).
+- **Ley Brisa (27.452).** Da una reparación económica mensual y cobertura de salud a hijas e hijos de víctimas de femicidio o de homicidio en contexto de violencia intrafamiliar o de género ([por qué se llama así](/temas/personas-detras-de-las-leyes/#la-ley-brisa)).
+- **Ley Olimpia (27.736).** Incorpora la violencia digital a la Ley 26.485. Lleva el nombre de [Olimpia Coral Melo](/temas/personas-detras-de-las-leyes/#olimpia-coral-melo).
 
 ## Textos completos de referencia
 

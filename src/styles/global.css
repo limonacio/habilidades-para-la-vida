@@ -168,3 +168,10 @@ a { color: inherit; }
 .prosa details.ejemplos > summary { cursor: pointer; font-weight: 700; color: var(--terracota); }
 .prosa details.ejemplos[open] > summary { margin-bottom: 12px; }
 .prosa .ejemplo-resuelto > :first-child { margin-top: 0; } .prosa .ejemplo-resuelto > :last-child { margin-bottom: 0; }
+
+/* Retratos en "Las personas detrás de las leyes" (fotos de Wikimedia Commons con crédito) */
+.persona { float: right; width: 180px; margin: 4px 0 16px 24px; text-align: center; }
+.persona img { width: 180px; height: 180px; object-fit: cover; border-radius: 50%; display: block; margin: 0 auto 6px; }
+.persona figcaption { font-size: .78rem; color: var(--muted); line-height: 1.35; }
+.prosa h2 { clear: both; }
+@media (max-width: 560px) { .persona { float: none; margin: 8px auto 16px; } }

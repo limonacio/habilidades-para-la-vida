@@ -101,7 +101,7 @@ La historia de los derechos LGBTI+ en la Argentina es la de un cambio enorme, lo
 - **2012:** **Ley 26.791.** Agrava con prisión perpetua los asesinatos por odio a la orientación sexual, la identidad de género o su expresión (Código Penal, art. 80, inc. 4).
 - **2015:** el nuevo **Código Civil y Comercial** iguala a las parejas del mismo o de distinto sexo en todas las figuras legales.
 - **2015:** la provincia de Buenos Aires aprueba la **Ley 14.783 (Ley Diana Sacayán)**, con un cupo laboral de al menos el 1 % en la administración pública provincial para personas travestis, transexuales y transgénero. Fue fruto de una histórica lucha de las organizaciones travestis y trans, y se reglamentó en 2019 (Decreto 1473/2019).
-- **2021:** la **Ley 27.636 "Diana Sacayán - Lohana Berkins"** lleva ese cupo a todo el Estado nacional: al menos el 1 % de los puestos para personas travestis, transexuales y transgénero. Lleva el nombre de dos activistas travestis argentinas.
+- **2021:** la **Ley 27.636 "Diana Sacayán - Lohana Berkins"** lleva ese cupo a todo el Estado nacional: al menos el 1 % de los puestos para personas travestis, transexuales y transgénero. Lleva el nombre de dos activistas travestis argentinas, [Diana Sacayán y Lohana Berkins](/temas/personas-detras-de-las-leyes/#diana-sacayán).
 - **2021:** el **Decreto 476/2021** permite que las personas que no se identifican como varón ni como mujer usen la "X" en el DNI y el pasaporte.
 
 ## La situación actual: discriminación y crímenes de odio

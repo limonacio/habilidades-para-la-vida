@@ -103,7 +103,7 @@ En 2023, la **Ley 27.736**, conocida como **Ley Olimpia**, sumó la violencia di
 - entrar sin permiso a celulares o cuentas, o robar y difundir datos personales;
 - reproducir en internet discursos de odio contra las mujeres.
 
-El nombre homenajea a **Olimpia Coral Melo**, una joven mexicana cuyo novio difundió un video íntimo sin su consentimiento. Desde 2014 impulsó leyes contra la violencia digital, que hoy existen en gran parte de México.
+El nombre homenajea a **Olimpia Coral Melo**, una activista mexicana que, después de que una expareja difundiera un video íntimo suyo, impulsó leyes contra la violencia digital (ver [su historia](/temas/personas-detras-de-las-leyes/#olimpia-coral-melo)).
 
 ## Cómo reconocerlas: el iceberg de la violencia
 

@@ -131,7 +131,7 @@ Se habla de **masculinidades**, en plural, para decir que no hay una única form
 Hay herramientas para acompañar ese cambio:
 
 - **Espacios que trabajan con varones.** Grupos y dispositivos, muchas veces públicos y gratuitos, donde varones que ejercieron violencia, o que quieren revisar su forma de vincularse, reflexionan sobre lo aprendido y ensayan otras formas de relacionarse. Estos espacios complementan, y no reemplazan, la protección de las víctimas ni la sanción de la violencia.
-- **La Ley Micaela (27.499, 2018).** Obliga a capacitar en género y violencia contra las mujeres a todas las personas que trabajan en los tres poderes del Estado nacional.
+- **La Ley Micaela (27.499, 2018).** Obliga a capacitar en género y violencia contra las mujeres a todas las personas que trabajan en los tres poderes del Estado nacional. Lleva el nombre de [Micaela García](/temas/personas-detras-de-las-leyes/#micaela-garcía).
 - **La educación.** La escuela y la familia pueden enseñar desde chicos que no hay cosas "de nenas" y "de varones".
 
 La conclusión de estos autores es clara: el modelo tradicional de "ser hombre" es injusto e inalcanzable. Superarlo es bueno para las mujeres, para las diversidades y también para los propios varones.

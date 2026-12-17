@@ -72,7 +72,7 @@ Cada niña o niño reacciona a su manera, según su edad, su carácter y el apoy
 
 Ninguna de estas señales prueba por sí sola que haya violencia: un chico puede tener pesadillas o bajar sus notas por muchos otros motivos. Y que no aparezcan tampoco descarta la violencia: muchas niñas y niños no lo expresan de ningún modo, o lo esconden porque sienten vergüenza, culpa o miedo.
 
-En los casos más graves, la violencia de género termina con la vida de niñas y niños, o con la de sus madres. En la Argentina, la **Ley 27.452 (Ley Brisa, 2018)** da una reparación económica mensual y cobertura integral de salud a hijas e hijos (hasta los 21 años, o sin límite de edad si tienen una discapacidad) de víctimas de femicidio o de homicidio en contexto de violencia intrafamiliar o de género.
+En los casos más graves, la violencia de género termina con la vida de niñas y niños, o con la de sus madres. En la Argentina, la **Ley 27.452 (Ley Brisa, 2018)** da una reparación económica mensual y cobertura integral de salud a hijas e hijos (hasta los 21 años, o sin límite de edad si tienen una discapacidad) de víctimas de femicidio o de homicidio en contexto de violencia intrafamiliar o de género ([por qué se llama así](/temas/personas-detras-de-las-leyes/#la-ley-brisa)).
 
 ## Crecer con violencia no es un destino
 
