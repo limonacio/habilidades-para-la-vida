@@ -9,6 +9,7 @@ fecha: 2026-11-19
 fuentes:
   - "Bowlby, J. (1969). *Attachment and Loss, Vol. 1: Attachment*. Basic Books. (En español: *El apego*, Paidós.)"
   - "Ainsworth, M. D. S., Blehar, M. C., Waters, E. y Wall, S. (1978). *Patterns of Attachment*. Lawrence Erlbaum."
+  - "Ainsworth, M. D. S. (1979). Infant–mother attachment. *American Psychologist*, 34(10), 932-937."
   - "Main, M. y Solomon, J. (1990). Procedures for identifying infants as disorganized/disoriented during the Ainsworth Strange Situation. En *Attachment in the Preschool Years*. University of Chicago Press."
   - "Fonagy, P. (2004). *Teoría del apego y psicoanálisis*. Espaxs."
   - "Bowlby, J. (1988). *A Secure Base*. Basic Books. (En español: *Una base segura*, Paidós.)"
@@ -53,6 +54,8 @@ Esa seguridad se apoya en tres claves:
 - **Accesibilidad:** cuánto se espera que quien cuida esté disponible y responda. Esa expectativa va formando el carácter.
 
 Con el tiempo, estas experiencias dejan en nosotros una especie de **mapa interno** (Bowlby lo llamó "modelo interno de trabajo"): ideas sobre si merecemos ser queridos, si los demás son confiables y qué podemos esperar de un vínculo. Esos mapas influyen en cómo nos relacionamos de adultos, también en la pareja.
+
+**La sensibilidad de quien cuida.** Ainsworth llamó **sensibilidad** a la capacidad de notar las señales del bebé (el llanto, la mirada, un gesto), entenderlas y responder a tiempo y de forma adecuada. Los bebés que reciben esas respuestas aprenden que quien los cuida está disponible, y eso les da seguridad. Los que son ignorados, o atendidos tarde o de cualquier manera, no saben qué esperar, y su apego se vuelve inseguro (Ainsworth, 1979; ver [Los estilos de apego](#los-estilos-de-apego)). Por eso un bebé desarrolla sus capacidades en un entorno que le responde.
 
 ¿Cómo se construye esa seguridad en el día a día? El Centro para el Niño en Desarrollo de la Universidad de Harvard lo muestra en un video corto, con subtítulos en español: los intercambios cotidianos, en los que el bebé mira, balbucea o señala y el adulto le responde, construyen el cerebro. Los llaman interacciones de **"servir y devolver"**.
 
