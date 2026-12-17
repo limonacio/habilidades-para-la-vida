@@ -29,6 +29,13 @@ const eje = t.ejes[tema.data.eje as 'g' | 'e' | 'h'];
 // Fuentes: *texto* = cursiva y [texto](url) = enlace
 const formatoFuente = (f: string) => f.replace(/\*(.+?)\*/g, '<i>$1</i>').replace(/\[(.+?)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
 const volver = `${base}/?desde=${slug(tema.id)}#eje-${tema.data.eje}`;
+// Textos de la barrita "Estás en <sección>" (solo celular)
+const DONDE: Record<string, { estas: string; ir: string }> = {
+  es: { estas: 'Estás en', ir: 'Ir al índice' },
+  en: { estas: "You're in", ir: 'Go to contents' },
+  pt: { estas: 'Você está em', ir: 'Ir ao índice' },
+};
+const donde = DONDE[lang] ?? DONDE.es;
 
 // Ruta "Inicio › Sección › Tema" invisible: no se ve en la página, pero Google la lee
 // (datos estructurados BreadcrumbList) y la puede mostrar en los resultados de búsqueda.
@@ -66,6 +73,12 @@ const ruta = {
       </aside>
 
       <article>
+        <!-- Celular: barrita fija arriba con la sección que se está leyendo; al tocarla, vuelve al índice -->
+        <button type="button" class="donde" hidden aria-label={donde.ir}>
+          <span class="donde-label">{donde.estas}</span>
+          <span class="donde-sec"></span>
+          <span class="donde-icono" aria-hidden="true">☰</span>
+        </button>
         <div class="prosa"><Content /></div>
 
         <section class="fuentes" aria-labelledby="fuentes-t">
@@ -153,6 +166,36 @@ const ruta = {
     }
   }
 
+  // Celular: barrita "Estás en <sección>". Se calcula al desplazarse (no con IntersectionObserver)
+  // para que también se actualice al subir. Desaparece antes del primer título y al llegar a las fuentes.
+  {
+    const barra = document.querySelector<HTMLButtonElement>('.donde');
+    const sec = barra?.querySelector<HTMLSpanElement>('.donde-sec');
+    const titulos = Array.from(document.querySelectorAll<HTMLHeadingElement>('.prosa h2'));
+    const fin = document.querySelector<HTMLElement>('.fuentes');
+    const cabecera = document.querySelector<HTMLElement>('body > header');
+    let pendiente = false;
+    const actualizar = () => {
+      pendiente = false;
+      if (!barra || !sec) return;
+      const alto = cabecera?.offsetHeight ?? 64;
+      document.documentElement.style.setProperty('--alto-head', `${alto}px`);
+      const limite = alto + 60;
+      let actual: HTMLHeadingElement | undefined;
+      for (const h of titulos) { if (h.getBoundingClientRect().top < limite) actual = h; else break; }
+      const pasado = fin ? fin.getBoundingClientRect().top < limite : false;
+      if (actual && !pasado) {
+        if (sec.textContent !== actual.textContent) sec.textContent = actual.textContent;
+        barra.hidden = false;
+      } else barra.hidden = true;
+    };
+    const pedir = () => { if (!pendiente) { pendiente = true; requestAnimationFrame(actualizar); } };
+    addEventListener('scroll', pedir, { passive: true });
+    addEventListener('resize', pedir);
+    actualizar();
+    barra?.addEventListener('click', () => document.querySelector('.toc')?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+  }
+
   // Resalta en el índice la sección que se está leyendo.
   const links = document.querySelectorAll<HTMLAnchorElement>('.toc a');
   const obs = new IntersectionObserver(
@@ -203,6 +246,8 @@ const ruta = {
   .hermanos a[aria-current='page'] { background: var(--cbg); color: var(--text); font-weight: 700; }
   .hermanos .todos { margin-top: 6px; color: var(--c); font-weight: 700; }
   .solo-movil { display: none; }
+  .donde { display: none; }
+  .donde[hidden] { display: none !important; }
   .toc b { margin-bottom: 12px !important; }
   .toc a { line-height: 1.4; }
   .toc b { display: block; text-transform: uppercase; letter-spacing: .06em; font-size: .75rem; color: var(--muted); margin-bottom: 8px; }
@@ -271,6 +316,12 @@ const ruta = {
     .lateral { position: static; max-height: none; }
     .toc { border: 1px solid var(--line); border-radius: 12px; padding: 12px; }
     .solo-desktop { display: none; }
+    /* Barrita "Estás en <sección>": pegada debajo del encabezado del sitio */
+    .donde { position: sticky; top: var(--alto-head, 64px); z-index: 9; display: flex; align-items: center; gap: 8px; width: 100%; margin: 0 0 12px; padding: 8px 14px; border: 1px solid color-mix(in srgb, var(--c) 35%, transparent); border-radius: 0 0 14px 14px; background: var(--surface); box-shadow: 0 4px 12px rgba(30,30,28,.08); font: inherit; font-size: .88rem; line-height: 1.3; color: var(--text); text-align: left; cursor: pointer; }
+    .donde-label { color: var(--muted); white-space: nowrap; }
+    .donde-sec { font-weight: 700; color: var(--titulo); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; min-width: 0; }
+    .donde-icono { color: var(--c); font-size: 1.1rem; }
+    :global(html) { scroll-padding-top: 136px; }
     .solo-movil { display: block; border: 1px solid color-mix(in srgb, var(--c) 35%, transparent); background: var(--surface); border-radius: 14px; padding: 14px; margin-top: 32px; }
   }
 </style>
