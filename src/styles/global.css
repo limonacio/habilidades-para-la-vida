@@ -162,3 +162,9 @@ a { color: inherit; }
 /* Ilustración suelta dentro de un tema (Irasutoya): centrada, tamaño moderado y el mismo fondo que las tarjetas */
 .ilustracion { margin: 8px auto 24px; text-align: center; }
 .ilustracion img { display: inline-block; width: auto; max-width: min(100%, 300px); max-height: 200px; height: auto; background: #fffdf8; border-radius: 14px; padding: 12px; box-sizing: border-box; }
+
+/* Ejemplos desplegables dentro de un tema (<details class="ejemplos">) */
+.prosa .ejemplo-resuelto, .prosa details.ejemplos { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px 18px; margin: 20px 0; }
+.prosa details.ejemplos > summary { cursor: pointer; font-weight: 700; color: var(--terracota); }
+.prosa details.ejemplos[open] > summary { margin-bottom: 12px; }
+.prosa .ejemplo-resuelto > :first-child { margin-top: 0; } .prosa .ejemplo-resuelto > :last-child { margin-bottom: 0; }

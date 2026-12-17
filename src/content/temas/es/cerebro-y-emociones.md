@@ -4,7 +4,7 @@ eje: "e"
 orden: 9
 descripcion: "Cómo procesa el cerebro las emociones, la diferencia entre emociones primarias y secundarias, y dos ejercicios para reconocerlas."
 autores: "MacLean · McKay, Wood y Brantley (DBT)"
-lectura: 8
+lectura: 10
 fecha: 2026-11-19
 fuentes:
   - "MacLean, P. D. (1990). *The Triune Brain in Evolution*. Plenum Press."
@@ -19,7 +19,7 @@ fuentes:
 <li>El modelo de los <b>tres cerebros</b> (MacLean) sirve como metáfora: una parte reacciona rápido, otra siente y aprende, y otra piensa y planifica. Hoy se sabe que <b>trabajan juntas</b>.</li>
 <li>Las <b>emociones primarias</b> son la primera reacción; las <b>secundarias</b> son lo que sentimos sobre lo que sentimos, y suelen traer más problemas.</li>
 <li>Ponerle nombre a una emoción y separarla de los pensamientos ayuda a <b>regularla</b>.</li>
-<li>Al final hay <b>dos ejercicios</b> para practicarlo.</li>
+<li>Al final hay <b>dos ejercicios</b> para practicarlo, con ejemplos resueltos.</li>
 </ul>
 </aside>
 
@@ -91,6 +91,38 @@ Este ejercicio ayuda a conocer mejor las propias emociones y a separarlas de los
 5. **Describí cómo se siente en general.** Por ejemplo, si estás nervioso: "tengo las rodillas de gelatina"; si estás enojado: "me siento como agua a punto de hervir".
 6. **Completá la frase** "Mi emoción me hace pensar que…". Por ejemplo, si te sentís débil: "me hace pensar que no puedo soportar más estrés". Separar lo que sentís de lo que pensás te da más control sobre las dos cosas.
 
+<div class="ejemplo-resuelto">
+
+**Un ejemplo resuelto.** Lucía tiene mañana una entrevista de trabajo.
+
+1. **Emoción:** nerviosa (la desagradable; la agradable la trabaja después).
+2. **Dibujo:** un ovillo de lana todo enredado.
+3. **Sonido y acción:** un zumbido que no para; caminar de un lado a otro.
+4. **Intensidad:** "como una olla con la tapa que tiembla, todavía sin hervir".
+5. **Cómo se siente:** "tengo un nudo en el estómago y las manos frías".
+6. **Pensamiento:** "mi emoción me hace pensar que me voy a quedar en blanco". Al escribirlo, Lucía nota la diferencia: los nervios son lo que siente; "me voy a quedar en blanco" es una predicción, no un hecho.
+
+</div>
+
+<details class="ejemplos">
+<summary>Ver 7 ejemplos más, con otras emociones</summary>
+
+**Entusiasmado (agradable).** Tomás va a conocer a su primera nieta. **Dibujo:** un globo que sube. **Sonido y acción:** una murga; dar saltitos. **Intensidad:** "como las burbujas de una gaseosa recién abierta". **Cómo se siente:** "el pecho liviano, no me puedo quedar quieto". **Pensamiento:** "me hace pensar que todo va a salir perfecto". Las emociones agradables también traen pensamientos, y notarlos ayuda a disfrutar el momento tal como es.
+
+**Dolido (desagradable).** Nicolás se enteró de que un amigo no lo invitó a su cumpleaños. **Dibujo:** un vidrio con una rajadura. **Sonido y acción:** un portazo lejano; hacerse un bollito en la cama. **Intensidad:** "como un moretón que duele cuando lo tocan". **Cómo se siente:** "la garganta apretada y ganas de llorar". **Pensamiento:** "me hace pensar que no le importo a nadie". El dolor es real; "a nadie" es una generalización a partir de un solo hecho (ver [Distorsiones cognitivas](/temas/distorsiones-cognitivas/#los-tipos-más-comunes)).
+
+**Irritado (desagradable).** Martín espera el colectivo hace cuarenta minutos y va a llegar tarde. **Dibujo:** una pava largando vapor. **Sonido y acción:** una bocina; patear una piedra. **Intensidad:** "como una piedrita en la zapatilla". **Cómo se siente:** "la mandíbula apretada y calor en la cara". **Pensamiento:** "me hace pensar que todo me sale mal". Separarlo le permite ver que lo que salió mal hoy es el colectivo, no todo.
+
+**Celosa (desagradable).** Valentina ve que su mejor amiga pasa cada vez más tiempo con una compañera nueva. **Dibujo:** una nube gris que tapa el sol. **Sonido y acción:** un murmullo que no se entiende; revisar las fotos de las dos. **Intensidad:** "como una espina chiquita que se clava cada vez que las veo". **Cómo se siente:** "el estómago revuelto". **Pensamiento:** "me hace pensar que me va a dejar de lado". Ponerle nombre puede ayudarla a hablarlo con su amiga en lugar de quedarse revisando fotos. (Los celos también aparecen en la amistad; ver [Los celos](/temas/mitos-del-amor-romantico/#los-celos).)
+
+**Confiada (agradable).** Graciela terminó un curso que le costó mucho. **Dibujo:** un árbol con raíces profundas. **Sonido y acción:** un tambor parejo; caminar con la cabeza alta. **Intensidad:** "como pisar suelo firme". **Cómo se siente:** "respiro hondo y tengo los hombros sueltos". **Pensamiento:** "me hace pensar que puedo con el próximo desafío".
+
+**Sola (desagradable).** Rosa pasa el domingo en casa; sus hijos viven lejos. **Dibujo:** un banco vacío en una plaza. **Sonido y acción:** el tictac de un reloj; mirar el celular esperando un mensaje. **Intensidad:** "como una habitación grande y vacía". **Cómo se siente:** "el cuerpo pesado". **Pensamiento:** "me hace pensar que nadie se acuerda de mí". Al separarlo, Rosa ve que la soledad es lo que siente hoy, y que puede hacer algo con ella: por ejemplo, llamar a una vecina.
+
+**Arrepentido (desagradable).** Diego le gritó a su hijo por algo sin importancia. **Dibujo:** una mochila llena de piedras. **Sonido y acción:** un suspiro largo; taparse la cara. **Intensidad:** "como una piedra en el bolsillo que no me puedo sacar". **Cómo se siente:** "un peso en los hombros". **Pensamiento:** "me hace pensar que soy un mal padre". El arrepentimiento habla de algo que hizo y que puede reparar, por ejemplo pidiéndole perdón; "soy un mal padre" es una etiqueta sobre toda su persona.
+
+</details>
+
 ## Ejercicio 2: cambio de enfoque (mindfulness)
 
 El **mindfulness** (atención plena) es la práctica de prestar atención a lo que pasa en el presente, sin juzgarlo. Este ejercicio, de unos 10 minutos, ayuda a separar lo que está pasando a tu alrededor de lo que pasa adentro tuyo a nivel emocional. Es útil sobre todo para las personas que sienten emociones muy fuertes o muy seguido.
@@ -105,5 +137,23 @@ La idea es ir alternando la atención entre la emoción y cada uno de los sentid
 6. **El olfato.** Prestá atención a los olores de la habitación. Si no sentís ninguno, notá el aire que entra y sale por la nariz.
 7. **Volvé a la emoción.** Notá qué pensamientos aparecen junto con ella, sin confundirlos con la emoción misma.
 8. **El tacto.** Tocá un objeto cercano y prestá atención a su textura y su temperatura. Para terminar, hacé entre tres y cinco respiraciones lentas y profundas.
+
+<details class="ejemplos">
+<summary>Ver un ejemplo paso a paso</summary>
+
+Marcos discutió con su jefe y llegó a casa con angustia. Se sienta en la cocina y hace el ejercicio:
+
+1. **Emoción:** la llama "angustia". Tiene forma de piedra en el pecho.
+2. **Vista:** mira la taza del desayuno. Es azul, tiene una mancha de café en el borde y es liviana; en la mano estaría tibia.
+3. **Emoción:** el sonido sería una radio mal sintonizada; la acción, encogerse. Respira lento.
+4. **Oído:** escucha la heladera, el ventilador y un perro que ladra a lo lejos.
+5. **Emoción:** la piedra sigue ahí; nota su peso y su tamaño.
+6. **Olfato:** casi no siente olores; nota el aire fresco que entra por la nariz.
+7. **Emoción:** junto con la angustia aparece "me van a echar". Lo reconoce como un pensamiento que viene con la angustia, no como un hecho.
+8. **Tacto:** apoya la mano en la mesa: madera lisa y fría. Hace cinco respiraciones lentas.
+
+Al terminar, la angustia no desapareció, pero está más separada de lo que pasa alrededor. A veces la emoción baja y otras no; el objetivo no es hacerla desaparecer, sino poder mirarla sin que lo tape todo.
+
+</details>
 
 Si alguna vez una emoción te lleva al impulso de hacerte daño, no estás solo ni sola: en la Argentina podés llamar a la **línea 135** del Centro de Asistencia al Suicida (gratuita), o al (011) 5275-1135 y al 0800 345 1435 desde todo el país. En una emergencia, llamá al **911**.
