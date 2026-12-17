@@ -4,7 +4,7 @@ eje: "h"
 orden: 15.5
 descripcion: "Las distintas formas de hacer familia, la familia como espacio de conflicto y cómo cuidar a hijas e hijos en una separación."
 autores: "Jorge Barudy · Grosman y Mesterman"
-lectura: 8
+lectura: 9
 fecha: 2026-11-19
 fuentes:
   - "Barudy, J. (1998). *El dolor invisible de la infancia: una lectura ecosistémica del maltrato infantil*. Paidós."
@@ -13,6 +13,7 @@ fuentes:
   - "Ley 26.618 (2010), de matrimonio igualitario. Infoleg."
   - "Código Civil y Comercial de la Nación (2015), arts. 638 a 676 (responsabilidad parental, cuidado personal y progenitor afín) y art. 707. Infoleg."
   - "Ley 26.485 de Protección Integral a las Mujeres, art. 5 (violencia económica y patrimonial). Infoleg."
+  - "Visher, E. B. y Visher, J. S. (1979). *Stepfamilies: A Guide to Working with Stepparents and Stepchildren*. Brunner/Mazel."
   - "American Academy of Pediatrics. *Cómo hablarles a los niños sobre el divorcio*. HealthyChildren.org."
   - "Ilustraciones: [いらすとや (Irasutoya)](https://www.irasutoya.com/), uso libre no comercial."
 ---
@@ -24,6 +25,7 @@ fuentes:
 <li>La familia puede ser refugio, pero también puede ser una <b>escuela de violencia</b>. Las presiones de afuera no justifican descargarse sobre quienes tienen menos poder en la casa.</li>
 <li>Una separación <b>duele</b>, pero no enferma por sí sola. Lo que más daña a hijas e hijos es el <b>conflicto sostenido</b> entre los adultos.</li>
 <li>Al separarse, conviene contarles <b>juntos</b>, con palabras simples, y dejarles claro que <b>no es su culpa</b>.</li>
+<li>Una familia ensamblada necesita <b>tiempo</b>: los vínculos se construyen de a poco.</li>
 <li>Los dos progenitores siguen siendo <b>responsables</b> de criar y proteger: la pareja termina; la responsabilidad de criar, no.</li>
 </ul>
 </aside>
@@ -101,6 +103,19 @@ Según la Academia Estadounidense de Pediatría, algunas pautas ayudan:
 - **Pedirles que guarden secretos:** "no le cuentes esto a papá" los pone en un lugar que no les corresponde.
 - **Usarlos de mensajeros** entre los adultos, o preguntarles qué hace el otro en su casa.
 - **Borrar los roles:** tratarlos como "amigos" o confidentes del conflicto de los adultos, en lugar de protegerlos.
+
+## Cuando se forma una familia ensamblada
+
+Muchas familias ensambladas se forman después de una separación o de una muerte. Por eso, adultos, chicas y chicos muchas veces todavía están haciendo su duelo (ver [Duelo](/temas/duelo/#perder-un-vínculo)). Además, la relación de cada progenitor con sus hijas e hijos tiene más historia que la nueva pareja, y a menudo hijas e hijos viven entre dos casas con reglas distintas.
+
+Los terapeutas familiares estadounidenses Emily y John Visher (1979) describieron algunos mitos que hacen todo más difícil:
+
+- **"El cariño va a ser inmediato."** Que una persona se enamore de alguien no hace que sus hijas e hijos la quieran enseguida, ni al revés. El vínculo se construye con tiempo compartido, y armar una historia en común suele llevar años.
+- **"La madrastra es mala."** La idea viene de los cuentos infantiles y le pesa a quien ocupa ese lugar.
+- **"Es más fácil si la familia se forma después de una muerte."** Quien murió suele quedar idealizado, y la nueva pareja puede sentir que compite con un recuerdo. Además, puede reactivar un duelo que no se terminó.
+- **"Es una familia como la primera."** No la reemplaza ni la copia: es otra forma de familia.
+
+Ayuda que, al principio, cada progenitor ponga los límites a sus propias hijas e hijos, con el apoyo de su pareja, y no pedirle al nuevo adulto que haga de madre o de padre antes de que exista un vínculo. La ley lo llama **progenitor afín** (ver [Lo que dice la ley](#lo-que-dice-la-ley)). Y, salvo que haya violencia, hijas e hijos necesitan seguir en contacto con los dos progenitores.
 
 ## Lo que dice la ley
 

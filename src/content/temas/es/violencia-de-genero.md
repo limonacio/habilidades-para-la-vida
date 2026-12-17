@@ -13,6 +13,8 @@ fuentes:
   - "Ley 25.673 de Salud Sexual y Procreación Responsable."
   - "Ley 25.929 de Parto Humanizado."
   - "Ley 25.326 de Protección de los Datos Personales."
+  - "Osborne, R. (2009). *Apuntes sobre violencia de género*. Edicions Bellaterra."
+  - "Silva, A. da S. e, García-Manso, A. y Barbosa, G. S. da S. (2019). Una revisión histórica de las violencias contra mujeres. *Revista Direito e Práxis*, 10(1), 170-197. https://doi.org/10.1590/2179-8966/2018/30258"
   - "Amnistía Internacional España. *El iceberg de la violencia de género* (infografía)."
 ---
 
@@ -40,6 +42,8 @@ Dicho más simple:
 - **"Relación desigual de poder":** quien ejerce violencia se siente con derecho a controlar a la otra persona. Por eso no es "una pelea de pareja" entre iguales.
 - **"Analógico o digital":** también cuenta lo que pasa por el celular y las redes.
 - **"Desde el Estado":** también es violencia cuando la ejerce un funcionario o una institución.
+
+La socióloga española Raquel Osborne (2009) agrega que esta violencia funciona como un mecanismo de control sobre **todas** las mujeres: mientras haya una sola mujer agredida, cualquier mujer puede serlo. Así genera miedo y vulnerabilidad también en quienes nunca fueron agredidas.
 
 > **Idea clave**
 >
@@ -114,6 +118,8 @@ Algunas formas de violencia son explícitas y otras son menos evidentes o no se 
 </figure>
 
 Lo que está bajo el agua **sostiene** a lo que se ve. Un chiste machista no es lo mismo que un golpe, pero ayuda a que el control y el desprecio parezcan normales. Por eso prevenir implica trabajar también sobre las formas sutiles (ver [Micromachismos](/temas/micromachismos/#qué-son)).
+
+**Una violencia esconde otras.** Las investigadoras Artenira da Silva e Silva, Almudena García-Manso y Gabriella Sousa da Silva Barbosa (2019) hablan de un **efecto matrioska**, como las muñecas rusas que se guardan una dentro de otra: una violencia casi nunca viene sola, y las violencias se acumulan capa por capa. Detrás de un golpe puede haber años de control del dinero, aislamiento y desprecio.
 
 ## Violencias extremas: femicidios, travesticidios y transfemicidios
 
