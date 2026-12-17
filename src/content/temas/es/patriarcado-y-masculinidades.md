@@ -4,7 +4,7 @@ eje: "g"
 orden: 6
 descripcion: "Qué es el patriarcado, cómo se aprende a “ser hombre”, qué costos tiene para todos y cómo se puede cambiar."
 autores: "T. Real · K. Duarte · K. Holloway"
-lectura: 9
+lectura: 10
 fecha: 2026-11-18
 fuentes:
   - "Connell, R. W. (1995). *Masculinities*. Polity Press."
@@ -17,6 +17,10 @@ fuentes:
   - "Condry, J. y Condry, S. (1976). Sex differences: A study of the eye of the beholder. *Child Development*, 47(3), 812-819 (citado en Real)."
   - "Ministerio de las Mujeres, Políticas de Género y Diversidad Sexual de la Provincia de Buenos Aires. *Armado de dispositivos o espacios que trabajan con varones*."
   - "Ley 27.499 (2018), Ley Micaela de capacitación obligatoria en género para todas las personas que integran los tres poderes del Estado nacional."
+  - "UNICEF (2016). *Harnessing the Power of Data for Girls: Taking stock and looking ahead to 2030*. Nueva York: UNICEF."
+  - "INDEC (2022). *Encuesta Nacional de Uso del Tiempo 2021. Resultados definitivos*."
+  - "Chiramberro, C. (2022). *Brecha de género: el techo de cristal y el piso pegajoso como dos efectos de la desigualdad*. Secretaría de Estado de Derechos Humanos de Santa Cruz."
+  - "Garrido-Luque, A., Álvaro-Estramiana, J. L. y Rosas-Torres, A. R. (2018). Estereotipos de género, maternidad y empleo: un análisis psicosociológico. *Pensando Psicología*, 14(23). https://doi.org/10.16925/pe.v14i23.2261"
   - "Ministerio de Salud de la Nación, Estadísticas Vitales 2024 (suicidios por sexo). Citado en [Chequeado](https://chequeado.com/el-explicador/el-suicidio-ya-es-la-principal-causa-de-muerte-entre-adolescentes-y-jovenes-adultos-en-argentina/) (2026)."
 ---
 
@@ -47,6 +51,29 @@ Son palabras que se usan mucho y a veces se mezclan. Conviene distinguirlas:
 - **Sexismo:** actitudes y comportamientos que discriminan a las personas por su sexo. Se expresa en el lenguaje, los chistes, los símbolos y las costumbres.
 - **Androcentrismo:** tomar lo masculino como medida de "lo humano". Por ejemplo, decir "el hombre llegó a la Luna" para hablar de la humanidad, o diseñar objetos y medicamentos pensando solo en cuerpos masculinos.
 - **Desigualdad de género:** la distancia entre varones, mujeres y diversidades en el acceso al dinero, al estudio, a los cargos de decisión y a un trabajo pago en igualdad. Se mide con las **brechas de género**: por ejemplo, la diferencia de ingresos entre varones y mujeres, o la cantidad de horas que cada uno dedica a las tareas de cuidado.
+
+## La brecha de género: techo de cristal y piso pegajoso
+
+Una de las brechas más visibles está en el trabajo. La división tradicional le asigna al varón el papel de proveedor y a la mujer el cuidado de la casa y de las personas. Hoy muchas mujeres trabajan afuera, pero las tareas de la casa no desaparecieron, y casi siempre las siguen haciendo ellas. Es la **doble jornada**.
+
+- **Empieza en la infancia.** En el mundo, las niñas de 5 a 9 años dedican un 30 % más de tiempo que los varones de su edad a las tareas de la casa. Entre los 10 y los 14 años, la diferencia llega al 50 % (UNICEF, 2016).
+- **Sigue en la adultez.** En la Argentina, las mujeres que hacen trabajo no pago (tareas domésticas, cuidado de chicos o de personas mayores) le dedican en promedio 6 horas y media por día. Los varones que lo hacen, unas 3 horas y 40 minutos (INDEC, ENUT 2021).
+
+Eso tiene consecuencias en el trabajo pago, donde se habla de dos formas de **segregación**:
+
+- **Horizontal:** algunos trabajos se consideran "de varones" (ingeniería, construcción) y otros "de mujeres" (docencia, enfermería, limpieza). Los segundos suelen estar peor pagos y menos valorados.
+- **Vertical:** cuanto más alto es el cargo, menos mujeres hay, aunque tengan la misma formación.
+
+Esa segregación se explica en parte por dos barreras que no están escritas en ninguna ley (Chiramberro, 2022):
+
+- **Techo de cristal:** el punto en que una mujer deja de ascender aunque tenga la preparación y la experiencia. La frenan los prejuicios ("no tiene autoridad", "va a priorizar a la familia") y costumbres del ambiente laboral, como las reuniones fuera de horario o el amiguismo entre varones.
+- **Piso pegajoso:** lo que mantiene a muchas mujeres en la base del mercado laboral, en trabajos de menos horas, informales o peor pagos. La causa principal es la carga de tareas de la casa y de cuidado, que muchas veces las obliga a elegir entre la familia y la carrera.
+
+La maternidad pesa de manera especial. Las investigaciones en psicología social muestran que los estereotipos construidos alrededor de ella, como la idea de que las mujeres están "naturalmente" más capacitadas para cuidar, son uno de los principales factores que mantienen la discriminación de las mujeres en el trabajo (Garrido-Luque, Álvaro-Estramiana y Rosas-Torres, 2018).
+
+> **Idea clave**
+>
+> El varón que lava los platos o cuida a sus hijos no "ayuda": hace la parte que le toca.
 
 ## No se nace machista: se aprende
 

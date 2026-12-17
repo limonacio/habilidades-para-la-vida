@@ -12,6 +12,7 @@ fuentes:
   - "Ley 23.515 (1987), de divorcio vincular. Infoleg."
   - "Ley 26.618 (2010), de matrimonio igualitario. Infoleg."
   - "Código Civil y Comercial de la Nación (2015), arts. 638 a 676 (responsabilidad parental, cuidado personal y progenitor afín) y art. 707. Infoleg."
+  - "Ley 26.485 de Protección Integral a las Mujeres, art. 5 (violencia económica y patrimonial). Infoleg."
   - "American Academy of Pediatrics. *Cómo hablarles a los niños sobre el divorcio*. HealthyChildren.org."
   - "Ilustraciones: [いらすとや (Irasutoya)](https://www.irasutoya.com/), uso libre no comercial."
 ---
@@ -105,9 +106,10 @@ Según la Academia Estadounidense de Pediatría, algunas pautas ayudan:
 
 Más allá de la separación, ambos progenitores siguen siendo responsables de criar y proteger. El Código Civil y Comercial (2015) lo ordena así:
 
-- **Responsabilidad parental** (art. 638): es el conjunto de deberes y derechos de los progenitores para proteger y criar a sus hijos. Se rige por el **interés superior** de la niña o el niño, su **autonomía progresiva** según su edad y madurez, y su **derecho a ser oído** (art. 639).
-- **Cuidado personal compartido** (art. 651): cuando se pide al juez que decida con quién vivirán los hijos, la primera opción es que el cuidado sea compartido entre ambos, salvo que no sea posible o perjudique a los hijos. Cuando hay violencia, ese perjuicio está presente y el juez puede decidir otra cosa.
-- **Progenitor afín** (arts. 672 a 676): en las familias ensambladas, la nueva pareja de la madre o del padre que convive con los hijos debe colaborar en su crianza y su cuidado, sin reemplazar a los progenitores.
+- **Responsabilidad parental** (art. 638): es el conjunto de deberes y derechos de los progenitores para proteger y criar a sus hijas e hijos. Se rige por el **interés superior** de la niña o el niño, su **autonomía progresiva** según su edad y madurez, y su **derecho a ser oído** (art. 639).
+- **Cuidado personal compartido** (art. 651): cuando se pide al juez que decida con quién vivirán hijas e hijos, la primera opción es que el cuidado sea compartido entre ambos, salvo que no sea posible o les resulte perjudicial. Cuando hay violencia, ese perjuicio está presente y el juez puede decidir otra cosa.
+- **Alimentos** (arts. 658 a 660): los dos progenitores tienen que mantener a sus hijas e hijos, aunque vivan con uno solo, en general hasta los 21 años. La cuota cubre comida, educación, vivienda, ropa, salud y esparcimiento, y se fija según lo que puede aportar cada progenitor y lo que necesitan hijas e hijos. Y algo clave: **las tareas diarias de quien cuida tienen valor económico y cuentan como aporte** (art. 660). Quien convive con ellas y ellos ya pone su parte con tiempo y trabajo. Cuando quien cuida es la madre, no pasar la cuota o usarla para presionarla puede ser [violencia económica](/temas/violencia-de-genero/#los-tipos-de-violencia-art-5) (Ley 26.485, art. 5).
+- **Progenitor afín** (arts. 672 a 676): en las familias ensambladas, la nueva pareja de la madre o del padre que convive con hijas e hijos debe colaborar en su crianza y su cuidado, sin reemplazar a los progenitores.
 - **Ser escuchados** (art. 707): en los procesos de familia que los afectan, niñas, niños y adolescentes tienen derecho a ser oídos y a que su opinión se tenga en cuenta según su edad y su grado de discernimiento.
 
 En resumen: **la pareja termina; la responsabilidad de criar, no**.

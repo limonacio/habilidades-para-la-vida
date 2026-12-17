@@ -59,7 +59,7 @@ Otras condiciones que se cruzan con el género son la edad, la clase social, la 
 
 ## Las mujeres, un grupo históricamente discriminado
 
-La CIDH reconoce a las mujeres como un sector **tradicionalmente discriminado** en el ejercicio de sus derechos humanos, y advierte que esa discriminación afecta de manera profunda y generalizada su vida: el trabajo, la educación, la salud, la participación política y la seguridad.
+La CIDH reconoce a las mujeres como un sector **tradicionalmente discriminado** en el ejercicio de sus derechos humanos, y advierte que esa discriminación afecta de manera profunda y generalizada su vida: el trabajo (ver [la brecha de género](/temas/patriarcado-y-masculinidades/#la-brecha-de-género-techo-de-cristal-y-piso-pegajoso)), la educación, la salud, la participación política y la seguridad.
 
 Para analizar estos casos, la CIDH se apoya en la Declaración Americana (1948), la Convención Americana sobre Derechos Humanos (1969), la Convención de Belém do Pará (1994), específica sobre violencia contra las mujeres, y la CEDAW. Se explican en el tema [Legislación](/temas/legislacion/#la-cedaw-la-base-contra-la-discriminación).
 

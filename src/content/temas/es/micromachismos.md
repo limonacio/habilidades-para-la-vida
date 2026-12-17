@@ -63,7 +63,7 @@ Por eso, cuando una mujer empieza a ejercer su poder autoafirmativo (estudiar, t
 
 ### 1. Utilitarios
 
-Buscan que la mujer esté siempre disponible, aprovechando que tradicionalmente se le asignaron las tareas de la casa y de cuidado. Su eficacia no está en lo que el varón hace, sino en **lo que deja de hacer** y queda a cargo de ella, que así pierde tiempo y energía para sí misma.
+Buscan que la mujer esté siempre disponible, aprovechando que tradicionalmente se le asignaron las tareas de la casa y de cuidado. Su eficacia no está en lo que el varón hace, sino en **lo que deja de hacer** y queda a cargo de ella, que así pierde tiempo y energía para sí misma (ver [la doble jornada y la brecha de género](/temas/patriarcado-y-masculinidades/#la-brecha-de-género-techo-de-cristal-y-piso-pegajoso)).
 
 Son los más naturalizados, tanto por mujeres como por varones, y una de las formas más eficaces de resistencia al cambio. Hay al menos dos grupos:
 
