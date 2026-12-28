@@ -75,7 +75,7 @@ El segundo paso es clave, porque es donde podemos intervenir: la misma situació
 La **escala del enojo** es una herramienta para darse cuenta de cuánto enojo hay en cada momento:
 
 - **1** es calma total, nada de enojo.
-- **10** es la pérdida de control: una explosión que trae consecuencias negativas.
+- **10** es la explosión: el punto en que se grita, se rompe o se agrede, con consecuencias negativas.
 - Los números del medio marcan los distintos grados.
 
 Aunque a veces parezca que alguien "se fue a 10" en un segundo, en realidad **el enojo empieza en un número bajo y sube rápido**. Usar la escala ayuda a notar esa subida a tiempo, cuando todavía estamos en un 4 o un 5 y es más fácil frenar.

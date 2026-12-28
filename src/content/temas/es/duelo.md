@@ -66,7 +66,7 @@ Algunas señales:
 
 En general, alrededor del año la persona empieza a mostrar señales de recuperación, aunque no es un plazo fijo. Hoy los manuales diagnósticos hablan de **trastorno de duelo prolongado** cuando el anhelo o la preocupación intensa por la persona fallecida persisten y afectan la vida cotidiana: al menos 12 meses en adultos según el DSM-5-TR (APA, 2022), y al menos 6 meses según la CIE-11 (OMS), teniendo en cuenta lo que se espera en cada cultura.
 
-Desear reencontrarse con la persona que murió es frecuente en el duelo. Pero **si aparecen ideas de quitarse la vida, o ese deseo se vuelve un plan, hay que pedir ayuda enseguida**: en la Argentina, la línea 135 (gratuita) o el (011) 5275-1135 y el 0800 345 1435 desde todo el país, del Centro de Asistencia al Suicida; o el 911 si hay riesgo inmediato. Si acompañás a alguien, preguntarle directamente si pensó en morir no le pone la idea en la cabeza: lo ayuda a hablar (OMS, 2014).
+Desear reencontrarse con la persona que murió es frecuente en el duelo. Pero **si aparecen ideas de quitarse la vida, o ese deseo se vuelve un plan, hay que pedir ayuda enseguida**: en la Argentina, la línea 135 (gratuita, desde CABA y GBA) o el (011) 5275-1135 y el 0800 345 1435 desde todo el país, del Centro de Asistencia al Suicida; o el 911 si hay riesgo inmediato. Si acompañás a alguien, preguntarle directamente si pensó en morir no le pone la idea en la cabeza: lo ayuda a hablar (OMS, 2014).
 
 Algunas cosas ayudan a prevenir que el duelo se complique: acompañar especialmente a quien cuidó a la persona durante una enfermedad, contar lo que pasó a toda la familia (también a niñas y niños, con palabras acordes a su edad) y evitar culpabilizar o culpabilizarse.
 

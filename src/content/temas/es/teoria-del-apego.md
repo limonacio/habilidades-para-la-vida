@@ -22,7 +22,7 @@ fuentes:
 <p class="resumen-titulo">En pocas palabras</p>
 <ul>
 <li>Desde que nacemos necesitamos a alguien que nos cuide. Ese primer vínculo se llama <b>apego</b>, y nos enseña a calmarnos y a confiar.</li>
-<li>Cuando quien cuida responde con afecto y de forma previsible, se forma un <b>apego seguro</b>: el niño se anima a explorar porque sabe que tiene a dónde volver.</li>
+<li>Cuando quien cuida responde con afecto y de forma previsible, se forma un <b>apego seguro</b>: la niña o el niño se anima a explorar porque sabe que tiene a dónde volver.</li>
 <li>Cuando la respuesta es inconstante, distante o da miedo, aparecen los <b>estilos inseguros</b>: ambivalente, evitativo y desorganizado.</li>
 <li>Esas primeras experiencias dejan "mapas" de cómo son los vínculos, que influyen en la vida adulta y en la pareja.</li>
 <li>Los estilos de apego <b>no son un destino</b>: otros vínculos y la terapia pueden dar la seguridad que faltó.</li>
@@ -45,13 +45,13 @@ Bowlby se apoyó en estudios con animales. El zoólogo **Konrad Lorenz** mostró
 
 <figure class="ilustracion"><img src="/img/ilustraciones/base-segura.webp" alt="" loading="lazy" width="317" height="360"></figure>
 
-Una de las ideas centrales de Bowlby y de Ainsworth es la de **base segura**. Un niño que confía en que quien lo cuida va a estar disponible cuando lo necesite se anima a **explorar el mundo**: se aleja, juega, prueba cosas nuevas, porque sabe que tiene a dónde volver si algo sale mal.
+Una de las ideas centrales de Bowlby y de Ainsworth es la de **base segura**. Una niña o un niño que confía en que quien lo cuida va a estar disponible cuando lo necesite se anima a **explorar el mundo**: se aleja, juega, prueba cosas nuevas, porque sabe que tiene a dónde volver si algo sale mal.
 
 Esa seguridad se apoya en tres claves:
 
 - **Apoyo:** saber que la figura de apego va a estar cuando se la necesite.
 - **Confianza:** esa seguridad se construye de a poco en la infancia y tiende a mantenerse toda la vida.
-- **Accesibilidad:** cuánto se espera que quien cuida esté disponible y responda. Esa expectativa va formando el carácter.
+- **Accesibilidad:** que quien cuida esté disponible y responda cuando se la busca.
 
 Con el tiempo, estas experiencias dejan en nosotros una especie de **mapa interno** (Bowlby lo llamó "modelo interno de trabajo"): ideas sobre si merecemos ser queridos, si los demás son confiables y qué podemos esperar de un vínculo. Esos mapas influyen en cómo nos relacionamos de adultos, también en la pareja.
 
@@ -79,7 +79,7 @@ Hablar de apego no es para culpar a madres ni a padres. Nadie puede responder bi
 
 > **Idea clave**
 >
-> Lo que da seguridad no es la perfección, sino que el niño sienta que hay alguien disponible.
+> Lo que da seguridad no es la perfección, sino que la niña o el niño sienta que hay alguien disponible.
 
 Además, quien cría también necesita apoyo. Una madre o un padre que vive con violencia, con mucho estrés o sin ayuda tiene más dificultades para estar disponible, y eso no es su culpa ni se resuelve solo con voluntad: hacen falta redes, tiempo y políticas públicas. Cuando hay violencia, la responsabilidad es de quien la ejerce.
 
@@ -89,4 +89,4 @@ Además, quien cría también necesita apoyo. Una madre o un padre que vive con 
 
 Los estilos de apego describen **tendencias, no etiquetas fijas**. Nadie es "un evitativo" para siempre. El maltrato en la infancia repercute en la vida adulta, pero reconocerlo permite buscar ayuda, cambiar y aprender a cuidarse y a cuidar a las personas que queremos.
 
-Los vínculos que vienen después también pueden dar la seguridad que faltó: una pareja que cuida, amistades firmes, una maestra o un profesor que confió en nosotros, un espacio terapéutico. A eso a veces se lo llama **seguridad ganada**: la que se construye de adulto, a partir de nuevas experiencias y de entender la propia historia. Ver también [Personalidad](/temas/personalidad/#qué-es-la-personalidad) y [El duelo](/temas/duelo/#perder-un-vínculo), que se apoya en las ideas de Bowlby.
+Los vínculos que vienen después también pueden dar la seguridad que faltó: una pareja que cuida, amistades firmes, una maestra o un profesor que confió en nosotros, un espacio terapéutico. A eso a veces se lo llama **seguridad ganada**: la que se construye de adulto, a partir de nuevas experiencias y de entender la propia historia. Un modelo terapéutico que trabaja con esas heridas tempranas es el de las partes y el [niño interior](/temas/abordaje-emocional-ifs/#el-trabajo-con-el-niño-interior). Ver también [Personalidad](/temas/personalidad/#qué-es-la-personalidad) y [El duelo](/temas/duelo/#perder-un-vínculo), que se apoya en las ideas de Bowlby.

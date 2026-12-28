@@ -76,15 +76,7 @@ Según el Comité de la CEDAW, los Estados deben llevar adelante una política *
 
 ## La Ley 26.485 en la Argentina
 
-En la Argentina, estas obligaciones se plasman en la **Ley 26.485** de protección integral a las mujeres (reglamentada por el Decreto 1011/2010). La ley define la violencia contra las mujeres a partir de una **relación desigual de poder**; esa definición se explica frase por frase en [Violencia de género](/temas/violencia-de-genero/#qué-es).
-
-Algunos puntos centrales:
-
-- **Su objetivo (art. 2):** eliminar la discriminación entre mujeres y varones en todos los ámbitos, garantizar el derecho a vivir sin violencia y desarrollar políticas públicas para prevenirla y erradicarla.
-- **Sus principios (art. 7):** los tres poderes del Estado, en la Nación y en las provincias, deben garantizar la igualdad; trabajar para eliminar las desigualdades de poder; sensibilizar a la sociedad; y asegurar a las mujeres que sufren violencia una asistencia **integral, gratuita, rápida y eficaz**.
-- **El organismo nacional encargado de aplicar la ley** debe coordinar con las provincias y con organizaciones especializadas tareas de prevención, de asistencia a las mujeres y de trabajo con los varones que ejercen violencia.
-
-Los tipos y las modalidades de violencia que reconoce la ley se explican en [Violencia de género](/temas/violencia-de-genero/#los-tipos-de-violencia-art-5).
+En la Argentina, estas obligaciones se plasman en la **Ley 26.485** de protección integral a las mujeres (2009). Qué busca, qué derechos protege y qué le exige al Estado se explica en [Legislación](/temas/legislacion/#la-ley-26485-la-ley-central-en-la-argentina). Su definición de violencia, a partir de una **relación desigual de poder**, se explica frase por frase en [Violencia de género](/temas/violencia-de-genero/#qué-es), igual que los [tipos y las modalidades](/temas/violencia-de-genero/#los-tipos-de-violencia-art-5).
 
 ## El femicidio: el extremo de la violencia
 
@@ -101,4 +93,4 @@ En 2012, la **Ley 26.791** incorporó al Código Penal (art. 80) agravantes que 
 
 Estos datos muestran que el riesgo más grande no suele venir de un extraño, sino de alguien cercano. Por eso la prevención tiene que empezar por las formas tempranas de violencia, y la familia, el entorno y el Estado tienen que responder a tiempo cuando una mujer pide ayuda. Para lo que pasa con los hijos e hijas de las víctimas, ver [Efectos de la violencia de género en las infancias](/temas/efectos-en-las-infancias/#niñas-y-niños-también-son-víctimas).
 
-**Si vos o alguien que conocés vive alguna de estas situaciones**, aunque no estés segura de que "sea para tanto", en la Argentina podés llamar a la **Línea 144**: es gratuita, funciona las 24 horas, no hace falta hacer una denuncia para consultar y también orienta a familiares y amigos. Lo que pasa no es tu culpa. En una emergencia, llamá al **911**.
+**Si vos o alguien que conocés vive alguna de estas situaciones**, aunque dudes de que "sea para tanto", en la Argentina podés llamar a la **Línea 144**: es gratuita, funciona las 24 horas, no hace falta hacer una denuncia para consultar y también orienta a familiares y amistades. Lo que pasa no es tu culpa. En una emergencia, llamá al **911**.

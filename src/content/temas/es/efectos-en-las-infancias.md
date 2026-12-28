@@ -11,7 +11,7 @@ fuentes:
   - "Sheinberg, M. y True, F. (2008). Treating family relational trauma: A recursive process using a decision dialogue. *Family Process*, 47(2), 173-195."
   - "Barudy, J. (1998). *El dolor invisible de la infancia: una lectura ecosistémica del maltrato infantil*. Paidós."
   - "Vaccaro, S. (coord.) (2021). *Violencia vicaria: un golpe irreversible contra las madres*. Asociación de Mujeres de Psicología Feminista (Granada)."
-  - "Vilalta, R. y Winberg Nodal, M. (2017). Sobre el mito del síndrome de alienación parental (SAP) y el DSM-5. *Papeles del Psicólogo*, 38(3)."
+  - "Organización Mundial de la Salud. *Parental alienation* (preguntas frecuentes sobre la CIE-11). [who.int](https://www.who.int/standards/classifications/frequently-asked-questions/parental-alienation)"
   - "Fernández-Montalvo, J. y Echeburúa, E. (1997). Variables psicopatológicas y distorsiones cognitivas de los maltratadores en el hogar. *Análisis y Modificación de Conducta*, 23(88)."
   - "Ley 26.061 de Protección Integral de los Derechos de Niñas, Niños y Adolescentes. Infoleg."
   - "Ley 26.485 de Protección Integral a las Mujeres, art. 26 (medidas preventivas urgentes). Infoleg."
@@ -41,7 +41,7 @@ Niñas y niños pueden ser víctimas de dos maneras:
 - **Directa:** cuando la violencia se dirige a ellos. Por ejemplo, cuando reciben golpes, insultos o amenazas, o cuando son usados para dañar a la madre.
 - **Indirecta:** cuando presencian la violencia entre los adultos que los crían, o cuando viven en un ambiente donde el abuso de poder se justifica. No hace falta que vean un golpe: escuchar gritos desde la habitación, ver a la madre llorando o con miedo, o notar la tensión cada vez que alguien llega a casa también los afecta.
 
-**Nota:** Cuando un hombre usa a sus hijas e hijos para dañar a la madre, se habla de **violencia vicaria**, término que propuso la psicóloga argentina Sonia Vaccaro. Es una forma de violencia de género: se apoya en la desigualdad de poder entre varones y mujeres, y su expresión más extrema es el femicidio vinculado. Esto no significa que solo los padres usen a los hijos: cualquier persona adulta puede ponerlos en el medio de un conflicto, y eso también los daña. Para esos casos a veces se habla de “síndrome de alienación parental”, pero no es un diagnóstico aceptado: Vilalta y Winberg (2017) lo describen como un problema de relación entre padres e hijos, no como un síndrome.
+**Nota:** Cuando un hombre usa a sus hijas e hijos para dañar a la madre, se habla de **violencia vicaria**, término que propuso la psicóloga argentina Sonia Vaccaro. Es una forma de violencia de género: se apoya en la desigualdad de poder entre varones y mujeres, y su expresión más extrema es el femicidio vinculado. Esto no significa que solo los padres usen a los hijos: cualquier persona adulta puede ponerlos en el medio de un conflicto, y eso también los daña. Para esos casos a veces se habla de “síndrome de alienación parental”, pero no es un diagnóstico reconocido: la Organización Mundial de la Salud decidió no incluir el término en su clasificación de enfermedades (CIE-11), porque no es un término de salud.
 
 > **Idea clave**
 >
@@ -90,14 +90,14 @@ En la Argentina, chicas, chicos o cualquier adulto preocupado por ellos pueden l
 
 ## El régimen de comunicación
 
-Cuando la pareja se separa, se fija un **régimen de comunicación** (antes llamado "régimen de visitas"): cómo y cuándo los hijos van a ver al progenitor con el que no viven. Cuando hubo violencia de género, es uno de los puntos más discutidos, y hay dos posturas:
+Cuando la pareja se separa, se fija un **régimen de comunicación** (antes llamado "régimen de visitas"): cómo y cuándo hijas e hijos van a ver al progenitor con el que no viven. Cuando hubo violencia de género, es uno de los puntos más discutidos, y hay dos posturas:
 
 - **La que predomina en las sentencias** busca separar el conflicto entre adultos de la relación con los hijos. Se guía por el **interés superior del niño** (Ley 26.061): no suspende el contacto con el padre denunciado de forma automática, sino según la gravedad de cada caso, y lo sostiene si hay un buen vínculo comprobado.
 - **Otra, de profesionales y asociaciones de juristas,** sostiene que cuando hay violencia de género el contacto debería suspenderse siempre, porque de lo contrario se antepone el derecho del adulto al de niñas y niños.
 
 En el propio ámbito judicial se reconoce que muchas veces el régimen se fija más en beneficio del padre que de los hijos.
 
-En los casos de violencia doméstica, la Ley 26.485 (art. 26) permite que la justicia, como medida preventiva urgente, **suspenda provisoriamente el contacto** (la ley todavía usa el término "régimen de visitas"). No es automático: el juez lo evalúa en cada caso. Y si hay riesgo para niñas y niños, las restricciones de acercamiento pueden extenderse a ellos.
+En los casos de violencia doméstica, la Ley 26.485 (art. 26) permite que la justicia, como medida preventiva urgente, **suspenda provisoriamente el contacto** (la ley todavía usa el término "régimen de visitas"). No es automático: la justicia lo evalúa en cada caso. Y si hay riesgo para niñas y niños, las restricciones de acercamiento pueden extenderse a ellos.
 
 En cualquier caso:
 

@@ -2,7 +2,7 @@
 title: "Pensar correctamente"
 eje: "e"
 orden: 12
-descripcion: "El modelo ABC de Albert Ellis: por qué no es lo que pasa sino lo que pensamos lo que nos hace sentir, cómo discutir las creencias irracionales y los mitos más comunes."
+descripcion: "El modelo ABC de Albert Ellis: por qué no es lo que pasa sino lo que pensamos lo que nos hace sentir, cómo debatir las creencias irracionales y los mitos más comunes."
 autores: "Albert Ellis"
 lectura: 9
 fecha: 2026-11-19
@@ -40,16 +40,16 @@ Solemos creer que A causa C ("me hizo enojar"). Ellis propone mirar mejor: entre
 
 > **Idea clave**
 >
-> No se trata de dejar de sentir, sino de sentir en una medida que podamos manejar.
+> Entre lo que pasa (A) y lo que sentimos (C) siempre hay una creencia (B): ahí es donde se puede trabajar.
 
-## La D: discutir la creencia
+## La D: debatir la creencia
 
-Según Ellis, "cuando llegamos a la D, encontramos la solución al problema". La **D** viene de **debatir** (o disputar): poner en duda la creencia irracional y examinarla, como haría un buen abogado con un argumento flojo. Algunas preguntas que ayudan:
+Según Ellis, "cuando llegamos a la D, encontramos la solución al problema". La **D** viene de **debatir**: poner en duda la creencia irracional y examinarla, como haría un buen abogado con un argumento flojo. Algunas preguntas que ayudan:
 
-- **¿Dónde está la prueba** de que esto es así?
 - **¿Es realmente terrible**, o es algo desagradable que puedo soportar?
 - **¿Por qué "tiene que"** ser así? ¿Dónde está escrito?
-- **¿Me ayuda** pensar de esta manera?
+
+Las preguntas sobre las pruebas y sobre si te ayuda pensar así están en [Cómo cuestionarlos](/temas/pensamientos-automaticos/#cómo-cuestionarlos).
 
 De ese debate sale una creencia más **racional**, y con ella llega un nuevo **efecto** (a veces se lo llama la **E**): una emoción menos intensa y una conducta más útil. No se trata de dejar de sentir, sino de sentir en una medida que podamos manejar: preocupación en lugar de pánico, tristeza en lugar de desesperación, molestia en lugar de furia.
 

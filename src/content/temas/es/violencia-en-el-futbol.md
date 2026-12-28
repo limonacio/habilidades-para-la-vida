@@ -79,4 +79,4 @@ Los especialistas advierten que, si la violencia se piensa como un impulso irrac
 - **No etiquetar a nadie como "violento":** esa etiqueta presenta a las personas como incapaces de cambiar.
 - **Construir normas de convivencia** en los clubes y en los espacios recreativos, empezando por el fútbol infantil, basadas en el respeto y el repudio de la violencia en todas sus formas.
 
-La violencia en el fútbol no es un problema solo de las barras ni solo de la policía: nos incluye a todos los que formamos parte del mundo del fútbol, desde la tribuna hasta la casa.
+La violencia en el fútbol no es un problema solo de las barras ni solo de la policía: nos incluye a quienes formamos parte del mundo del fútbol, desde la tribuna hasta la casa.

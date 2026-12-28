@@ -21,7 +21,7 @@ fuentes:
 <aside class="resumen">
 <p class="resumen-titulo">En pocas palabras</p>
 <ul>
-<li>Desde chicos aprendemos a amar de forma distinta según el género: a ellas, a cuidar y a depender; a ellos, a no mostrar miedo ni tristeza y a controlar.</li>
+<li>Desde la infancia aprendemos a amar de forma distinta según el género: a ellas, a cuidar y a depender; a ellos, a no mostrar miedo ni tristeza y a controlar.</li>
 <li>Los <b>mitos del amor romántico</b> son creencias que parecen verdades ("la media naranja", "el amor todo lo puede") y que pueden hacer daño.</li>
 <li>Los <b>celos no son una prueba de amor</b>: expresan el deseo de poseer a la otra persona y limitan su libertad.</li>
 <li>Controlar el celular, la ropa o las amistades de la pareja es <b>violencia psicológica</b>, aunque se lo llame cuidado.</li>

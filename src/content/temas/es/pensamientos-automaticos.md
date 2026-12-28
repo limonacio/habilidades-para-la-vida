@@ -31,7 +31,7 @@ Ese diálogo es tan poderoso que puede generar emociones muy intensas, y llevarn
 
 A esas frases que aparecen solas se las llama **pensamientos automáticos**. El concepto viene de la terapia cognitiva del psiquiatra estadounidense **Aaron Beck**; el psicólogo **Albert Ellis** trabajó ideas muy cercanas desde su terapia racional emotiva (ver [Pensar correctamente](/temas/pensar-correctamente/#el-abc-de-los-problemas-emocionales)). Se llaman "automáticos" porque se viven como un reflejo: aparecen sin que los pensemos y los tomamos como verdaderos. Por eso, aprender a reconocerlos también ayuda a prevenir la violencia.
 
-**Un ejemplo.** Con los demás solemos hablar de manera razonable. Pero con nosotros mismos podemos ser muy duros, hasta despreciativos. Alguien que perdió el trabajo puede decirse por dentro: "Nunca voy a poder volver a mantener a mi familia", "Nadie me va a contratar con esta crisis", "Soy un fracasado". Por más exagerados que sean, en ese momento uno se los cree por completo.
+**Un ejemplo.** Con los demás solemos hablar de manera razonable. Pero por dentro podemos tratarnos con mucha dureza, hasta con desprecio. Alguien que perdió el trabajo puede decirse por dentro: "Nunca voy a poder volver a mantener a mi familia", "Nadie me va a contratar con esta crisis", "Soy un fracasado". Por más exagerados que sean, en ese momento uno se los cree por completo.
 
 > **Idea clave**
 >

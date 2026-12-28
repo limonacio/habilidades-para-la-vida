@@ -156,4 +156,4 @@ Al terminar, la angustia no desapareció, pero está más separada de lo que pas
 
 </details>
 
-Si alguna vez una emoción te lleva al impulso de hacerte daño, no estás solo ni sola: en la Argentina podés llamar a la **línea 135** del Centro de Asistencia al Suicida (gratuita), o al (011) 5275-1135 y al 0800 345 1435 desde todo el país. En una emergencia, llamá al **911**.
+Si alguna vez una emoción te lleva al impulso de hacerte daño, no estás solo ni sola: en la Argentina podés llamar a la **línea 135** del Centro de Asistencia al Suicida (gratuita, desde CABA y GBA), o al (011) 5275-1135 y al 0800 345 1435 desde todo el país. En una emergencia, llamá al **911**.

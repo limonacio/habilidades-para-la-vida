@@ -128,4 +128,4 @@ Es el cierre del trabajo con los exiliados: una ceremonia interna en la que el e
 - Se le pregunta a qué **elemento de la naturaleza** quiere entregarla (aire, luz, agua, fuego o tierra), como algo potente que se la lleva o la transforma. También se pueden "escribir" las creencias negativas en un papel y echarlo al fuego, siempre en la imaginación.
 - Cuando el exiliado siente alegría, fuerza, libertad y amor, darse permiso para disfrutarlo.
 
-Si alguna vez estos recuerdos te desbordan o aparecen ideas de hacerte daño, en la Argentina podés llamar a la **línea 135** del Centro de Asistencia al Suicida (gratuita), o al (011) 5275-1135 y al 0800 345 1435 desde todo el país. En una emergencia, llamá al **911**.
+Si alguna vez estos recuerdos te desbordan o aparecen ideas de hacerte daño, en la Argentina podés llamar a la **línea 135** del Centro de Asistencia al Suicida (gratuita, desde CABA y GBA), o al (011) 5275-1135 y al 0800 345 1435 desde todo el país. En una emergencia, llamá al **911**.

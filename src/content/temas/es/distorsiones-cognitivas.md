@@ -33,7 +33,7 @@ Las distorsiones cognitivas son **interpretaciones equivocadas o sesgadas de la 
 
 ## Por qué aparecen
 
-Todas las personas hacemos distorsiones alguna vez: el cerebro busca atajos para entender rápido lo que pasa, y a veces esos atajos fallan. El problema es cuando se vuelven **habituales** y siempre van en la misma dirección, hacia lo negativo.
+Todas las personas hacemos distorsiones alguna vez: el cerebro busca atajos para entender rápido lo que pasa, y a veces esos atajos fallan (ver cómo interpreta el cerebro en [Percepción](/temas/percepcion/#ver-es-interpretar)). El problema es cuando se vuelven **habituales** y siempre van en la misma dirección, hacia lo negativo.
 
 Cuando estamos tristes, ansiosos o enojados, las distorsiones son más frecuentes, y a la vez hacen que nos sintamos peor. Se arma un círculo: el malestar nos hace pensar de forma distorsionada, y esos pensamientos aumentan el malestar. Reconocerlas es la manera de cortar ese círculo.
 

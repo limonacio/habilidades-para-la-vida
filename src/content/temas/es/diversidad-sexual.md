@@ -7,6 +7,8 @@ autores: "Leyes 26.618 · 26.743 · 27.636"
 lectura: 9
 fecha: 2026-11-18
 fuentes:
+  - "Decreto de Necesidad y Urgencia 62/2025, que modifica el art. 11 de la Ley 26.743. Boletín Oficial."
+  - "Perfil (2026). La Justicia suspendió el DNU que prohibía los tratamientos de cambio de género en menores."
   - "Ley 26.618 de Matrimonio Igualitario (2010)."
   - "Ley 26.743 de Identidad de Género (2012)."
   - "Ley 26.791 (2012), modificación del art. 80 del Código Penal."
@@ -103,6 +105,7 @@ La historia de los derechos LGBTI+ en la Argentina es la de un cambio enorme, lo
 - **2015:** la provincia de Buenos Aires aprueba la **Ley 14.783 (Ley Diana Sacayán)**, con un cupo laboral de al menos el 1 % en la administración pública provincial para personas travestis, transexuales y transgénero. Fue fruto de una histórica lucha de las organizaciones travestis y trans, y se reglamentó en 2019 (Decreto 1473/2019).
 - **2021:** la **Ley 27.636 "Diana Sacayán - Lohana Berkins"** lleva ese cupo a todo el Estado nacional: al menos el 1 % de los puestos para personas travestis, transexuales y transgénero. Lleva el nombre de dos activistas travestis argentinas, [Diana Sacayán y Lohana Berkins](/temas/personas-detras-de-las-leyes/#diana-sacayán).
 - **2021:** el **Decreto 476/2021** permite que las personas que no se identifican como varón ni como mujer usen la "X" en el DNI y el pasaporte.
+- **2025:** el **DNU 62/2025** modificó la Ley de Identidad de Género para prohibir los tratamientos hormonales y las cirugías a menores de 18 años. En julio de 2026, la Cámara en lo Contencioso Administrativo Federal lo suspendió de forma cautelar hasta que haya una sentencia definitiva, y volvió a regir el texto original de la ley.
 
 ## La situación actual: discriminación y crímenes de odio
 

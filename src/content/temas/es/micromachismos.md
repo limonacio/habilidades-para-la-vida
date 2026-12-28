@@ -45,7 +45,7 @@ Según Bonino, su objetivo principal no es tanto someter a la mujer como **frena
 
 ## Se aprenden, pero no son inocentes
 
-Los micromachismos se incorporan y se automatizan en la crianza y en la socialización: se aprenden mirando a los adultos, en la escuela, en los medios. Por eso muchos no implican intención ni mala voluntad: son formas aprendidas de ver el mundo y de vivir las relaciones. Por eso, muchas veces también las mujeres los ven como normales y les cuesta reconocerlos.
+Los micromachismos se incorporan y se automatizan en la crianza y en la socialización: se aprenden mirando a los adultos, en la escuela, en los medios. Por eso muchos no implican intención ni mala voluntad: son formas aprendidas de ver el mundo y de vivir las relaciones. Así, muchas veces también las mujeres los ven como normales y les cuesta reconocerlos.
 
 Que sean aprendidos **no los vuelve inofensivos ni quita la responsabilidad** de quien los ejerce. Justamente porque se aprendieron, se pueden desaprender.
 
@@ -115,6 +115,6 @@ Ponerlos en evidencia sirve a todas las personas:
 - **A las mujeres**, para reconocerlos, entender sus efectos y poder resistirlos.
 - **A los varones**, para darse cuenta de lo que hacen sin pensar, hacerse responsables y cambiarlo.
 
-Reducir los micromachismos lleva a relaciones más igualitarias y más sanas para todos.
+Reducir los micromachismos lleva a relaciones más igualitarias y más sanas para todas las personas.
 
 Los micromachismos ya son una forma de violencia, aunque sutil. Si en tu relación se vuelven cada vez más frecuentes, se suman al control o a las amenazas, te dan miedo o sentís que ya no podés decidir por vos misma, en la Argentina podés consultar a la **Línea 144**: es gratuita, funciona las 24 horas y no hace falta hacer una denuncia para consultar.

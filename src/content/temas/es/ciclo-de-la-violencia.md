@@ -17,7 +17,7 @@ fuentes:
 <ul>
 <li>En muchas parejas violentas, la violencia no es constante: sigue un <b>ciclo</b> de tensión, estallido y arrepentimiento que se repite.</li>
 <li>Con el tiempo, el ciclo suele <b>acelerarse</b>: los estallidos se vuelven más frecuentes y graves, y las reconciliaciones, más cortas.</li>
-<li>Salir de una relación violenta es difícil por el <b>miedo</b>, el aislamiento, la dependencia económica, los hijos y la esperanza de que cambie.</li>
+<li>Salir de una relación violenta es difícil por el <b>miedo</b>, el aislamiento, la dependencia económica, hijas e hijos y la esperanza de que cambie.</li>
 <li>Para acompañar a alguien, lo más importante es <b>creerle, no juzgarla</b> y respetar sus tiempos.</li>
 <li>Línea <b>144</b> (gratuita, las 24 horas) y <b>911</b> en una emergencia.</li>
 </ul>
@@ -70,10 +70,10 @@ El ciclo es una herramienta útil para reconocer un patrón, pero **no describe 
 
 Desde afuera, muchas veces se pregunta "¿por qué no se va?". Esa pregunta pone el peso en la víctima. Algunas de las razones que hacen difícil salir son:
 
-- **Miedo:** a las amenazas, a que la violencia empeore, a lo que pueda pasarles a los hijos. El momento de la separación suele ser de **mayor riesgo**.
+- **Miedo:** a las amenazas, a que la violencia empeore, a lo que pueda pasarles a sus hijas e hijos. El momento de la separación suele ser de **mayor riesgo**.
 - **Aislamiento:** de a poco, quien ejerce violencia la fue alejando de su familia y sus amigas, y ya no tiene a quién recurrir.
 - **Dependencia económica:** no tener ingresos propios ni un lugar adonde ir.
-- **Los hijos:** el deseo de que tengan a su padre, o el miedo a perderlos.
+- **Hijas e hijos:** el deseo de que tengan a su padre, o el miedo a perderlos.
 - **La esperanza:** las fases de luna de miel la hacen creer que él va a cambiar.
 - **La culpa y la vergüenza:** después de tanto escuchar "es culpa tuya", muchas mujeres terminan creyéndolo.
 - **Los mitos del amor romántico:** "el amor todo lo puede", "los celos son una prueba de amor" (ver [Mitos del amor romántico y celos](/temas/mitos-del-amor-romantico/#los-mitos-más-comunes)).

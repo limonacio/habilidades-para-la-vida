@@ -8,6 +8,7 @@ lectura: 10
 fecha: 2026-11-18
 fuentes:
   - "Connell, R. W. (1995). *Masculinities*. Polity Press."
+  - "Ley 11.357 (1926), de derechos civiles de la mujer."
   - "Ley 17.711 (1968), reforma del Código Civil."
   - "Rivera, G. *Cinco ensayos para repensar el ser hombre en el patriarcado*."
   - "Real, T. (1997). *I Don't Want to Talk About It: Overcoming the Secret Legacy of Male Depression*. Scribner. (En español: *No quiero hablar de ello*.)"
@@ -39,7 +40,7 @@ fuentes:
 
 El **patriarcado** es un sistema social, político, cultural y económico que pone en el centro un modelo de varón: fuerte, proveedor, heterosexual, que no muestra debilidad. A ese modelo la socióloga australiana Raewyn Connell lo llamó **masculinidad hegemónica**. El sistema ubica a los varones en posiciones de privilegio respecto de las mujeres y de otras identidades de género, y esa desigualdad está en la base de las distintas formas de violencia contra mujeres y personas LGBTI+.
 
-No es algo que esté solo en la cabeza de algunas personas. Está en las instituciones y en las reglas. Con la formación de los Estados modernos, el poder que antes tenía el padre de familia pasó al Estado y a instituciones públicas y privadas, que produjeron normas, leyes, valores y prácticas que reproducen esa lógica. Por ejemplo, hasta 1968 (Ley 17.711) el Código Civil argentino limitaba la capacidad de la mujer casada, que durante décadas necesitó permiso del marido para trabajar o administrar sus bienes.
+No es algo que esté solo en la cabeza de algunas personas. Está en las instituciones y en las reglas. Con la formación de los Estados modernos, el poder que antes tenía el padre de familia pasó al Estado y a instituciones públicas y privadas, que produjeron normas, leyes, valores y prácticas que reproducen esa lógica. Por ejemplo, hasta 1926 (Ley 11.357) la mujer casada necesitaba autorización del marido para trabajar, y recién en 1968 (Ley 17.711) el Código Civil le reconoció plena capacidad civil.
 
 Ponerle nombre al sistema fue un paso clave: permitió ver que las violencias no son hechos aislados ni "problemas de pareja", sino que tienen una raíz común y **estructural**.
 
@@ -106,11 +107,11 @@ La historiadora **Stephanie Coontz** llama a esto la **"mística masculina"**: v
 **Las consecuencias.** Ese mandato tiene un precio alto, para los propios varones y para quienes los rodean:
 
 - **Conductas destructivas,** desde las aceptadas socialmente (la adicción al trabajo) hasta las que dañan o son delito (el consumo problemático de alcohol y drogas, la violencia).
-- **Más violencia.** Según los datos de los Estados Unidos que cita Holloway, los varones cometen el 90,5 % de los homicidios y también son el 76,8 % de las víctimas.
+- **Más violencia.** Según los datos de los Estados Unidos que cita Holloway, los varones cometen el 90,5 % de los homicidios y también son el 76,8 % de las víctimas. Un ejemplo cercano es el "aguante" en el fútbol (ver [Violencia en el fútbol](/temas/violencia-en-el-futbol/#el-aguante)).
 - **Más suicidios.** En la Argentina, en 2024, **4 de cada 5 personas que murieron por suicidio fueron varones**, según las estadísticas del Ministerio de Salud. Las mujeres, en cambio, tienen más intentos.
 - **Una depresión que no se ve.** Terry Real explica que muchas mujeres tienden a volcar el dolor hacia adentro y a culparse, mientras que muchos varones lo vuelcan hacia afuera, contra sí mismos o contra otros, como "víctimas coléricas". Esa forma de expresar el dolor muchas veces esconde una depresión que no se diagnostica: en un varón, el enojo constante, el consumo de alcohol o trabajar sin parar pueden ser formas de esa depresión. Aunque no lleguen a matar, estos mandatos producen lo que Holloway llama una **"muerte espiritual"**: trauma, desconexión y depresión.
 
-Pedir ayuda no es una debilidad. Si estos temas te tocan de cerca, o pensás en quitarte la vida, en la Argentina podés llamar a la **línea 135** del Centro de Asistencia al Suicida (gratuita), o al (011) 5275-1135 y al 0800 345 1435 desde todo el país. En una emergencia, llamá al **911**.
+Pedir ayuda no es una debilidad. Si estos temas te tocan de cerca, o pensás en quitarte la vida, en la Argentina podés llamar a la **línea 135** del Centro de Asistencia al Suicida (gratuita, desde CABA y GBA), o al (011) 5275-1135 y al 0800 345 1435 desde todo el país. En una emergencia, llamá al **911**.
 
 ## Que el patriarcado también duela no borra los privilegios
 
