@@ -1,0 +1,457 @@
+---
+// Diario de pensamientos (versión 1): todo se guarda en el navegador (localStorage), nada viaja a un servidor.
+// Opcional: proteger con un PIN. Con PIN, los datos se guardan cifrados (AES-GCM, clave derivada del PIN con PBKDF2).
+// Por ahora solo en español; los textos se traducen cuando se apruebe el español.
+import Base from '../../layouts/Base.astro';
+import { DEFAULT_LANG, prefijo, type Lang } from '../../i18n/ui';
+
+export function getStaticPaths() {
+  return [{ params: { lang: undefined }, props: { lang: DEFAULT_LANG } }];
+}
+const { lang } = Astro.props as { lang: Lang };
+const base = prefijo(lang);
+
+// Las 14 distorsiones, en el mismo orden y con los mismos nombres que el tema
+const DISTORSIONES = [
+  'Conclusión arbitraria', 'Generalización excesiva', 'Abstracción selectiva', 'Filtraje',
+  'Maximización y minimización', 'Pensamiento dicotómico', 'Personalización', 'Falacia de recompensa divina',
+  'Interpretación del pensamiento', 'Falacia de control', 'Falacia de justicia', 'Los "debería"',
+  'Tener razón', 'Falacia de cambio',
+];
+// Emociones sugeridas (las del ejercicio de El cerebro y las emociones y las del diario del tema)
+const EMOCIONES = ['Ansiedad', 'Miedo', 'Enojo', 'Tristeza', 'Culpa', 'Vergüenza', 'Celos', 'Frustración', 'Angustia', 'Soledad', 'Desesperanza', 'Nervios', 'Irritación', 'Dolor'];
+---
+<Base lang={lang} title="Diario de pensamientos" description="Registrá situaciones, emociones y pensamientos automáticos, y revisá cuánto creés en cada uno. Se guarda solo en tu navegador.">
+  <div class="wrap e diario">
+    <header class="d-head">
+      <a class="tag" href={`${base}/#ejercicios`}>← Ejercicios</a>
+      <h1>Diario de pensamientos</h1>
+      <p>Cuando aparezca una emoción que te hace mal, anotá qué pasó, qué sentiste y qué te dijiste. Al final del día, volvé a mirar cuánto creés en ese pensamiento. Cómo se usa: <a href={`${base}/temas/pensamientos-automaticos/#el-diario-de-pensamientos`}>Pensamientos automáticos</a>.</p>
+    </header>
+
+    <aside class="privacidad">
+      <b>Tu diario es privado</b>
+      <p>Lo que escribas se guarda <b>solo en este navegador, en este dispositivo</b>. No se manda a ningún lado y nadie más lo recibe. Pero si otra persona usa este dispositivo, podría verlo: podés <a href="#pin">protegerlo con un PIN</a>. Si borrás los datos del navegador, el diario se borra.</p>
+      <p>Si en tu casa hay violencia, tené en cuenta quién puede ver tu teléfono. El botón <b>Salir rápido</b> abre otra página al instante. <b>Línea 144</b> (gratuita, las 24 horas) · <b>911</b> en una emergencia.</p>
+    </aside>
+
+    <!-- Pantalla de bloqueo: aparece si el diario tiene PIN -->
+    <section id="bloqueo" class="tarjeta" hidden>
+      <h2>Diario protegido</h2>
+      <form id="f-desbloquear" class="fila">
+        <label for="pin-entrar">PIN</label>
+        <input id="pin-entrar" type="password" inputmode="numeric" autocomplete="off" minlength="4" maxlength="8" pattern="[0-9]{4,8}" required />
+        <button class="btn" type="submit">Abrir</button>
+      </form>
+      <p class="msg" id="msg-bloqueo" role="status" aria-live="polite"></p>
+    </section>
+
+    <div id="contenido-diario">
+      <section class="tarjeta" aria-labelledby="t-nuevo">
+        <h2 id="t-nuevo">Nuevo registro</h2>
+        <form id="f-registro">
+          <input type="hidden" id="r-id" />
+          <div class="campo">
+            <label for="r-fecha">Cuándo</label>
+            <input id="r-fecha" type="datetime-local" required />
+          </div>
+          <div class="campo">
+            <label for="r-situacion">Situación <span class="ayuda">¿Qué pasó? Dónde estabas, con quién, qué estabas haciendo.</span></label>
+            <textarea id="r-situacion" rows="2" maxlength="600" required></textarea>
+          </div>
+          <div class="dos">
+            <div class="campo">
+              <label for="r-emocion">Emoción</label>
+              <input id="r-emocion" list="emociones" maxlength="60" required />
+              <datalist id="emociones">{EMOCIONES.map((e) => <option value={e} />)}</datalist>
+            </div>
+            <div class="campo">
+              <label for="r-intensidad">Intensidad: <output id="o-intensidad">50</output> de 100</label>
+              <input id="r-intensidad" type="range" min="0" max="100" step="5" value="50" />
+            </div>
+          </div>
+          <div class="campo">
+            <label for="r-pensamiento">Pensamiento <span class="ayuda">¿Qué te dijiste en ese momento? Escribilo completo, no en "telegrama".</span></label>
+            <textarea id="r-pensamiento" rows="2" maxlength="600" required></textarea>
+          </div>
+          <div class="campo">
+            <label for="r-antes">¿Cuánto lo creés ahora? <output id="o-antes">80</output> %</label>
+            <input id="r-antes" type="range" min="0" max="100" step="5" value="80" />
+          </div>
+
+          <details class="extra">
+            <summary>Opcional: ponerle nombre a la distorsión</summary>
+            <fieldset class="chips">
+              <legend class="ayuda">Podés marcar más de una. <a href={`${base}/temas/distorsiones-cognitivas/#los-tipos-más-comunes`}>Ver las distorsiones</a></legend>
+              {DISTORSIONES.map((d, i) => (
+                <label class="chip"><input type="checkbox" name="dist" value={d} /><span>{i + 1}. {d}</span></label>
+              ))}
+            </fieldset>
+          </details>
+
+          <details class="extra" id="d-revision">
+            <summary>Al final del día: revisar el pensamiento</summary>
+            <ul class="preguntas">
+              <li>¿Qué pruebas tengo de que es verdad? ¿Y de que no lo es?</li>
+              <li>¿Hay otra explicación posible?</li>
+              <li>¿Qué es lo peor que puede pasar, y qué es lo más probable?</li>
+              <li>¿Qué le diría a una amiga o a un amigo que pensara esto?</li>
+            </ul>
+            <div class="campo">
+              <label for="r-alternativo">Un pensamiento más ajustado a los hechos</label>
+              <textarea id="r-alternativo" rows="2" maxlength="600"></textarea>
+            </div>
+            <div class="campo">
+              <label for="r-despues">¿Cuánto creés ahora el pensamiento original? <output id="o-despues">—</output></label>
+              <input id="r-despues" type="range" min="0" max="100" step="5" value="50" />
+              <label class="check"><input type="checkbox" id="r-sin-despues" checked /> Todavía no lo revisé</label>
+            </div>
+          </details>
+
+          <div class="acciones">
+            <button class="btn" type="submit" id="b-guardar">Guardar</button>
+            <button class="btn sec" type="button" id="b-cancelar" hidden>Cancelar</button>
+          </div>
+          <p class="msg" id="msg-registro" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section aria-labelledby="t-lista">
+        <div class="lista-head">
+          <h2 id="t-lista">Tus registros <span id="cuenta" class="cuenta"></span></h2>
+          <button class="btn sec" type="button" id="b-exportar">Descargar (CSV)</button>
+        </div>
+        <p id="vacio" class="vacio">Todavía no hay registros. El primero aparece acá cuando lo guardes.</p>
+        <ol id="lista" class="lista"></ol>
+      </section>
+
+      <section class="tarjeta" id="pin" aria-labelledby="t-pin">
+        <h2 id="t-pin">Protección con PIN</h2>
+        <p id="pin-estado" class="ayuda"></p>
+        <form id="f-pin" class="fila">
+          <label for="pin-nuevo">PIN nuevo (4 a 8 números)</label>
+          <input id="pin-nuevo" type="password" inputmode="numeric" autocomplete="new-password" minlength="4" maxlength="8" pattern="[0-9]{4,8}" required />
+          <button class="btn" type="submit" id="b-pin">Proteger</button>
+        </form>
+        <div class="acciones">
+          <button class="btn sec" type="button" id="b-bloquear" hidden>Bloquear ahora</button>
+          <button class="btn sec" type="button" id="b-quitar-pin" hidden>Quitar PIN</button>
+        </div>
+        <p class="aviso">Si olvidás el PIN, <b>no hay forma de recuperar el diario</b>: los datos quedan cifrados y no los guardamos en ningún otro lado.</p>
+        <p class="msg" id="msg-pin" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="borrar">
+        <button class="btn peligro" type="button" id="b-borrar-todo">Borrar todo el diario</button>
+        <span id="confirmar-borrar" hidden>¿Seguro? No se puede deshacer.
+          <button class="btn peligro" type="button" id="b-borrar-si">Sí, borrar</button>
+          <button class="btn sec" type="button" id="b-borrar-no">No</button>
+        </span>
+      </section>
+    </div>
+  </div>
+
+  <a class="salir" href="https://www.google.com/search?q=clima" id="salir">Salir rápido</a>
+</Base>
+
+<script>
+  type Entrada = {
+    id: string; fecha: string; situacion: string; emocion: string; intensidad: number;
+    pensamiento: string; antes: number; despues: number | null; distorsiones: string[]; alternativo: string;
+  };
+  type Guardado = { v: 1; cifrado: false; entradas: Entrada[] } | { v: 1; cifrado: true; sal: string; iv: string; datos: string };
+
+  const CLAVE = 'diario-pensamientos';
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+
+  let entradas: Entrada[] = [];
+  let clave: CryptoKey | null = null; // existe solo si el diario tiene PIN y está abierto
+  let sal: Uint8Array | null = null;
+
+  // ── Salir rápido: reemplaza esta página en el historial, así "atrás" no vuelve al diario ──
+  $('salir').addEventListener('click', (e) => { e.preventDefault(); location.replace((e.currentTarget as HTMLAnchorElement).href); });
+
+  // ── Cifrado ──
+  const b64 = (b: ArrayBuffer | Uint8Array) => btoa(String.fromCharCode(...new Uint8Array(b instanceof Uint8Array ? b : new Uint8Array(b))));
+  const desde64 = (s: string) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+  async function derivar(pin: string, s: Uint8Array) {
+    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pin), 'PBKDF2', false, ['deriveKey']);
+    return crypto.subtle.deriveKey({ name: 'PBKDF2', salt: s, iterations: 250000, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+  }
+
+  function leerCrudo(): Guardado | null {
+    try { return JSON.parse(localStorage.getItem(CLAVE) ?? 'null'); } catch { return null; }
+  }
+  async function guardar() {
+    try {
+      if (clave && sal) {
+        const iv = crypto.getRandomValues(new Uint8Array(12));
+        const datos = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, clave, new TextEncoder().encode(JSON.stringify(entradas)));
+        localStorage.setItem(CLAVE, JSON.stringify({ v: 1, cifrado: true, sal: b64(sal), iv: b64(iv), datos: b64(datos) }));
+      } else {
+        localStorage.setItem(CLAVE, JSON.stringify({ v: 1, cifrado: false, entradas }));
+      }
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
+  // ── Bloqueo ──
+  function mostrarBloqueo(si: boolean) {
+    $('bloqueo').hidden = !si;
+    $('contenido-diario').hidden = si;
+  }
+  $<HTMLFormElement>('f-desbloquear').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const g = leerCrudo();
+    if (!g || !g.cifrado) return mostrarBloqueo(false);
+    const pin = $<HTMLInputElement>('pin-entrar').value;
+    try {
+      const s = desde64(g.sal);
+      const k = await derivar(pin, s);
+      const plano = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: desde64(g.iv) }, k, desde64(g.datos));
+      entradas = JSON.parse(new TextDecoder().decode(plano));
+      clave = k; sal = s;
+      $<HTMLInputElement>('pin-entrar').value = '';
+      $('msg-bloqueo').textContent = '';
+      mostrarBloqueo(false);
+      pintar();
+    } catch {
+      $('msg-bloqueo').textContent = 'PIN incorrecto.';
+    }
+  });
+
+  // ── PIN: poner, cambiar, quitar, bloquear ──
+  function pintarPin() {
+    const conPin = !!clave;
+    $('pin-estado').textContent = conPin ? 'Tu diario está protegido con PIN y se guarda cifrado.' : 'Tu diario no tiene PIN.';
+    $('b-pin').textContent = conPin ? 'Cambiar PIN' : 'Proteger';
+    $('b-bloquear').hidden = !conPin;
+    $('b-quitar-pin').hidden = !conPin;
+  }
+  $<HTMLFormElement>('f-pin').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const pin = $<HTMLInputElement>('pin-nuevo').value;
+    sal = crypto.getRandomValues(new Uint8Array(16));
+    clave = await derivar(pin, sal);
+    const ok = await guardar();
+    $<HTMLInputElement>('pin-nuevo').value = '';
+    $('msg-pin').textContent = ok ? 'Listo: el diario quedó protegido. Anotá el PIN en un lugar seguro.' : 'No se pudo guardar.';
+    pintarPin();
+  });
+  $('b-quitar-pin').addEventListener('click', async () => {
+    clave = null; sal = null;
+    await guardar();
+    $('msg-pin').textContent = 'Se quitó el PIN. El diario se guarda sin cifrar.';
+    pintarPin();
+  });
+  $('b-bloquear').addEventListener('click', () => {
+    clave = null; sal = null; entradas = [];
+    $('lista').innerHTML = '';
+    mostrarBloqueo(true);
+  });
+
+  // ── Formulario ──
+  const f = $<HTMLFormElement>('f-registro');
+  const ahora = () => { const d = new Date(); d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); return d.toISOString().slice(0, 16); };
+  const enlazar = (inp: string, out: string, sufijo = '') => {
+    const i = $<HTMLInputElement>(inp), o = $<HTMLOutputElement>(out);
+    const pintarO = () => { o.textContent = i.value + sufijo; };
+    i.addEventListener('input', pintarO); pintarO();
+  };
+  enlazar('r-intensidad', 'o-intensidad');
+  enlazar('r-antes', 'o-antes');
+  const despues = $<HTMLInputElement>('r-despues'), sinDespues = $<HTMLInputElement>('r-sin-despues');
+  const pintarDespues = () => { $('o-despues').textContent = sinDespues.checked ? '—' : `${despues.value} %`; despues.classList.toggle('apagado', sinDespues.checked); };
+  despues.addEventListener('input', () => { sinDespues.checked = false; pintarDespues(); });
+  sinDespues.addEventListener('change', pintarDespues);
+
+  function limpiar() {
+    f.reset();
+    $<HTMLInputElement>('r-id').value = '';
+    $<HTMLInputElement>('r-fecha').value = ahora();
+    ['r-intensidad', 'r-antes'].forEach((id) => $(id).dispatchEvent(new Event('input')));
+    sinDespues.checked = true; pintarDespues();
+    $<HTMLDetailsElement>('d-revision').open = false;
+    $('b-guardar').textContent = 'Guardar';
+    $('b-cancelar').hidden = true;
+    $('t-nuevo').textContent = 'Nuevo registro';
+  }
+
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const id = $<HTMLInputElement>('r-id').value || (crypto.randomUUID?.() ?? String(Date.now()));
+    const e2: Entrada = {
+      id,
+      fecha: $<HTMLInputElement>('r-fecha').value,
+      situacion: $<HTMLTextAreaElement>('r-situacion').value.trim(),
+      emocion: $<HTMLInputElement>('r-emocion').value.trim(),
+      intensidad: Number($<HTMLInputElement>('r-intensidad').value),
+      pensamiento: $<HTMLTextAreaElement>('r-pensamiento').value.trim(),
+      antes: Number($<HTMLInputElement>('r-antes').value),
+      despues: sinDespues.checked ? null : Number(despues.value),
+      distorsiones: [...f.querySelectorAll<HTMLInputElement>('input[name=dist]:checked')].map((x) => x.value),
+      alternativo: $<HTMLTextAreaElement>('r-alternativo').value.trim(),
+    };
+    const i = entradas.findIndex((x) => x.id === id);
+    if (i >= 0) entradas[i] = e2; else entradas.push(e2);
+    const ok = await guardar();
+    $('msg-registro').textContent = ok ? (i >= 0 ? 'Registro actualizado.' : 'Registro guardado.') : 'No se pudo guardar: el navegador no permite guardar datos (¿modo incógnito?).';
+    limpiar();
+    pintar();
+  });
+  $('b-cancelar').addEventListener('click', () => { limpiar(); $('msg-registro').textContent = ''; });
+
+  function editar(id: string) {
+    const x = entradas.find((y) => y.id === id);
+    if (!x) return;
+    $<HTMLInputElement>('r-id').value = x.id;
+    $<HTMLInputElement>('r-fecha').value = x.fecha;
+    $<HTMLTextAreaElement>('r-situacion').value = x.situacion;
+    $<HTMLInputElement>('r-emocion').value = x.emocion;
+    $<HTMLInputElement>('r-intensidad').value = String(x.intensidad);
+    $<HTMLTextAreaElement>('r-pensamiento').value = x.pensamiento;
+    $<HTMLInputElement>('r-antes').value = String(x.antes);
+    ['r-intensidad', 'r-antes'].forEach((k) => $(k).dispatchEvent(new Event('input')));
+    f.querySelectorAll<HTMLInputElement>('input[name=dist]').forEach((c) => { c.checked = x.distorsiones.includes(c.value); });
+    $<HTMLTextAreaElement>('r-alternativo').value = x.alternativo;
+    sinDespues.checked = x.despues === null;
+    despues.value = String(x.despues ?? 50);
+    pintarDespues();
+    $<HTMLDetailsElement>('d-revision').open = true;
+    $('b-guardar').textContent = 'Guardar cambios';
+    $('b-cancelar').hidden = false;
+    $('t-nuevo').textContent = 'Revisar registro';
+    $('t-nuevo').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  // ── Lista ──
+  const fmt = new Intl.DateTimeFormat('es-AR', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+  const fechaLinda = (s: string) => { const d = new Date(s); return isNaN(+d) ? s : fmt.format(d); };
+  function el<K extends keyof HTMLElementTagNameMap>(tag: K, clase = '', texto = '') {
+    const n = document.createElement(tag); if (clase) n.className = clase; if (texto) n.textContent = texto; return n;
+  }
+  function pintar() {
+    const ol = $('lista');
+    ol.innerHTML = '';
+    const orden = [...entradas].sort((a, b) => b.fecha.localeCompare(a.fecha));
+    $('vacio').hidden = orden.length > 0;
+    $('cuenta').textContent = orden.length ? `(${orden.length})` : '';
+    $('b-exportar').hidden = orden.length === 0;
+    for (const x of orden) {
+      // Todo con textContent: lo que escribe la persona nunca se interpreta como HTML
+      const li = el('li', 'registro');
+      const cab = el('div', 'reg-cab');
+      cab.append(el('span', 'reg-fecha', fechaLinda(x.fecha)), el('span', 'reg-emo', `${x.emocion} · ${x.intensidad}/100`));
+      li.append(cab);
+      const sit = el('p', 'reg-sit'); sit.append(el('b', '', 'Situación: '), document.createTextNode(x.situacion)); li.append(sit);
+      li.append(el('p', 'reg-pen', `"${x.pensamiento}"`));
+      if (x.distorsiones.length) li.append(el('p', 'reg-dist', x.distorsiones.join(' · ')));
+      if (x.alternativo) { const alt = el('p', 'reg-alt'); alt.append(el('b', '', 'Más ajustado: '), document.createTextNode(x.alternativo)); li.append(alt); }
+      const creo = el('div', 'reg-creo');
+      creo.append(el('span', '', `Lo creía: ${x.antes} %`), el('span', '', x.despues === null ? 'Después: sin revisar' : `Después: ${x.despues} %`));
+      li.append(creo);
+      const acc = el('div', 'reg-acc');
+      const bEd = el('button', 'btn sec chico', x.despues === null ? 'Revisar' : 'Editar'); bEd.type = 'button';
+      bEd.addEventListener('click', () => editar(x.id));
+      const bBo = el('button', 'btn peligro chico', 'Borrar'); bBo.type = 'button';
+      bBo.addEventListener('click', async () => {
+        if (bBo.dataset.ok !== '1') { bBo.dataset.ok = '1'; bBo.textContent = '¿Seguro? Tocá de nuevo'; return; }
+        entradas = entradas.filter((y) => y.id !== x.id); await guardar(); pintar();
+      });
+      acc.append(bEd, bBo);
+      li.append(acc);
+      ol.append(li);
+    }
+  }
+
+  // ── Exportar CSV (para imprimir o llevar a una consulta) ──
+  $('b-exportar').addEventListener('click', () => {
+    const c = (s: string | number | null) => `"${String(s ?? '').replace(/"/g, '""')}"`;
+    const filas = [['Fecha', 'Situación', 'Emoción', 'Intensidad', 'Pensamiento', '% antes', '% después', 'Distorsiones', 'Pensamiento más ajustado']];
+    [...entradas].sort((a, b) => a.fecha.localeCompare(b.fecha)).forEach((x) =>
+      filas.push([x.fecha.replace('T', ' '), x.situacion, x.emocion, String(x.intensidad), x.pensamiento, String(x.antes), x.despues === null ? '' : String(x.despues), x.distorsiones.join('; '), x.alternativo]));
+    const csv = '\ufeff' + filas.map((r) => r.map(c).join(';')).join('\r\n'); // BOM y ";" para que Excel en español lo abra bien
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+    a.download = `diario-de-pensamientos-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  });
+
+  // ── Borrar todo ──
+  $('b-borrar-todo').addEventListener('click', () => { $('confirmar-borrar').hidden = false; });
+  $('b-borrar-no').addEventListener('click', () => { $('confirmar-borrar').hidden = true; });
+  $('b-borrar-si').addEventListener('click', () => {
+    try { localStorage.removeItem(CLAVE); } catch {}
+    entradas = []; clave = null; sal = null;
+    $('confirmar-borrar').hidden = true;
+    limpiar(); pintar(); pintarPin();
+  });
+
+  // ── Arranque ──
+  limpiar();
+  const g = leerCrudo();
+  if (g?.cifrado) { mostrarBloqueo(true); }
+  else { entradas = g?.entradas ?? []; pintar(); }
+  pintarPin();
+</script>
+
+<style>
+  .diario { max-width: 820px; padding-top: 32px; padding-bottom: 96px; }
+  .d-head h1 { font-size: clamp(2.4rem, 6vw, 4rem); line-height: 1; letter-spacing: -0.03em; margin: 8px 0 12px; }
+  .d-head p { color: var(--muted); font-size: 1.1rem; line-height: 1.55; }
+  .d-head a, .privacidad a, .ayuda a { color: var(--c); }
+  .tag { display: inline-block; background: var(--cbg); color: var(--c); font-weight: 700; font-size: .9rem; border-radius: 999px; padding: 6px 14px; text-decoration: none; }
+  .privacidad { background: var(--cbg); border-radius: 18px; padding: 16px 20px; margin: 24px 0 32px; line-height: 1.55; }
+  .privacidad p { margin: 6px 0 0; }
+  .tarjeta { background: var(--surface); border: 2px solid var(--text); border-radius: 20px; padding: 20px 24px; margin: 0 0 32px; box-shadow: 6px 6px 0 color-mix(in srgb, var(--c) 28%, transparent); }
+  :global([data-theme="dark"]) .tarjeta { border: 1px solid var(--line); box-shadow: none; }
+  .tarjeta h2, section h2 { font-size: 1.6rem; margin: 0 0 14px; }
+  .campo { display: grid; gap: 6px; margin-bottom: 16px; }
+  .campo label { font-weight: 700; }
+  .ayuda { display: block; font-weight: 400; color: var(--muted); font-size: .9rem; }
+  input, textarea { font: inherit; color: var(--text); background: var(--bg); border: 1.5px solid var(--line); border-radius: 12px; padding: 10px 12px; width: 100%; box-sizing: border-box; }
+  input:focus, textarea:focus { outline: 2px solid var(--c); outline-offset: 1px; }
+  input[type=range] { padding: 0; accent-color: var(--c); background: none; border: 0; }
+  input[type=range].apagado { opacity: .45; }
+  input[type=checkbox] { width: auto; accent-color: var(--c); }
+  .dos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .extra { border: 1px solid var(--line); border-radius: 14px; padding: 10px 14px; margin-bottom: 16px; }
+  .extra summary { cursor: pointer; font-weight: 700; color: var(--c); }
+  .extra[open] summary { margin-bottom: 12px; }
+  .chips { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .chips legend { margin-bottom: 8px; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; border: 1.5px solid var(--line); border-radius: 999px; padding: 6px 12px; font-size: .9rem; cursor: pointer; }
+  .chip:has(input:checked) { background: var(--cbg); border-color: var(--c); font-weight: 700; }
+  .preguntas { margin: 0 0 14px; padding-left: 20px; color: var(--muted); }
+  .check { display: flex; gap: 8px; align-items: center; font-weight: 400 !important; font-size: .95rem; }
+  .acciones { display: flex; flex-wrap: wrap; gap: 10px; }
+  .fila { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .fila input { width: 10em; }
+  .btn { font: inherit; font-weight: 700; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 2px solid var(--c); background: var(--c); color: var(--sobre-color); cursor: pointer; }
+  .btn.sec { background: transparent; color: var(--c); }
+  .btn.peligro { background: transparent; border-color: var(--terracota); color: var(--terracota); }
+  .btn.chico { min-height: 36px; padding: 0 14px; font-size: .9rem; }
+  .msg { min-height: 1.4em; margin: 10px 0 0; font-weight: 700; color: var(--c); }
+  .aviso { font-size: .9rem; color: var(--muted); }
+  .lista-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
+  .lista-head h2 { margin: 0; }
+  .cuenta { color: var(--muted); font-size: 1.1rem; }
+  .vacio { color: var(--muted); }
+  .lista { list-style: none; padding: 0; margin: 0 0 40px; display: grid; gap: 14px; }
+  .registro { background: var(--surface); border: 1px solid var(--line); border-left: 6px solid var(--c); border-radius: 14px; padding: 14px 18px; }
+  .reg-cab { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: .9rem; color: var(--muted); }
+  .reg-emo { font-weight: 700; color: var(--c); }
+  .registro p { margin: 8px 0 0; overflow-wrap: anywhere; }
+  .reg-pen { font-style: italic; font-size: 1.05rem; color: var(--titulo); }
+  .reg-dist { font-size: .88rem; color: var(--muted); }
+  .reg-creo { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 10px; font-size: .92rem; font-weight: 700; }
+  .reg-acc { display: flex; gap: 8px; margin-top: 12px; }
+  .borrar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 8px; }
+  #confirmar-borrar { display: inline-flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  #confirmar-borrar[hidden] { display: none; }
+  .salir { position: fixed; right: 16px; bottom: max(16px, env(safe-area-inset-bottom)); z-index: 30; background: var(--titulo); color: var(--bg); font-weight: 700; text-decoration: none; padding: 12px 18px; border-radius: 999px; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+  @media (max-width: 600px) { .dos { grid-template-columns: 1fr; } .tarjeta { padding: 16px; } }
+</style>

@@ -103,4 +103,6 @@ Cómo usarlo:
 - Usarlo durante algunas semanas, cada vez que aparezcan emociones que generan malestar.
 - Con el tiempo, los pensamientos que parecían muy creíbles resultan menos verdaderos. Así se nota cómo deforman la realidad y disparan emociones.
 
+Podés llevarlo acá mismo, en el [Diario de pensamientos](/diario-de-pensamientos/): se guarda solo en tu navegador y podés protegerlo con un PIN.
+
 El diario se complementa con el registro de [Distorsiones cognitivas](/temas/distorsiones-cognitivas/#cómo-trabajarlas), que ayuda a ponerle nombre al tipo de error que tiene cada pensamiento.

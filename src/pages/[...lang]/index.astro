@@ -77,7 +77,8 @@ const rad = (g: number) => (g * Math.PI) / 180;
               style={`--dx:${Math.sin(rad(rueda[k].centro)).toFixed(3)};--dy:${(-Math.cos(rad(rueda[k].centro))).toFixed(3)}`} />
           ))}
           <g class="torta">
-          <g id="giro">
+          <!-- Arranca girada 30°: la flechita cae sobre una línea divisoria, sin ningún eje elegido -->
+          <g id="giro" style="transform: rotate(30deg)">
             {ejes.map((k) => (
               <path class="porcion" data-eje={k} d={rueda[k].d} fill={rueda[k].color} tabindex="0" role="button" aria-label={t.ejes[k]}
                 style={`--dx:${Math.sin(rad(rueda[k].centro)).toFixed(3)};--dy:${(-Math.cos(rad(rueda[k].centro))).toFixed(3)}`} />
@@ -140,10 +141,22 @@ const rad = (g: number) => (g * Math.PI) / 180;
             <em>{t.ejercicios.chikung.boton} →</em>
           </span>
         </a>
+        {'diario' in t.ejercicios && (
+          <a class="ej-destacado e" href={`${base}${(t.ejercicios as any).diario.url}`}>
+            <span class="ej-ico grande" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="64" height="64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM9 3v18M12 8h4M12 12h4" /></svg>
+            </span>
+            <span class="ej-txt">
+              <b>{(t.ejercicios as any).diario.titulo}</b>
+              <span>{(t.ejercicios as any).diario.texto}</span>
+              <em>{(t.ejercicios as any).diario.boton} →</em>
+            </span>
+          </a>
+        )}
         <div class="ej-pronto">
           <h3>{t.ejercicios.pronto}</h3>
           <ul>
-            {t.ejercicios.items.map(([titulo, texto], i) => (
+            {t.ejercicios.items.map(([titulo, texto], i) => ((t.ejercicios as any).diario?.titulo === titulo) ? null : (
               <li class={i === 0 ? 'h' : 'e'}>
                 <span class="ej-ico" aria-hidden="true">
                   <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d={[
@@ -272,7 +285,7 @@ const rad = (g: number) => (g * Math.PI) / 180;
   const temasCaja = document.getElementById('temas')!;
   const centros = JSON.parse(document.getElementById('rueda-datos')!.textContent!) as Record<string, number>;
   const giro = document.getElementById('giro')!;
-  let angulo = 0; // acumulado: así gira siempre por el camino más corto
+  let angulo = 30; // acumulado: así gira siempre por el camino más corto. Empieza en 30° (posición neutra)
   temasCaja.classList.add('con-rueda');
 
   // Presentación de la rueda: solo en escritorio, una vez por visita y nunca con "reducir movimiento".

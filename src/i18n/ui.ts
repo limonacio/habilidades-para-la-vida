@@ -39,6 +39,8 @@ export const UI = {
       bajada: 'Herramientas interactivas. Lo que escribas va a quedar solo en tu navegador.',
       pronto: 'Próximamente',
       chikung: { titulo: 'Chi Kung guiado', texto: 'Una serie de 18 movimientos suaves, en video, para respirar en movimiento.', boton: 'Practicar ahora', ancla: 'chi-kung-práctica-guiada' },
+      // Ejercicio ya disponible (solo en español por ahora): sale de la lista de "Próximamente"
+      diario: { titulo: 'Diario de pensamientos', texto: 'Registrá situaciones, emociones y pensamientos, y revisá cuánto creés en cada uno. Se guarda solo en tu navegador, con PIN opcional.', boton: 'Abrir el diario', url: '/diario-de-pensamientos/' },
       items: [
         ['Respiración guiada', 'Seguí el círculo para respirar con el diafragma.'],
         ['Escala del enojo', 'Ubicá tu enojo del 1 al 10 y mirá qué podés hacer.'],
